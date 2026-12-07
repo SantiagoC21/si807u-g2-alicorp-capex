@@ -1,0 +1,4 @@
+Successfully started query ine-alicorp:bqjob_r75735e686aa048c3_000001a252194cbc_1
+Successfully started query ine-alicorp:bqjob_rb972d8ebc52dabc_000001a2521958bf_1
+Successfully started query ine-alicorp:bqjob_r390b87138d308620_000001a25219650c_1
+Successfully started query ine-alicorp:bqjob_r670008ad0b9fa7e4_000001a252196fd0_1
