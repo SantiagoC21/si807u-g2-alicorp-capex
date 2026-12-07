@@ -1,137 +1,125 @@
-# PC3 · SI807U · Grupo 2 · BI en la nube para el portafolio CAPEX 2026 (Alicorp)
+# SI807U · Grupo 2 · Portafolio CAPEX de Alicorp — Examen final integrador
 
-Paquete reproducible de la Tercera Práctica Calificada (2026-II). Implementa una solución por lotes en
-**Google BigQuery** (modo sandbox), orquestada desde **Cloud Shell** y consumida con **Power BI Desktop**.
-Incluye el caso propio (seis KPIs) y el espacio aislado del Anexo E.
+Integra la solución de PC3 (historial versionado) y PC4 (publicación controlada y tablero) con dos modelos ejecutados en la nube:
 
-> **Estado de este paquete (versión 3, 29-11-2026).** El flujo completo se ejecutó en **BigQuery** (proyecto del
-> grupo, ubicación US, sandbox) el 23-11-2026: 15 de 15 pruebas automáticas conformes, más P7a y P7b. La evidencia
-> con `job_id` está en `evidencias/bigquery/`. La repetición de demostración de P8 (sufijo `demo`) tiene su propio
-> dataset de control y su propia carpeta, `evidencias/bigquery/anexoe_demo/`, y no se mezcla con la ejecución
-> principal. `evidencias/duckdb_referencia/` es contraste local, no evidencia en la nube.
+- **M1 · Pronóstico:** neto ejecutado por OI a 1, 2 y 3 meses (regresión lineal, BigQuery ML).
+- **M2 · Clasificación:** riesgo de subejecución del mes siguiente (neto maduro < 80 % del PB) con árboles potenciados (BigQuery ML).
 
-## 1. Qué hay en cada carpeta
+Corte de inferencia: `H202605` (predice jun–ago 2026). Versión del conjunto de datos: `DS-G2-FINAL-v1`.
 
-| Carpeta / archivo | Contenido |
+## 1. Servicios
+
+| Servicio | Uso |
 |---|---|
-| `config/espacios.json` | Espacios aislados (`propio`, `anexoe`, `prueba`), fuentes, claves, orden de versión y metadatos de los lotes. |
-| `contratos/` | Contrato versionado (v1.0) por fuente: campos, tipos, obligatorios, clave de negocio, regla de versión, cambios de esquema admitidos, zona horaria, tres fechas y campos sensibles. |
-| `fuente/` | Extracto del libro del caso **sin campos sensibles** (lo genera `generador/extraer_fuente.py`). |
-| `generador/generar_lotes.py` | Generador con **semilla 20261123**. Produce `datos/` y `datos/MANIFIESTO.csv` (MD5 por archivo). |
-| `datos/` | Archivos de cada lote: `propio/L0..L3`, `prueba/L0, L1, L1_sin_monto`, `anexoe/L0..L3`. |
-| `sql/comun`, `sql/propio`, `sql/anexoe` | DDL de control, capa trusted, objetos candidatos de curated, controles, vistas BI y publicación. |
-| `orquestador/pc3.py` | Flujo por lote: contrato → raw → relectura MD5 → trusted → conciliación → candidato → controles → puntero. |
-| `orquestador/escenarios.py` | Pruebas P1–P6 y P8 con esperado (cálculo independiente) frente a observado (SQL). |
-| `orquestador/operacion.py` | P7: permisos del rol BI, prueba de acceso permitido/denegado, consultas equivalentes y almacenamiento. |
-| `independiente/` | Cálculos independientes en Python puro (Anexo E y seis KPIs). Son el contraste exigido en P6 y Anexo E. |
-| `arquitectura/` | Diagrama del diseño A y comparación con el diseño B. |
-| `finops/` | Precios consultados, supuestos y plantilla de presupuesto. |
-| `powerbi/` | Guía de conexión y de las vistas del tablero. |
-| `anexos/` | Plantillas de los Anexos A–F (CSV UTF-8) para pegar en el informe. |
-| `evidencias/` | Salidas de cada ejecución: `bigquery/` (nube: `anexoe`, `propio`, `prueba` y la repetición `anexoe_demo`), `reproduccion/bigquery/` (reproducción del 29-11-2026) y `duckdb_referencia/` (contraste local). |
-| `orquestador/reproduccion.py` | Repite en BigQuery, sin caché y solo en lectura, las consultas que sustentan P1–P8 y las compara con el cálculo independiente. |
+| BigQuery (sandbox, proyecto `ine-alicorp`, región US) | Almacenamiento, vistas, entrenamiento e inferencia con BigQuery ML |
+| Cloud Shell | Ejecución de scripts SQL y del orquestador Python |
+| Power BI Desktop / Service (workspace `PC4_G2_CAPEX`) | Tablero, RLS por sociedad, exportación PDF |
+| GitHub | Versionado del código y la evidencia |
 
-## 2. Prerrequisitos
+Restricciones del sandbox: sin DML (se usa `CREATE OR REPLACE TABLE ... AS SELECT`, cargas y consultas con destino `WRITE_APPEND`) y vencimiento de tablas a los 60 días.
 
-**Obligatorios**
-1. Una cuenta Google de administración/ingesta y un proyecto de Google Cloud con BigQuery en modo sandbox
-   (sin facturación). El inicio de sesión lo hace una persona del equipo; el paquete no guarda credenciales.
-2. Una segunda cuenta Google para el rol BI (solo lectura), para P7 y para conectar Power BI.
-3. Cloud Shell (navegador). Trae Python 3 y `gcloud`; `setup_cloudshell.sh` instala `google-cloud-bigquery`.
-4. Power BI Desktop con el conector **Google BigQuery**.
+## 2. Datasets
 
-**Opcionales**: Python 3.10+ local (para repetir los cálculos independientes o el contraste DuckDB) y un
-grabador de pantalla para la demostración.
-
-## 3. Ejecución en la nube (orden)
-
-```bash
-# 0) En Cloud Shell: subir el zip (menú ⋮ > Subir) y descomprimir
-unzip pc3_g2_capex.zip && cd pc3_g2_capex
-bash setup_cloudshell.sh <ID_PROYECTO>
-source .venv/bin/activate
-
-# 1) Todo de una vez (Anexo E, caso propio, P5 y FinOps). Con --pausa-p8 se detiene en la interrupción
-#    de P8 para actualizar Power BI y capturar que el tablero conserva el corte anterior.
-bash ejecutar_todo.sh <ID_PROYECTO> "" --pausa-p8
-
-# 2) P7 · permisos del rol BI (con la cuenta de administración)
-python3 orquestador/pc3.py --proyecto <ID_PROYECTO> permisos --espacio propio --bi-email <correo_bi>
-# 3) P7 · prueba de acceso (abrir Cloud Shell con la cuenta BI)
-python3 orquestador/pc3.py --proyecto <ID_PROYECTO> probar-acceso --espacio propio
-```
-
-Ejecución paso a paso (para la demostración o para repetir una prueba):
-
-```bash
-P="python3 orquestador/pc3.py --proyecto <ID_PROYECTO>"
-$P init --espacio anexoe
-$P lote --espacio anexoe --lote L0                 # P1  -> C0
-$P lote --espacio anexoe --lote L1                 # P2  -> C1
-$P lote --espacio anexoe --lote L1                 # P3  reenvío: SIN_CAMBIOS, sigue C1
-$P lote --espacio anexoe --lote L2                 # P4  -> C2
-$P lote --espacio anexoe --lote L3 --detener-tras curated_h1   # P8 interrupción: sigue C2
-$P lote --espacio anexoe --lote L3                 # P8 reintento -> C3
-$P consulta --espacio anexoe --sql "SELECT * FROM {bi}.v_k_historial ORDER BY corte_id, periodo"
-```
-
-**Parámetros**: `--espacio` (propio | anexoe | prueba), `--lote` (L0–L3), `--origen` (carpeta alternativa del
-lote, por ejemplo `datos/prueba/L1_sin_monto` para P5), `--detener-tras` (paso de curated donde se simula la
-interrupción), `--sufijo` (crea datasets nuevos, por ejemplo `r2`, sin borrar una ejecución previa).
-
-**Si una prueba falla**: no borrar nada. Se conserva la evidencia del primer intento y se vuelve a correr con
-`--sufijo r2`, documentando qué cambió (regla de la guía para pruebas fallidas). Si una sentencia SQL falla, el
-texto exacto queda en `evidencias/bigquery/<espacio>/ultimo_sql_fallido.sql`.
-
-## 4. Cómo funciona la publicación por corte
-
-1. **Contrato**: se validan todos los archivos del intento. Si uno no cumple (por ejemplo, falta `monto`), se
-   rechaza el intento completo, se conserva el archivo en raw y el corte vigente no cambia (P5).
-2. **raw**: cada línea recibida se guarda con `seq`, `lote_id`, `intento_id`, MD5 y hora de ingesta (UTC). Se
-   relee desde BigQuery y se compara el MD5 (lección I3 del Examen Parcial).
-3. **trusted**: se reconstruye completa desde raw con `CREATE OR REPLACE TABLE` (el sandbox no admite DML).
-   Gana la mayor versión; con igual versión gana el primero recibido; los inválidos quedan en `*_validacion` con
-   su motivo (cuarentena). Reenviar un archivo no cambia el estado (P3).
-4. **Conciliación**: cada fila recibida se clasifica en INSERTADA, ACTUALIZADA, OMITIDA o RECHAZADA y la suma
-   debe igualar las filas de entrada.
-5. **Candidato**: si el estado cambió, se escriben las filas del corte nuevo (`corte_id = Cn`) en dims y hechos.
-   Un reintento reemplaza solo las filas de ese corte, así que no duplica (P8).
-6. **Controles** (unicidad, completitud, integridad, dominio, conciliación, cuarentena, oportunidad): si uno
-   BLOQUEANTE falla, no se publica.
-7. **Puntero**: `curated.corte_publicado` se reemplaza con una sola sentencia. Todas las vistas BI filtran por
-   ese puntero, así que los KPIs cambian juntos o no cambian.
-
-## 5. Qué es real, qué es simulado y qué es contraste
-
-| Elemento | Naturaleza |
+| Dataset | Contenido |
 |---|---|
-| F1 (Real 2026), F3 (atributos de OI) y PB 2026 | Datos del libro del caso; `version`, `fecha_actualizacion_origen` y vigencias son metadatos simulados. |
-| Reclasificación de 3 OI en L1, duplicado, actualización e inválidos de L1 | Simulados con el generador y declarados. |
-| F2 Ajustes | **Totalmente simulada** (semilla 20261123). |
-| Anexo E | Datos ficticios de la guía, transcritos tal cual. |
-| `evidencias/duckdb/` | Contraste local. **No es evidencia en la nube.** |
-| `evidencias/bigquery/` y datasets `g2_*_control` | Evidencia en la nube, con `job_id` de BigQuery por paso. |
+| `g2_propio_curated` | Herencia PC3: historial versionado real (C1–C3) |
+| `g2_pc4val_curated`, `g2_pc4val_bi` | Herencia PC4: hechos publicados, puntero de corte y vistas KPI |
+| `g2_final_hist` | Historial ampliado (generador sintético calibrado + datos reales C3), cortes y manifiesto |
+| `g2_final_ml` | Conjuntos `ds_m1` / `ds_m2`, protocolo, modelos, evaluaciones, selección, `pred_salidas` y puntero `pred_publicada` |
+| `g2_final_control` | Bitácora de corridas, jobs, alertas y conciliación F1 |
+| `g2_final_prueba` | Entorno de prueba del orquestador (simulaciones) |
+| `g2_final_bi` | Vistas autorizadas para el tablero |
+| `g2_final_bi_aperu` | Vistas filtradas a Alicorp Perú (perfil restringido) |
 
-## 6. Limpieza de recursos
+No se tocan los datasets `g2_anexoe_*` (Anexo E de PC3, fuera del examen).
+
+## 3. Permisos
+
+| Perfil | Cuenta | Acceso |
+|---|---|---|
+| Propietario | dueño del proyecto `ine-alicorp` | Todo |
+| Lector BI (autorizado) | pedro.castillo.s@uni.pe | READER en `g2_final_bi` y `g2_pc4val_bi` |
+| Lector restringido | pedrosantiagocastillosilva@gmail.com | READER solo en `g2_final_bi_aperu` |
+
+Ambos lectores tienen a nivel de proyecto los roles `roles/bigquery.jobUser` y `roles/serviceusage.serviceUsageConsumer`. No leen las tablas base: las vistas de `g2_final_bi` y `g2_final_bi_aperu` son vistas autorizadas en los datasets de origen. En Power BI, el rol RLS filtra con `CONTAINSSTRING([sociedad], "Alicorp Per")`.
+
+## 4. Dependencias
 
 ```bash
-python3 orquestador/pc3.py --proyecto <ID_PROYECTO> limpiar --espacio prueba --confirmo
+gcloud config set project ine-alicorp
+python3 -m venv .venv && source .venv/bin/activate
+pip install google-cloud-bigquery==3.47.0
 ```
-El sandbox no genera costo ni deja servidores encendidos; las tablas expiran solas a los 60 días. Para conservar
-la evidencia hasta el examen final, no limpiar `propio` ni `anexoe` antes de la sustentación.
 
-## 7. Contraste local (opcional)
+## 5. Parámetros principales
 
-`bash contraste_local.sh` corre el mismo SQL en DuckDB traducido con sqlglot y los cálculos independientes.
+| Parámetro | Valor | Dónde |
+|---|---|---|
+| Semilla del generador | `G2-FINAL-2026` | `sql/final/10_generador.sql` |
+| Calibración | `sigma_q=0.15`, `sigma_m=0.20`, `factor_pb=0.94` | `sql/final/10_generador.sql` |
+| Días de madurez de la etiqueta | 45 | `sql/final/20_vista_historica.sql` |
+| Partición temporal (mes objetivo) | entrenamiento 2024-01..2025-03 · validación 2025-04..2025-09 · prueba 2025-10..2026-05 | `sql/final/20_vista_historica.sql` |
+| Corte de inferencia | `H202605` | `sql/final/20_vista_historica.sql`, `--corte` |
+| Aceptación M1 | MAE ≤ 0.90 × mejor línea base (persistencia o estacional), por horizonte y moneda | `docs/final/protocolo.csv` |
+| Criterio M2 | máximo recall con precisión ≥ 0.60; umbral elegido 0.20 | `docs/final/protocolo.csv` |
+| Niveles de riesgo | ALTO ≥ 0.50 · MEDIO 0.20–0.50 · BAJO < 0.20 | `g2_final_ml.niveles_riesgo` |
+| Monitoreo | deriva > 0.25 · frescura > 45 días · proporción ALTO fuera de [0.30, 0.65] | `orquestador/final_pipeline.py` |
+| Validaciones de publicación | esquema (18 columnas), unicidad, cobertura M1/M2 ≥ 0.99, rango, corte vigente | `orquestador/final_pipeline.py` |
 
+Opciones del orquestador `orquestador/final_pipeline.py`:
 
-## Verificación independiente (levantamiento de observaciones de la PC3)
+| Opción | Efecto |
+|---|---|
+| `--entorno prod\|prueba` | Datasets de salida y control |
+| `--corte HAAAAMM` | Corte de entrada |
+| `--preparar` | Ejecuta la preparación (`20_vista_historica.sql`) dentro de la misma corrida |
+| `--forzar` | Re-ejecución completa aunque la huella ya esté publicada (`REEJECUCION_FORZADA`) |
+| `--simular incompleta\|deriva` | Solo en `prueba`: entrada incompleta o con deriva |
+| `--fecha-operacion` | Fecha simulada de operación |
+| `--restaurar CORRIDA_ID` | Vuelve a publicar una corrida anterior validada |
+
+## 6. Orden de ejecución
 
 ```bash
-# En Cloud Shell, con la cuenta de administración y el entorno activo:
-python3 -u orquestador/reproduccion.py --proyecto <ID_PROYECTO>
-# Salidas: evidencias/reproduccion/bigquery/resumen_reproduccion.csv y comparacion_python_vs_sql.csv
+B="bq query --use_legacy_sql=false"
+# 1. Historial ampliado y calibración
+$B < sql/final/10_generador.sql
+$B < sql/final/11_calibracion.sql
+$B < sql/final/11b_calibracion_pb.sql
+# 2. Vista histórica y conjuntos M1/M2 (también se puede ejecutar con --preparar)
+$B < sql/final/20_vista_historica.sql
+# 3. Protocolo: cargar docs/final/protocolo.csv en g2_final_ml.protocolo ANTES de abrir la prueba
+# 4. Entrenamiento de candidatos
+$B < sql/final/31_m1_lin.sql
+$B < sql/final/32_m1_bt.sql
+$B < sql/final/33_m2_log.sql
+$B < sql/final/34_m2_bt.sql
+# 5. Validación y selección (seleccion, niveles_riesgo y decision_uso desde docs/final/)
+$B < sql/final/40_validacion.sql
+# 6. Evaluación única en la prueba reservada
+$B < sql/final/41_prueba.sql
+# 7. Vistas del tablero y permisos
+$B < sql/final/50_vistas_bi.sql
+python orquestador/final_permisos.py
+# 8. Corrida de producción: preparación, inferencia, monitoreo, validación y publicación
+python orquestador/final_pipeline.py --entorno prod --corte H202605 --preparar
+# 9. Conciliación de KPI heredados (F1)
+python orquestador/final_conciliacion.py --tablero-k1 <valor> --tablero-k2 <valor>
+# 10. Power BI: Actualizar y publicar en PC4_G2_CAPEX
 ```
-El script no modifica datos ni escribe en los datasets de control. Para repetir todas las pruebas P1–P8 en datasets
-nuevos, sin borrar los anteriores: `bash ejecutar_todo.sh <ID_PROYECTO> verif`. El tablero
-(`PC3_G2_Tablero_CAPEX.pbix`) se entrega junto con este paquete.
+
+Una corrida repetida con los mismos datos se clasifica `SIN_CAMBIOS` y no vuelve a publicar.
+
+## 7. Evidencia
+
+Todo está en `evidencias/final/`: conciliación F1, perfiles F6, salidas de las pruebas de operación, traza F9 (`F9_traza_corrida.txt`), modelos (`F9_modelos.txt`), reproducciones y PDF de F8. Las métricas de validación y prueba están en las tablas `eval_*` de `g2_final_ml` y en `docs/final/`.
+
+## 8. Limpieza
+
+```bash
+for d in g2_final_hist g2_final_ml g2_final_control g2_final_prueba g2_final_bi g2_final_bi_aperu; do
+  bq rm -r -f -d ine-alicorp:$d
+done
+```
+
+Después quita los roles de proyecto y los accesos de los dos lectores, y elimina el informe y el modelo semántico de `PC4_G2_CAPEX`. En el sandbox las tablas vencen solas a los 60 días: las del examen alrededor del 22-01-2027 (C3) y del 29-01-2027 (PC4). Los datasets heredados de PC3/PC4 se conservan porque los usa la conciliación F1.
