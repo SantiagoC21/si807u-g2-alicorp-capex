@@ -1,6 +1,9 @@
 DECLARE semilla STRING DEFAULT 'G2-FINAL-2026';
 DECLARE mes_ini DATE DEFAULT DATE '2023-01-01';
 DECLARE mes_fin_sint DATE DEFAULT DATE '2025-12-01';
+DECLARE sigma_q FLOAT64 DEFAULT 0.15;
+DECLARE sigma_m FLOAT64 DEFAULT 0.20;
+DECLARE factor_pb FLOAT64 DEFAULT 0.94;
 
 CREATE TEMP FUNCTION u(k STRING) AS ((MOD(ABS(FARM_FINGERPRINT(k)), 1000000) + 0.5) / 1000000);
 CREATE TEMP FUNCTION z(k STRING) AS (SQRT(-2 * LN(u(CONCAT(k, '|a')))) * COS(2 * ACOS(-1) * u(CONCAT(k, '|b'))));
@@ -39,7 +42,7 @@ b AS (
 v1 AS (
   SELECT oi, moneda, mes, k,
          IF(u(CONCAT(k, '|cero')) < 0.02, 0,
-            ROUND(esperado * EXP(0.35 * z(kq) - 0.061) * EXP(0.45 * z(CONCAT(k, '|e')) - 0.101), 0)) AS monto
+            ROUND(esperado * EXP(sigma_q * z(kq) - sigma_q * sigma_q / 2) * EXP(sigma_m * z(CONCAT(k, '|e')) - sigma_m * sigma_m / 2), 0)) AS monto
   FROM b)
 SELECT oi, moneda, mes, 1 AS version, CAST(monto AS NUMERIC) AS monto_real,
        DATE_ADD(LAST_DAY(mes), INTERVAL 1 + CAST(FLOOR(u(CONCAT(k, '|d1')) * 7) AS INT64) DAY) AS fecha_disponible,
@@ -58,7 +61,7 @@ CREATE OR REPLACE TABLE `ine-alicorp.g2_final_hist.pb_mes` AS
 WITH m AS (SELECT mes FROM UNNEST(GENERATE_DATE_ARRAY(mes_ini, mes_fin_sint, INTERVAL 1 MONTH)) AS mes)
 SELECT p.oi, p.moneda, m.mes,
        CAST(ROUND(p.base_pb * est(EXTRACT(MONTH FROM m.mes)) * fanio(EXTRACT(YEAR FROM m.mes))
-            * EXP(0.08 * z(CONCAT(semilla, '|', p.oi, '|', CAST(EXTRACT(YEAR FROM m.mes) AS STRING), '|pb')) - 0.0032), 0) AS NUMERIC) AS monto_pb,
+            * EXP(0.08 * z(CONCAT(semilla, '|', p.oi, '|', CAST(EXTRACT(YEAR FROM m.mes) AS STRING), '|pb')) - 0.0032) * factor_pb, 0) AS NUMERIC) AS monto_pb,
        DATE(EXTRACT(YEAR FROM m.mes) - 1, 12, 15) AS fecha_disponible,
        'SINTETICO' AS origen
 FROM `ine-alicorp.g2_final_hist.perfil_oi` p CROSS JOIN m
@@ -99,7 +102,7 @@ SELECT CONCAT('H', FORMAT_DATE('%Y%m', mes)) AS corte_id, mes AS mes_cierre,
 FROM UNNEST(GENERATE_DATE_ARRAY(mes_ini, DATE '2026-05-01', INTERVAL 1 MONTH)) AS mes;
 
 CREATE OR REPLACE TABLE `ine-alicorp.g2_final_hist.manifiesto` AS
-SELECT semilla, CURRENT_TIMESTAMP() AS generado_en,
+SELECT semilla, sigma_q, sigma_m, factor_pb, CURRENT_TIMESTAMP() AS generado_en,
        (SELECT estado_hash FROM `ine-alicorp.g2_propio_curated.corte_publicado`) AS estado_hash_c3,
        t.tabla, t.filas, t.huella
 FROM (
