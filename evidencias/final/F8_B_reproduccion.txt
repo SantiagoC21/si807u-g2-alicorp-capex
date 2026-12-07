@@ -1,0 +1,18 @@
++---------------------+-----------+-------+--------------+-----------+----------+
+|     estado_uso      | es_grande | filas | oi_distintas | suma_prob | prob_min |
++---------------------+-----------+-------+--------------+-----------+----------+
+| EN_USO_CONDICIONADO |      NULL |    50 |           50 |     43.62 |   0.5009 |
+| EN_USO_CONDICIONADO |     false |    50 |           50 |     43.62 |   0.5009 |
+| EXPERIMENTAL        |      NULL |    10 |           10 |       6.7 |   0.5141 |
+| EXPERIMENTAL        |      true |    10 |           10 |       6.7 |   0.5141 |
+| NULL                |      NULL |    60 |           60 |     50.31 |   0.5009 |
++---------------------+-----------+-------+--------------+-----------+----------+
++---------+-----------------------------------+-----------------+--------+--------------+---------------------+
+|   oi    |          nombre_proyecto          |     frente      |  prob  | nivel_riesgo |     estado_uso      |
++---------+-----------------------------------+-----------------+--------+--------------+---------------------+
+| OI00376 | Robotización Paita II             | Industrial      | 0.9964 | ALTO         | EN_USO_CONDICIONADO |
+| OI00412 | Incremento throughput Lima I      | Finanzas        | 0.9964 | ALTO         | EN_USO_CONDICIONADO |
+| OI00372 | Mejora ergonomía Chancay I        | Tecnología      | 0.9964 | ALTO         | EN_USO_CONDICIONADO |
+| OI00198 | Modernización tablero Honduras IV | Tecnología      | 0.9964 | ALTO         | EN_USO_CONDICIONADO |
+| OI00374 | Renovación activo Chancay II      | Infraestructura | 0.9964 | ALTO         | EN_USO_CONDICIONADO |
++---------+-----------------------------------+-----------------+--------+--------------+---------------------+
