@@ -1,0 +1,10 @@
+modelo,referencia,ventana,poblacion,metrica,umbral,valor,segmento,n,ejecucion,decision
+m1_lin_v1,persistencia (neto_l0) y estacional (neto_l12),validación 2025-04..09,OI × h 1–3,MAE,"≤ 0,90 × mejor referencia","12,322",todas,9 000,31_m1_lin.sql / 40_validacion.sql,Seleccionado M1
+m1_bt_v1,m1_lin_v1,validación 2025-04..09,OI × h 1–3,MAE,—,mayor que m1_lin_v1 (eval_m1_val.csv),todas,9 000,32_m1_bt.sql / 40_validacion.sql,Descartado
+m1_lin_v1,persistencia y estacional,prueba 2025-10..2026-05,OI × h 1–3,MAE por h y moneda,"≤ 0,90 × mejor referencia","acepta 12/12 celdas; razón 0,72–0,82",h × moneda,12 000,41_prueba.sql,EN_USO
+m1_lin_v1,mejor referencia,"prueba, meses reales C3",OI reales,MAE,"≤ 0,90 × referencia","PEN 9,99 vs 12,96; USD 12,52 vs 17,36",datos reales,—,41_prueba.sql,Confirma EN_USO
+"m2_bt_v1 (umbral 0,20)",regla subejec_l0,validación 2025-04..09,OI h = 1 con PB,"recall con precisión ≥ 0,60","0,20","recall 0,94; precisión 0,652; marca 75,8 %",todas,2 970,34_m2_bt.sql / 40_validacion.sql,Seleccionado M2
+m2_log_v1,m2_bt_v1,prueba 2025-10..2026-05,OI h = 1 con PB,AUC,—,"0,830 vs 0,847",todas,3 960,33_m2_log.sql / 41_prueba.sql,Descartado
+m2_bt_v1,"regla subejec_l0 (recall 0,734)",prueba 2025-10..2026-05,OI h = 1 con PB,recall / precisión,"0,20","recall 0,928; precisión 0,621",todas,3 960,41_prueba.sql,EN_USO_CONDICIONADO
+m2_bt_v1,"piso de precisión 0,60",prueba 2025-10..2026-05,OI grandes (cuartil superior neto_m12),precisión,"0,20","0,478",OI grandes,—,41_prueba.sql,EXPERIMENTAL en OI grandes
+m2_bt_v1 nivel ALTO,—,prueba 2025-10..2026-05,OI h = 1 con PB,precisión / recall,"0,50","0,789 / 0,735 (grandes 0,678 / 0,558)",nivel ALTO,—,41_prueba.sql,Base de la priorización en el tablero

@@ -1,0 +1,7 @@
+campo,fuente,unidad,fecha_negocio,fecha_disponible,instante_prediccion,corte,regla_inclusion
+"neto_l0 … neto_m12, sd12 (versión 1)",g2_final_hist.ejecucion_version,moneda de la OI,mes de ejecución,publicación del corte (día 10 del mes siguiente); reales C3: último día del mes + 5,fecha de publicación del corte,HAAAAMM,fecha_disponible <= instante
+Revisión versión 2,g2_final_hist.ejecucion_version,moneda de la OI,mes de ejecución,15–40 días después del cierre,fecha de publicación del corte,HAAAAMM,"Solo entra si llegó antes del instante; ej. OI00007 jun 2025: v1 933 en H202506, v2 1298 en H202507 (llegó 03-ago)"
+"aj_6m, tard_6m (ajustes)",g2_final_hist.ajuste_evento,moneda de la OI,mes del ajuste,fecha de registro del ajuste (15 % tardíos),fecha de publicación del corte,HAAAAMM,fecha_disponible <= instante
+"pb_objetivo, ratio_pb_3m",g2_final_hist.pb_mes,moneda de la OI,mes presupuestado,15-dic del año anterior (aprobación del PB),fecha de publicación del corte,HAAAAMM,Se usa solo si ya estaba aprobado; ej. PB NULL desde H202411 con h = 2
+etiqueta M2 (subejecución),g2_final_hist.neto_maduro,indicador 0/1,mes objetivo,cierre del mes + 45 días (madurez),no se usa como predictor,HAAAAMM,Neto maduro < 80 % del PB; sin madurez la fila queda fuera de evaluación
+particion,g2_final_ml.ds_m1 / ds_m2,texto,mes objetivo,—,—,—,Entrenamiento 2024-01..2025-03; validación 2025-04..2025-09; prueba 2025-10..2026-05; inferencia H202605
