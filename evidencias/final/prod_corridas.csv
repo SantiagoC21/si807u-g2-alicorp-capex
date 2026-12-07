@@ -1,0 +1,5 @@
+corrida_id,operacion_id,huella_entrada,tipo,entorno,corte_entrada,modelo_m1,modelo_m2,dataset_id,estado,causa,ts,usuario
+R20261207205911-80ff2d,INF:H202605:m1_lin_v1+m2_bt_v1,b3362b63846a512471310b1815607430,NUEVA_CORRIDA,prod,H202605,m1_lin_v1,m2_bt_v1,DS-G2-FINAL-v1,INICIO,tipo=NUEVA_CORRIDA; base=None; simular=ninguna,2026-12-07 20:59:29,santiago_castillo_silva211103
+R20261207205911-80ff2d,INF:H202605:m1_lin_v1+m2_bt_v1,b3362b63846a512471310b1815607430,NUEVA_CORRIDA,prod,H202605,m1_lin_v1,m2_bt_v1,DS-G2-FINAL-v1,CANDIDATA_LISTA,,2026-12-07 20:59:39,santiago_castillo_silva211103
+R20261207205911-80ff2d,INF:H202605:m1_lin_v1+m2_bt_v1,b3362b63846a512471310b1815607430,NUEVA_CORRIDA,prod,H202605,m1_lin_v1,m2_bt_v1,DS-G2-FINAL-v1,PUBLICADO,visible: R20261207205911-80ff2d (antes: None),2026-12-07 21:00:05,santiago_castillo_silva211103
+R20261207210045-b2fc96,INF:H202605:m1_lin_v1+m2_bt_v1,b3362b63846a512471310b1815607430,REENVIO,prod,H202605,m1_lin_v1,m2_bt_v1,DS-G2-FINAL-v1,SIN_CAMBIOS,misma huella ya publicada en R20261207205911-80ff2d; visible: R20261207205911-80ff2d,2026-12-07 21:00:56,santiago_castillo_silva211103

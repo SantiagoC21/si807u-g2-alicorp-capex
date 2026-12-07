@@ -1,0 +1,4 @@
+corrida_id,corte_entrada,fecha_operacion,indicador,valor,umbral,supera,ts
+R20261207205911-80ff2d,H202605,2026-06-15,deriva_neto_m12,0.106544359,<= 0.25,false,2026-12-07 20:59:47
+R20261207205911-80ff2d,H202605,2026-06-15,frescura_dias,5.0,<= 45,false,2026-12-07 20:59:47
+R20261207205911-80ff2d,H202605,2026-06-15,prop_alto,0.44242424242424244,"[0.3, 0.65]",false,2026-12-07 20:59:47

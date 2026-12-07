@@ -1,0 +1,2 @@
+alerta_id,corrida_id,indicador,valor,umbral,responsable,accion,estado,ts
+A-R20261207212203-71fd14-deriva_neto_m12,R20261207212203-71fd14,deriva_neto_m12,0.770470975,<= 0.25,Analista de control CAPEX,"Suspender el uso de M1/M2 para el corte, revisar la fuente y reentrenar si la deriva persiste",ABIERTA,2026-12-07 21:22:42
