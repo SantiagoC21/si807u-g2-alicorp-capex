@@ -1,0 +1,3 @@
+tarea,modelo,umbral,metrica_validacion,precision_validacion,criterio,seleccionado_en
+M2,m2_bt_v1,0.2,0.94,0.652,"Mayor recall con precisión >= 0,60 en validación (protocolo)",2026-12-07 20:22:22
+M1,m1_lin_v1,,12.322,,Menor MAE medio en validación (6 combinaciones de horizonte y moneda),2026-12-07 20:22:22

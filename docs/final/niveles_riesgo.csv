@@ -1,0 +1,4 @@
+modelo,nivel,desde,hasta,fijado_en,nota
+m2_bt_v1,ALTO,0.5,1.01,2026-12-07 20:27:23,"Niveles informativos fijados en validación, antes de abrir la prueba; no cambian el criterio de aceptación"
+m2_bt_v1,MEDIO,0.2,0.5,2026-12-07 20:27:23,"Niveles informativos fijados en validación, antes de abrir la prueba; no cambian el criterio de aceptación"
+m2_bt_v1,BAJO,0.0,0.2,2026-12-07 20:27:23,"Niveles informativos fijados en validación, antes de abrir la prueba; no cambian el criterio de aceptación"
