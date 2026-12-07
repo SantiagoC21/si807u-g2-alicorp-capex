@@ -1,0 +1,13 @@
+creation_time,user_email,job_id,state,resultado,objeto,total_bytes_billed
+2026-12-07 21:43:01,pedro.castillo.s@uni.pe,job_FuYf-0kgwm7tLgpcYFlsKzu0fN3O,DONE,OK,g2_final_bi.v_pred_publicada,41943040
+2026-12-07 21:43:16,pedro.castillo.s@uni.pe,job_h-DfhwNjGyHoVMjRO3xCErdqtj8F,DONE,accessDenied,g2_final_ml.pred_salidas,
+2026-12-07 21:43:27,pedro.castillo.s@uni.pe,job_F9yAiCEGCVtuA6wErzbgvN0exL_2,DONE,OK,g2_final_bi.v_totales_mes,52428800
+2026-12-07 21:46:57,pedrosantiagocastillosilva@gmail.com,job_34sJMAYu0uyZX9hYwn8ieo8YdS_B,DONE,OK,g2_final_bi_aperu.v_pred_publicada,41943040
+2026-12-07 21:47:04,pedrosantiagocastillosilva@gmail.com,job_IhgeKYz7iibGJYlh75Ok5Rd8pdJq,DONE,OK,g2_final_bi_aperu.v_totales_mes,52428800
+2026-12-07 21:47:16,pedrosantiagocastillosilva@gmail.com,job_JfU4DpA0axN7PhKRiQM7otwX-p8o,DONE,accessDenied,g2_final_ml.pred_salidas,
+2026-12-07 21:49:04,pedrosantiagocastillosilva@gmail.com,job_T66bkuf190_RBerCYDRIR2zzAG_4,DONE,accessDenied,g2_final_bi.v_pred_publicada,
+2026-12-07 21:49:20,pedrosantiagocastillosilva@gmail.com,job_S2ES6ITYtzr7j_7tpOgeFTECkBRF,DONE,accessDenied,g2_final_bi.v_pred_publicada,
+2026-12-07 21:51:13,pedro.castillo.s@uni.pe,job_H3vPAXpKcSnND3AwwUBt5QaUNAfv,DONE,OK,g2_final_bi.v_pred_publicada,41943040
+2026-12-07 21:51:29,pedrosantiagocastillosilva@gmail.com,job_FBgCBff5bPshi3q_P2TStjnU4mvq,DONE,OK,g2_final_bi_aperu.v_pred_publicada,41943040
+2026-12-07 21:58:29,pedro.castillo.s@uni.pe,job_zz063FjsMhajX4a1EjeyUZTk4aGF,DONE,OK,g2_final_bi.v_totales_mes,52428800
+2026-12-07 22:00:07,pedrosantiagocastillosilva@gmail.com,job_s965AQdjg_kZzOFmqZqMYEoVollS,DONE,OK,g2_final_bi_aperu.v_totales_mes,52428800
