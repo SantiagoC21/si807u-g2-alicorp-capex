@@ -1,0 +1,2 @@
+espacio,seq,lote_id,intento_id,paso,motor,job_id,bytes_procesados,bytes_facturados,duracion_ms,cache,ts
+anexoe,0,REPRO,REPRO-20261130T012148Z,repro_k_historial,bigquery,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055,996,31457280,228,False,2026-11-30T01:21:49+00:00

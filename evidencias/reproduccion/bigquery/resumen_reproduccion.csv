@@ -1,0 +1,6 @@
+comprobacion,resultado,detalle,job_id
+intento,REPRO-20261130T012148Z,,
+motor,bigquery,,
+anexoe · bi.v_k_historial (todos los cortes),36 de 36 coinciden,filas SQL sin par en Python: ninguna,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+propio · bi.v_kpi_mensual (corte C3),20 de 20 coinciden,,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio · OI con PB ene–may = 0 y ejecución real,5 OI,OI00017 PEN real 271; OI00074 PEN real 152; OI00145 USD real 93; OI00281 USD real 508; OI00462 USD real 81,pc3_propio_REPRO-20261130T012148Z_repro_pb_cero_9c5e33fd-6b3e-4716-93d4-4a31d21c2747

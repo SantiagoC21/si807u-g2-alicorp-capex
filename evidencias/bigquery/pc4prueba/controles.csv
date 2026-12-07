@@ -1,0 +1,6 @@
+espacio,seq,lote_id,intento_id,corte_id,control,regla,umbral,observado,estado,severidad,accion,ts
+pc4prueba,1,L0,L0-i1,,ESQUEMA,"Contrato f3_catalogo v1.1: campos obligatorios, orden y formato",100 % de campos obligatorios,ESQUEMA: los campos no siguen el orden del contrato,FALLA,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T18:12:24+00:00
+pc4prueba,1,L0,L0-i1,,ESQUEMA,"Contrato f4_pb v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T18:12:34+00:00
+pc4prueba,1,L0,L0-i1,,ESQUEMA,"Contrato f1_real v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T18:12:44+00:00
+pc4prueba,1,L0,L0-i1,,ESQUEMA,"Contrato f2_ajustes v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T18:12:53+00:00
+pc4prueba,2,L1,L1-i1,,ESQUEMA,"Contrato f1_real v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T18:13:11+00:00

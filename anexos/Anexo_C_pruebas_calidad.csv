@@ -1,0 +1,9 @@
+﻿ID,lote e intento,corte,regla,esperado,observado,estado,evidencia
+Se completa con anexos/armar_anexos.py a partir de evidencias/bigquery/*/pruebas.csv y controles.csv,,,,,,,
+CTRL-ESQ,cada intento,—,ESQUEMA: campos obligatorios en orden del contrato,100 %,(de controles.csv),,control.resultado_control
+CTRL-UNI,cada candidato,Cn,UNICIDAD: una fila por clave de negocio en cada hecho,0 duplicados,,,control.resultado_control
+CTRL-COM,cada candidato,Cn,COMPLETITUD: todo hecho con versión SCD asignada,0 filas,,,control.resultado_control
+CTRL-INT,cada candidato,Cn,INTEGRIDAD: ajustes/devoluciones con referencia válida,0 huérfanos,,,control.resultado_control
+CTRL-DOM,cada candidato,Cn,DOMINIO: importes y vigencias válidos,0 filas,,,control.resultado_control
+CTRL-OPO,cada candidato,Cn,OPORTUNIDAD: registros tardíos marcados (informativo),informativo,,,control.resultado_control
+CTRL-CUA,cada intento,Cn,CUARENTENA: rechazadas ≤ 30 % del intento,≤ 30 %,,,control.resultado_control

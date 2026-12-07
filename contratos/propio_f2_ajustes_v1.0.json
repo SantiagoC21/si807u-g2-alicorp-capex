@@ -1,0 +1,86 @@
+{
+  "fuente": "f2_ajustes",
+  "version_contrato": "1.0",
+  "espacio_tipo": "propio",
+  "descripcion": "Eventos de ajuste a la ejecución CAPEX: reversiones de valorización, reclasificaciones a gasto y anulaciones de órdenes de compra (hecho 2).",
+  "propietario": "Contabilidad de activos fijos (simulado)",
+  "origen": "SIMULADA con generador/generar_lotes.py, semilla 20261123. No proviene de Alicorp.",
+  "simulado": "total",
+  "formato": "jsonl",
+  "codificacion": "utf-8",
+  "encabezado": false,
+  "separador": null,
+  "mecanismo_extraccion": "Archivo JSON Lines por lote (una línea = un evento); cargado con load job.",
+  "frecuencia": "Mensual; puede traer eventos tardíos de meses ya publicados",
+  "zona_horaria": "America/Lima",
+  "fechas": {
+    "evento": "fecha_evento (fecha de negocio)",
+    "actualizacion_origen": "fecha_actualizacion_origen",
+    "ingesta": "ts_ingesta (UTC; la asigna el orquestador al cargar raw)"
+  },
+  "clave_negocio": [
+    "evento_id"
+  ],
+  "regla_version": "Gana la mayor version; con igual version gana el primero recibido.",
+  "campos": [
+    {
+      "nombre": "evento_id",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": "Único"
+    },
+    {
+      "nombre": "oi",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": "Debe existir en el catálogo a la fecha del evento"
+    },
+    {
+      "nombre": "fecha_evento",
+      "tipo": "DATE",
+      "obligatorio": true,
+      "regla": "AAAA-MM-DD; no posterior a la llegada del lote"
+    },
+    {
+      "nombre": "tipo_ajuste",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": "REVERSION_VALORIZACION | RECLASIFICACION_A_GASTO | ANULACION_OC"
+    },
+    {
+      "nombre": "importe",
+      "tipo": "NUMERIC",
+      "obligatorio": true,
+      "regla": "> 0; reduce la ejecución"
+    },
+    {
+      "nombre": "moneda",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": "PEN | USD; igual a la moneda de la OI"
+    },
+    {
+      "nombre": "version",
+      "tipo": "INT64",
+      "obligatorio": true,
+      "regla": ">= 1"
+    },
+    {
+      "nombre": "fecha_actualizacion_origen",
+      "tipo": "DATE",
+      "obligatorio": true,
+      "regla": "AAAA-MM-DD"
+    },
+    {
+      "nombre": "usuario_registro",
+      "tipo": "STRING",
+      "obligatorio": false,
+      "regla": "Seudónimo; no se publica en curated"
+    }
+  ],
+  "cambios_esquema_admitidos": "Se admite agregar columnas o claves opcionales al final. Quitar, renombrar o reordenar un campo obligatorio rechaza el archivo completo (control de esquema, severidad BLOQUEANTE).",
+  "volumen_esperado": "Alrededor de 20 eventos por mes",
+  "campos_sensibles": [
+    "usuario_registro (seudonimizado; no pasa a curated)"
+  ]
+}

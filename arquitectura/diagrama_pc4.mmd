@@ -1,0 +1,33 @@
+flowchart LR
+  subgraph ORIGEN["Fuentes por lote (contratos v1.0 · catálogo v1.1)"]
+    F1["F1 Real mensual<br/>CSV"]
+    F2["F2 Ajustes<br/>JSON Lines (simulada)"]
+    F3["F3 Catálogo OI<br/>CSV + vigente_hasta opcional"]
+    F4["PB 2026<br/>CSV"]
+  end
+  subgraph GCP["Google Cloud · proyecto ine-alicorp · BigQuery ubicación US (sandbox)"]
+    CS["Cloud Shell<br/>pc3.py: orquestador por lote<br/>extraer_c0_pc4.py: C0 desde C3"]
+    subgraph PC3["PC3 · espacio g2_propio (solo lectura en la PC4)"]
+      C3[("curated + trusted<br/>corte C3 = línea base")]
+    end
+    subgraph ESP["PC4 · espacios aislados: g2_pc4val (escenarios) · g2_pc4prueba_r2 (prueba de conflicto)"]
+      RAW[("raw<br/>líneas recibidas + MD5 + intento")]
+      TRU[("trusted · sql/pc4<br/>validación, CONFLICTO,<br/>vigente_hasta, cuarentena")]
+      CUR[("curated<br/>dim_oi y hechos por corte_id<br/>puntero corte_publicado")]
+      OBJ[["curated · objetos PC4<br/>v_dim_oi_bitemporal · tf_catalogo_conocido<br/>tf_ejecucion_atribuida · tf_ajuste_atribuido<br/>tf_kpi_grano"]]
+      CTL[("control<br/>bitácora, jobs, conciliación<br/>11 controles incl. VIGENCIA")]
+      BI[("bi<br/>vistas KPI")]
+    end
+  end
+  TAB["Tablero<br/>publicación cloud: capítulo 3"]
+  ADM(["Identidad de ingesta<br/>bigquery.admin + projectIamAdmin"])
+  C3 -->|"0 extracción C3 → L0 · job_id + MD5"| CS
+  F1 & F2 & F3 & F4 --> CS
+  CS -->|"1 contrato + load job"| RAW
+  RAW -->|"2 CREATE OR REPLACE"| TRU
+  TRU -->|"3 candidato del corte"| CUR
+  CUR -->|"4 controles · 5 puntero"| BI
+  CUR -->|"dos ejes de tiempo y grano común"| OBJ
+  CS -.-> CTL
+  BI -->|"lectura"| TAB
+  ADM -.->|"ejecuta"| CS

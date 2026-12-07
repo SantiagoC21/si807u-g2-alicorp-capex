@@ -1,0 +1,282 @@
+===== Escenario anexoe =====
+Espacio anexoe listo: datasets g2_anexoe_raw, g2_anexoe_trusted, g2_anexoe_curated, g2_anexoe_control, g2_anexoe_bi
+  [anexoe L0-i1] INICIO: origen=datos/anexoe/L0; corte vigente=None
+  [anexoe L0-i1] RELECTURA_MD5_OK: sedes.csv: 3 filas; md5 normalizado a06a010165cfd8d3b2f4f30a5b93d5dc
+  [anexoe L0-i1] ESQUEMA_OK: sedes.csv: OK
+  [anexoe L0-i1] RELECTURA_MD5_OK: ventas.csv: 4 filas; md5 normalizado 6ee2aecaf0d78a108b6cde5274448cba
+  [anexoe L0-i1] ESQUEMA_OK: ventas.csv: OK
+  [anexoe L0-i1] RELECTURA_MD5_OK: devoluciones.jsonl: 3 filas; md5 normalizado d08e4b40c3481d4b6cee2b8fb032b102
+  [anexoe L0-i1] ESQUEMA_OK: devoluciones.jsonl: OK
+  [anexoe L0-i1] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [anexoe L0-i1] CONCILIACION_OK: entrada 3 = INSERTADA 3
+  [anexoe L0-i1] CONCILIACION_OK: entrada 4 = INSERTADA 4
+  [anexoe L0-i1] CONCILIACION_OK: entrada 3 = INSERTADA 3
+  [anexoe L0-i1] CANDIDATO: Se preparan objetos candidatos del corte C0
+  [anexoe L0-i1] PASO_OK: curated_dims
+  [anexoe L0-i1] PASO_OK: curated_h1
+  [anexoe L0-i1] PASO_OK: curated_h2
+  [anexoe L0-i1] CONTROLES_OK: 10 controles sin bloqueos
+  [anexoe L0-i1] PUBLICADO: Corte C0 publicado con lotes L0
+
+>>> P1 [CONFORME] intento L0-i1 · corte C0
+    esperado: corte C0; bruto/devuelto/neto 2026-01: 100.00/0.00/100.00; 2026-02: 120.00/15.00/105.00; 2026-03: 120.00/8.00/112.00
+    observado: corte C0; 2026-01: 100.00/0.00/100.00; 2026-02: 120.00/15.00/105.00; 2026-03: 120.00/8.00/112.00
+  [anexoe L1-i1] INICIO: origen=datos/anexoe/L1; corte vigente=C0
+  [anexoe L1-i1] RELECTURA_MD5_OK: ventas.csv: 4 filas; md5 normalizado 3db77a30b08588489636f128f97b9302
+  [anexoe L1-i1] ESQUEMA_OK: ventas.csv: OK
+  [anexoe L1-i1] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [anexoe L1-i1] CONCILIACION_OK: entrada 4 = ACTUALIZADA 1 + INSERTADA 1 + OMITIDA 1 + RECHAZADA 1
+  [anexoe L1-i1] CANDIDATO: Se preparan objetos candidatos del corte C1
+  [anexoe L1-i1] PASO_OK: curated_dims
+  [anexoe L1-i1] PASO_OK: curated_h1
+  [anexoe L1-i1] PASO_OK: curated_h2
+  [anexoe L1-i1] CONTROLES_OK: 10 controles sin bloqueos
+  [anexoe L1-i1] PUBLICADO: Corte C1 publicado con lotes L0,L1
+
+>>> P2 [CONFORME] intento L1-i1 · corte C1
+    esperado: C1 2026-01: 100.00/0.00/100.00; 2026-02: 120.00/15.00/105.00; 2026-03: 160.00/8.00/152.00; conciliación {'INSERTADA': 1, 'ACTUALIZADA': 1, 'OMITIDA': 1, 'RECHAZADA': 1}; V04 una vez en v2; V06 en cuarentena
+    observado: C1 2026-01: 100.00/0.00/100.00; 2026-02: 120.00/15.00/105.00; 2026-03: 160.00/8.00/152.00; conciliación {'ACTUALIZADA': 1, 'INSERTADA': 1, 'OMITIDA': 1, 'RECHAZADA': 1}; V04 [(2, '50')]; V06 ['DOMINIO: importe <= 0']
+  [anexoe L1-i2] INICIO: origen=datos/anexoe/L1; corte vigente=C1
+  [anexoe L1-i2] RELECTURA_MD5_OK: ventas.csv: 4 filas; md5 normalizado 3db77a30b08588489636f128f97b9302
+  [anexoe L1-i2] ESQUEMA_OK: ventas.csv: OK
+  [anexoe L1-i2] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [anexoe L1-i2] CONCILIACION_OK: entrada 4 = OMITIDA 3 + RECHAZADA 1
+  [anexoe L1-i2] SIN_CAMBIOS: El estado de negocio no cambió; se conserva el corte C1
+
+>>> P3 [CONFORME] intento L1-i2 · corte C1
+    esperado: Mismo corte C1, mismos valores, nuevo intento L1-i2 registrado, 0 insertadas y 0 actualizadas
+    observado: estado SIN_CAMBIOS; corte C1; intento L1-i2; conciliación {'OMITIDA': 3, 'RECHAZADA': 1}; valores iguales=True
+  [anexoe L2-i1] INICIO: origen=datos/anexoe/L2; corte vigente=C1
+  [anexoe L2-i1] RELECTURA_MD5_OK: devoluciones.jsonl: 1 filas; md5 normalizado 184306a1f7a5e259ae84d8d700ceafd1
+  [anexoe L2-i1] ESQUEMA_OK: devoluciones.jsonl: OK
+  [anexoe L2-i1] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [anexoe L2-i1] CONCILIACION_OK: entrada 1 = INSERTADA 1
+  [anexoe L2-i1] CANDIDATO: Se preparan objetos candidatos del corte C2
+  [anexoe L2-i1] PASO_OK: curated_dims
+  [anexoe L2-i1] PASO_OK: curated_h1
+  [anexoe L2-i1] PASO_OK: curated_h2
+  [anexoe L2-i1] CONTROLES_OK: 10 controles sin bloqueos
+  [anexoe L2-i1] PUBLICADO: Corte C2 publicado con lotes L0,L1,L2
+
+>>> P4 [CONFORME] intento L2-i1 · corte C2
+    esperado: C2: febrero neto baja 4,00 por D04; enero igual (control); D04 en región Norte
+    observado: C2; feb C1 105.00 -> C2 101.00; ene C1 100.00 = C2 100.00; D04 región Norte; cambios ['D04']
+  [anexoe L3-i1] INICIO: origen=datos/anexoe/L3; corte vigente=C2
+  [anexoe L3-i1] RELECTURA_MD5_OK: ventas.csv: 1 filas; md5 normalizado 2998fa4ad3fefe598fe1554d047c4ccf
+  [anexoe L3-i1] ESQUEMA_OK: ventas.csv: OK
+  [anexoe L3-i1] RELECTURA_MD5_OK: devoluciones.jsonl: 1 filas; md5 normalizado 493a25af621dc626faf973d48758d7ad
+  [anexoe L3-i1] ESQUEMA_OK: devoluciones.jsonl: OK
+  [anexoe L3-i1] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [anexoe L3-i1] CONCILIACION_OK: entrada 1 = INSERTADA 1
+  [anexoe L3-i1] CONCILIACION_OK: entrada 1 = INSERTADA 1
+  [anexoe L3-i1] CANDIDATO: Se preparan objetos candidatos del corte C3
+  [anexoe L3-i1] PASO_OK: curated_dims
+  [anexoe L3-i1] PASO_OK: curated_h1
+  [anexoe L3-i1] INTERRUMPIDO: Flujo detenido a propósito tras 'curated_h1' (simulación P8). El puntero sigue en C2; el candidato C3 no es visible.
+
+>>> P8a [CONFORME] intento L3-i1 · corte C2
+    esperado: K1 y K2 siguen en C2: 2026-01: 100.00/0.00/100.00; 2026-02: 120.00/19.00/101.00; 2026-03: 160.00/8.00/152.00
+    observado: estado INTERRUMPIDO; corte visible C2; 2026-01: 100.00/0.00/100.00; 2026-02: 120.00/19.00/101.00; 2026-03: 160.00/8.00/152.00; filas candidatas C3 {'fact_ventas': 6, 'fact_devoluciones': 0}
+  [anexoe L3-i2] INICIO: origen=datos/anexoe/L3; corte vigente=C2
+  [anexoe L3-i2] RELECTURA_MD5_OK: ventas.csv: 1 filas; md5 normalizado 2998fa4ad3fefe598fe1554d047c4ccf
+  [anexoe L3-i2] ESQUEMA_OK: ventas.csv: OK
+  [anexoe L3-i2] RELECTURA_MD5_OK: devoluciones.jsonl: 1 filas; md5 normalizado 493a25af621dc626faf973d48758d7ad
+  [anexoe L3-i2] ESQUEMA_OK: devoluciones.jsonl: OK
+  [anexoe L3-i2] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [anexoe L3-i2] CONCILIACION_OK: entrada 1 = OMITIDA 1
+  [anexoe L3-i2] CONCILIACION_OK: entrada 1 = OMITIDA 1
+  [anexoe L3-i2] CANDIDATO: Se preparan objetos candidatos del corte C3
+  [anexoe L3-i2] PASO_OK: curated_dims
+  [anexoe L3-i2] PASO_OK: curated_h1
+  [anexoe L3-i2] PASO_OK: curated_h2
+  [anexoe L3-i2] CONTROLES_OK: 10 controles sin bloqueos
+  [anexoe L3-i2] PUBLICADO: Corte C3 publicado con lotes L0,L1,L2,L3
+
+>>> P8b [CONFORME] intento L3-i2 · corte C3
+    esperado: C3 con ambos hechos: 2026-01: 100.00/0.00/100.00; 2026-02: 120.00/19.00/101.00; 2026-03: 180.00/13.00/167.00; sin duplicados
+    observado: C3; marzo antes (Decimal('160.00'), Decimal('8.00'), Decimal('152.00')) -> después (Decimal('180.00'), Decimal('13.00'), Decimal('167.00')); duplicados {'dup_ventas': 0, 'dup_devoluciones': 0}
+
+Tabla del Anexo E por corte y mes: /home/proxius123/pc3_g2_capex/evidencias/bigquery/anexoe/ANEXO_E_resultados_por_corte.csv
+
+Resumen anexoe: 6 de 6 pruebas conformes (detalle en evidencias/bigquery/anexoe/pruebas.csv)
+===== Escenario propio =====
+Espacio propio listo: datasets g2_propio_raw, g2_propio_trusted, g2_propio_curated, g2_propio_control, g2_propio_bi
+  [propio L0-i1] INICIO: origen=datos/propio/L0; corte vigente=None
+  [propio L0-i1] RELECTURA_MD5_OK: f3_catalogo.csv: 500 filas; md5 normalizado 00b1c36210a675f2a052de2f25883274
+  [propio L0-i1] ESQUEMA_OK: f3_catalogo.csv: OK
+  [propio L0-i1] RELECTURA_MD5_OK: f4_pb.csv: 6500 filas; md5 normalizado 864c2ac6a27ef10041b952c940c740f7
+  [propio L0-i1] ESQUEMA_OK: f4_pb.csv: OK
+  [propio L0-i1] RELECTURA_MD5_OK: f1_real.csv: 1500 filas; md5 normalizado 00d4de2c837eed7e5d265b1f9e3b8f8e
+  [propio L0-i1] ESQUEMA_OK: f1_real.csv: OK
+  [propio L0-i1] RELECTURA_MD5_OK: f2_ajustes.jsonl: 60 filas; md5 normalizado 2da94bf78ef9f1e7b8e139f8b9e047d6
+  [propio L0-i1] ESQUEMA_OK: f2_ajustes.jsonl: OK
+  [propio L0-i1] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [propio L0-i1] CONCILIACION_OK: entrada 500 = INSERTADA 500
+  [propio L0-i1] CONCILIACION_OK: entrada 6500 = INSERTADA 6500
+  [propio L0-i1] CONCILIACION_OK: entrada 1500 = INSERTADA 1500
+  [propio L0-i1] CONCILIACION_OK: entrada 60 = INSERTADA 60
+  [propio L0-i1] CANDIDATO: Se preparan objetos candidatos del corte C0
+  [propio L0-i1] PASO_OK: curated_dims
+  [propio L0-i1] PASO_OK: curated_h1
+  [propio L0-i1] PASO_OK: curated_h2
+  [propio L0-i1] CONTROLES_OK: 10 controles sin bloqueos
+  [propio L0-i1] PUBLICADO: Corte C0 publicado con lotes L0
+
+>>> P1 [CONFORME] intento L0-i1 · corte C0
+    esperado: C0; 6 KPIs x 6 combinaciones mes-moneda iguales al cálculo independiente
+    observado: C0; diferencias 0: []
+  [propio L1-i1] INICIO: origen=datos/propio/L1; corte vigente=C0
+  [propio L1-i1] RELECTURA_MD5_OK: f3_catalogo.csv: 3 filas; md5 normalizado df1bb395fd1d9c1bd0500fc0d5ce2967
+  [propio L1-i1] ESQUEMA_OK: f3_catalogo.csv: OK
+  [propio L1-i1] RELECTURA_MD5_OK: f1_real.csv: 505 filas; md5 normalizado c76c102e49ee4b1145abe64b326e97b9
+  [propio L1-i1] ESQUEMA_OK: f1_real.csv: OK
+  [propio L1-i1] RELECTURA_MD5_OK: f2_ajustes.jsonl: 22 filas; md5 normalizado 4b12290490a2d0b97e947ee58da5c8ac
+  [propio L1-i1] ESQUEMA_OK: f2_ajustes.jsonl: OK
+  [propio L1-i1] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [propio L1-i1] CONCILIACION_OK: entrada 3 = INSERTADA 3
+  [propio L1-i1] CONCILIACION_OK: entrada 505 = ACTUALIZADA 1 + INSERTADA 500 + OMITIDA 1 + RECHAZADA 3
+  [propio L1-i1] CONCILIACION_OK: entrada 22 = INSERTADA 20 + RECHAZADA 2
+  [propio L1-i1] CANDIDATO: Se preparan objetos candidatos del corte C1
+  [propio L1-i1] PASO_OK: curated_dims
+  [propio L1-i1] PASO_OK: curated_h1
+  [propio L1-i1] PASO_OK: curated_h2
+  [propio L1-i1] CONTROLES_OK: 10 controles sin bloqueos
+  [propio L1-i1] PUBLICADO: Corte C1 publicado con lotes L0,L1
+
+>>> P2 [CONFORME] intento L1-i1 · corte C1
+    esperado: C1; F1 insert 500 / actualiza 1 / omite 1 / rechaza 3; F2 insert 20 / rechaza 2; F3 insert 3; la actualización aparece una sola vez (v2); 5 filas en cuarentena
+    observado: C1; f1_real {'ACTUALIZADA': 1, 'INSERTADA': 500, 'OMITIDA': 1, 'RECHAZADA': 3}; f2_ajustes {'INSERTADA': 20, 'RECHAZADA': 2}; f3_catalogo {'INSERTADA': 3}; actualización [(2, '176')]; cuarentena [('OI00142', 'DOMINIO: período fuera de 2026-01..2026-12'), ('OI09999', 'INTEGRIDAD: OI inexistente en el catálogo a la fecha'), ('OI00411', 'DOMINIO: monto negativo'), ('AJ-202604-902', 'INTEGRIDAD: OI inexistente en el catálogo a la fecha del evento'), ('AJ-202604-901', 'DOMINIO: importe <= 0')]; diferencias KPI 0
+  [propio L1-i2] INICIO: origen=datos/propio/L1; corte vigente=C1
+  [propio L1-i2] RELECTURA_MD5_OK: f3_catalogo.csv: 3 filas; md5 normalizado df1bb395fd1d9c1bd0500fc0d5ce2967
+  [propio L1-i2] ESQUEMA_OK: f3_catalogo.csv: OK
+  [propio L1-i2] RELECTURA_MD5_OK: f1_real.csv: 505 filas; md5 normalizado c76c102e49ee4b1145abe64b326e97b9
+  [propio L1-i2] ESQUEMA_OK: f1_real.csv: OK
+  [propio L1-i2] RELECTURA_MD5_OK: f2_ajustes.jsonl: 22 filas; md5 normalizado 4b12290490a2d0b97e947ee58da5c8ac
+  [propio L1-i2] ESQUEMA_OK: f2_ajustes.jsonl: OK
+  [propio L1-i2] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [propio L1-i2] CONCILIACION_OK: entrada 3 = OMITIDA 3
+  [propio L1-i2] CONCILIACION_OK: entrada 505 = OMITIDA 502 + RECHAZADA 3
+  [propio L1-i2] CONCILIACION_OK: entrada 22 = OMITIDA 20 + RECHAZADA 2
+  [propio L1-i2] SIN_CAMBIOS: El estado de negocio no cambió; se conserva el corte C1
+
+>>> P3 [CONFORME] intento L1-i2 · corte C1
+    esperado: Mismo corte C1 y mismos KPIs; nuevo intento registrado; 0 insertadas y 0 actualizadas
+    observado: estado SIN_CAMBIOS; corte C1; intento L1-i2; KPIs iguales=True; conciliación {'f3_catalogo': {'OMITIDA': 3}, 'f1_real': {'OMITIDA': 502, 'RECHAZADA': 3}, 'f2_ajustes': {'OMITIDA': 20, 'RECHAZADA': 2}}
+  [propio L2-i1] INICIO: origen=datos/propio/L2; corte vigente=C1
+  [propio L2-i1] RELECTURA_MD5_OK: f2_ajustes.jsonl: 2 filas; md5 normalizado df832d209b8093b426d15249cbdb1d12
+  [propio L2-i1] ESQUEMA_OK: f2_ajustes.jsonl: OK
+  [propio L2-i1] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [propio L2-i1] CONCILIACION_OK: entrada 2 = INSERTADA 2
+  [propio L2-i1] CANDIDATO: Se preparan objetos candidatos del corte C2
+  [propio L2-i1] PASO_OK: curated_dims
+  [propio L2-i1] PASO_OK: curated_h1
+  [propio L2-i1] PASO_OK: curated_h2
+  [propio L2-i1] CONTROLES_OK: 10 controles sin bloqueos
+  [propio L2-i1] PUBLICADO: Corte C2 publicado con lotes L0,L1,L2
+
+>>> P4 [CONFORME] intento L2-i1 · corte C2
+    esperado: C2; neto feb baja {'PEN': Decimal('0.00'), 'USD': Decimal('23.00')}; enero igual; el ajuste de OI00145 queda en la versión Discrecional aunque hoy sea Mitigación de riesgo
+    observado: C2; baja feb {'PEN': Decimal('0.00'), 'USD': Decimal('23.00')}; enero igual=True; SCD [('AJ-202602-901', 'Discrecional', 'Mitigación de riesgo')]; registros que explican la diferencia ['AJ-202602-901', 'AJ-202602-902']
+  [propio L3-i1] INICIO: origen=datos/propio/L3; corte vigente=C2
+  [propio L3-i1] RELECTURA_MD5_OK: f1_real.csv: 500 filas; md5 normalizado 33f9a9f55deb68f245d70a33f7c89e44
+  [propio L3-i1] ESQUEMA_OK: f1_real.csv: OK
+  [propio L3-i1] RELECTURA_MD5_OK: f2_ajustes.jsonl: 20 filas; md5 normalizado 18cc408c57356bcc9e1aed73a933b10c
+  [propio L3-i1] ESQUEMA_OK: f2_ajustes.jsonl: OK
+  [propio L3-i1] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [propio L3-i1] CONCILIACION_OK: entrada 500 = INSERTADA 500
+  [propio L3-i1] CONCILIACION_OK: entrada 20 = INSERTADA 20
+  [propio L3-i1] CANDIDATO: Se preparan objetos candidatos del corte C3
+  [propio L3-i1] PASO_OK: curated_dims
+  [propio L3-i1] PASO_OK: curated_h1
+  [propio L3-i1] INTERRUMPIDO: Flujo detenido a propósito tras 'curated_h1' (simulación P8). El puntero sigue en C2; el candidato C3 no es visible.
+
+>>> P8a [CONFORME] intento L3-i1 · corte C2
+    esperado: Los seis KPIs siguen en C2 (iguales al cálculo independiente de C2)
+    observado: estado INTERRUMPIDO; corte visible C2; diferencias 0; filas candidatas C3 {'fact_ejecucion': 2500, 'fact_ajuste': 0}
+  [propio L3-i2] INICIO: origen=datos/propio/L3; corte vigente=C2
+  [propio L3-i2] RELECTURA_MD5_OK: f1_real.csv: 500 filas; md5 normalizado 33f9a9f55deb68f245d70a33f7c89e44
+  [propio L3-i2] ESQUEMA_OK: f1_real.csv: OK
+  [propio L3-i2] RELECTURA_MD5_OK: f2_ajustes.jsonl: 20 filas; md5 normalizado 18cc408c57356bcc9e1aed73a933b10c
+  [propio L3-i2] ESQUEMA_OK: f2_ajustes.jsonl: OK
+  [propio L3-i2] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [propio L3-i2] CONCILIACION_OK: entrada 500 = OMITIDA 500
+  [propio L3-i2] CONCILIACION_OK: entrada 20 = OMITIDA 20
+  [propio L3-i2] CANDIDATO: Se preparan objetos candidatos del corte C3
+  [propio L3-i2] PASO_OK: curated_dims
+  [propio L3-i2] PASO_OK: curated_h1
+  [propio L3-i2] PASO_OK: curated_h2
+  [propio L3-i2] CONTROLES_OK: 10 controles sin bloqueos
+  [propio L3-i2] PUBLICADO: Corte C3 publicado con lotes L0,L1,L2,L3
+
+>>> P8b [CONFORME] intento L3-i2 · corte C3
+    esperado: C3 con ambos hechos; KPIs iguales al cálculo independiente; sin duplicados
+    observado: C3; diferencias 0; duplicados {'dup_ejecucion': 0, 'dup_ajuste': 0}
+
+>>> P6 [CONFORME] intento L3-i2 · corte C3
+    esperado: K2 al centavo y K3 con tolerancia 0,0001 entre cálculo independiente y SQL; el valor del tablero se anota en P6_conciliacion_kpis.csv
+    observado: 20 de 20 comparaciones coinciden; archivo P6_conciliacion_kpis.csv
+
+Resumen propio: 7 de 7 pruebas conformes (detalle en evidencias/bigquery/propio/pruebas.csv)
+===== Escenario prueba =====
+Espacio prueba listo: datasets g2_prueba_raw, g2_prueba_trusted, g2_prueba_curated, g2_prueba_control, g2_prueba_bi
+  [prueba L0-i1] INICIO: origen=datos/prueba/L0; corte vigente=None
+  [prueba L0-i1] RELECTURA_MD5_OK: f3_catalogo.csv: 500 filas; md5 normalizado 00b1c36210a675f2a052de2f25883274
+  [prueba L0-i1] ESQUEMA_OK: f3_catalogo.csv: OK
+  [prueba L0-i1] RELECTURA_MD5_OK: f4_pb.csv: 6500 filas; md5 normalizado 864c2ac6a27ef10041b952c940c740f7
+  [prueba L0-i1] ESQUEMA_OK: f4_pb.csv: OK
+  [prueba L0-i1] RELECTURA_MD5_OK: f1_real.csv: 1500 filas; md5 normalizado 00d4de2c837eed7e5d265b1f9e3b8f8e
+  [prueba L0-i1] ESQUEMA_OK: f1_real.csv: OK
+  [prueba L0-i1] RELECTURA_MD5_OK: f2_ajustes.jsonl: 60 filas; md5 normalizado 2da94bf78ef9f1e7b8e139f8b9e047d6
+  [prueba L0-i1] ESQUEMA_OK: f2_ajustes.jsonl: OK
+  [prueba L0-i1] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [prueba L0-i1] CONCILIACION_OK: entrada 500 = INSERTADA 500
+  [prueba L0-i1] CONCILIACION_OK: entrada 6500 = INSERTADA 6500
+  [prueba L0-i1] CONCILIACION_OK: entrada 1500 = INSERTADA 1500
+  [prueba L0-i1] CONCILIACION_OK: entrada 60 = INSERTADA 60
+  [prueba L0-i1] CANDIDATO: Se preparan objetos candidatos del corte C0
+  [prueba L0-i1] PASO_OK: curated_dims
+  [prueba L0-i1] PASO_OK: curated_h1
+  [prueba L0-i1] PASO_OK: curated_h2
+  [prueba L0-i1] CONTROLES_OK: 10 controles sin bloqueos
+  [prueba L0-i1] PUBLICADO: Corte C0 publicado con lotes L0
+  [prueba L1-i1] INICIO: origen=datos/prueba/L1_sin_monto; corte vigente=C0
+  [prueba L1-i1] RELECTURA_MD5_OK: f3_catalogo.csv: 3 filas; md5 normalizado df1bb395fd1d9c1bd0500fc0d5ce2967
+  [prueba L1-i1] ESQUEMA_OK: f3_catalogo.csv: OK
+  [prueba L1-i1] RELECTURA_MD5_OK: f1_real.csv: 505 filas; md5 normalizado 72ae73f5b3e2eb16c6d6788338067525
+  [prueba L1-i1] ESQUEMA_RECHAZADO: f1_real.csv: ESQUEMA: falta el campo obligatorio monto
+  [prueba L1-i1] RELECTURA_MD5_OK: f2_ajustes.jsonl: 22 filas; md5 normalizado 4b12290490a2d0b97e947ee58da5c8ac
+  [prueba L1-i1] ESQUEMA_OK: f2_ajustes.jsonl: OK
+  [prueba L1-i1] RECHAZADO: f1_real.csv: ESQUEMA: falta el campo obligatorio monto. Se conserva el corte vigente C0
+
+>>> P5a [CONFORME] intento L1-i1 · corte C0
+    esperado: Archivo rechazado por esquema con motivo; se conserva el último corte válido C0
+    observado: estado RECHAZADO_ESQUEMA; motivo f1_real.csv: ESQUEMA: falta el campo obligatorio monto; corte vigente C0
+  [prueba L1-i2] INICIO: origen=datos/prueba/L1; corte vigente=C0
+  [prueba L1-i2] RELECTURA_MD5_OK: f3_catalogo.csv: 3 filas; md5 normalizado df1bb395fd1d9c1bd0500fc0d5ce2967
+  [prueba L1-i2] ESQUEMA_OK: f3_catalogo.csv: OK
+  [prueba L1-i2] RELECTURA_MD5_OK: f1_real.csv: 505 filas; md5 normalizado c76c102e49ee4b1145abe64b326e97b9
+  [prueba L1-i2] ESQUEMA_OK: f1_real.csv: OK
+  [prueba L1-i2] RELECTURA_MD5_OK: f2_ajustes.jsonl: 22 filas; md5 normalizado 4b12290490a2d0b97e947ee58da5c8ac
+  [prueba L1-i2] ESQUEMA_OK: f2_ajustes.jsonl: OK
+  [prueba L1-i2] TRUSTED_OK: Capa trusted reconstruida y cuarentena actualizada
+  [prueba L1-i2] CONCILIACION_OK: entrada 3 = INSERTADA 3
+  [prueba L1-i2] CONCILIACION_OK: entrada 505 = ACTUALIZADA 1 + INSERTADA 500 + OMITIDA 1 + RECHAZADA 3
+  [prueba L1-i2] CONCILIACION_OK: entrada 22 = INSERTADA 20 + RECHAZADA 2
+  [prueba L1-i2] CANDIDATO: Se preparan objetos candidatos del corte C1
+  [prueba L1-i2] PASO_OK: curated_dims
+  [prueba L1-i2] PASO_OK: curated_h1
+  [prueba L1-i2] PASO_OK: curated_h2
+  [prueba L1-i2] CONTROLES_OK: 10 controles sin bloqueos
+  [prueba L1-i2] PUBLICADO: Corte C1 publicado con lotes L0,L1
+
+>>> P5b [CONFORME] intento L1-i2 · corte C1
+    esperado: Recuperación: el lote corregido se publica como C1
+    observado: estado PUBLICADO; corte C1; intento L1-i2
+
+Resumen prueba: 2 de 2 pruebas conformes (detalle en evidencias/bigquery/prueba/pruebas.csv)
+===== FinOps P7 (consultas equivalentes) =====
+  [propio -] FINOPS: Q1 vs Q2 resultados iguales=True; detalle en P7_finops.csv
+Comparación guardada en /home/proxius123/pc3_g2_capex/evidencias/bigquery/propio/P7_finops.csv
+  Q1_vista_sobre_hechos: dry-run 1142696 B | procesados 1142696 B | facturados 41943040 B | 202 ms | cache False
+  Q2_tabla_agregada: dry-run 460 B | procesados 460 B | facturados 10485760 B | 146 ms | cache False
+  Resultados iguales: True

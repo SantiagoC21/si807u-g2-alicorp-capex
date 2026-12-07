@@ -1,0 +1,5 @@
+archivo,filas,md5,job_id_extraccion,corte_origen,moneda,meses,ts_utc
+datos/pc4val/L0/f1_real.csv,717,7ef86b5590a84bf34d2c3e317656c5f1,cfdf89fc-ff92-423d-b359-76fbebaf307f,g2_propio · C3,PEN,2026-01..2026-03,2026-11-30T08:31:11+00:00
+datos/pc4val/L0/f2_ajustes.jsonl,25,4b01cd4c690c89a6bfdc8d1264c4a8ab,e486bba7-fda0-4029-a140-ddb6f29d6d14,g2_propio · C3,PEN,2026-01..2026-03,2026-11-30T08:31:11+00:00
+datos/pc4val/L0/f3_catalogo.csv,239,be7936d0f8ef28ca9fa88e129328cbe6,48a0e227-e77c-4990-84b9-1578acb93e85,g2_propio · C3,PEN,2026-01..2026-03,2026-11-30T08:31:11+00:00
+datos/pc4val/L0/f4_pb.csv,717,cbf2e422aaf30c7aae9ed3fb276c4bfb,48902fe3-5652-4a1f-80d1-e14e31ba4211,g2_propio · C3,PEN,2026-01..2026-03,2026-11-30T08:31:11+00:00

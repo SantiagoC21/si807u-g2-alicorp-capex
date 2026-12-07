@@ -1,0 +1,2 @@
+# Ejecución en la nube (Cloud Shell): cliente oficial de BigQuery
+google-cloud-bigquery>=3.11

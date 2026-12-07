@@ -1,0 +1,85 @@
+seq,intento_id,evento,corte_id,detalle,ts
+2,L1-i1,INICIO,C0,origen=datos/pc4val/L1; corte vigente=C0,2026-11-30 19:33:33
+2,L1-i1,RELECTURA_MD5_OK,,f3_catalogo.csv: 1 filas; md5 normalizado e8d87013ab6acc4fed4b70e06f09aa74,2026-11-30 19:33:47
+2,L1-i1,ESQUEMA_OK,,f3_catalogo.csv: OK,2026-11-30 19:33:47
+2,L1-i1,RELECTURA_MD5_OK,,f1_real.csv: 2 filas; md5 normalizado b6bce27c32e0266341249c68469ca163,2026-11-30 19:33:59
+2,L1-i1,ESQUEMA_OK,,f1_real.csv: OK,2026-11-30 19:33:59
+2,L1-i1,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,2026-11-30 19:34:30
+2,L1-i1,CONCILIACION_OK,,entrada 1 = INSERTADA 1,2026-11-30 19:34:34
+2,L1-i1,CONCILIACION_OK,,entrada 2 = ACTUALIZADA 1 + INSERTADA 1,2026-11-30 19:34:38
+2,L1-i1,CANDIDATO,C1_L1,Se preparan objetos candidatos del corte C1_L1,2026-11-30 19:34:41
+2,L1-i1,PASO_OK,C1_L1,curated_dims,2026-11-30 19:34:45
+2,L1-i1,PASO_OK,C1_L1,curated_h1,2026-11-30 19:34:48
+2,L1-i1,PASO_OK,C1_L1,curated_h2,2026-11-30 19:34:50
+2,L1-i1,CANDIDATO_LISTO,C1_L1,Candidato C1_L1 validado sobre la base C0; en espera,2026-11-30 19:34:54
+2,L1-i1,CONTROLES_OK,C1_L1,11 controles sin bloqueos,2026-11-30 19:34:54
+2,L1-i1,PUBLICADO,C1_L1,"Corte C1_L1 publicado con lotes L0,L1",2026-11-30 19:39:28
+3,L2-i1,INICIO,C0,origen=datos/pc4val/L2; corte vigente=C0,2026-11-30 19:35:23
+3,L2-i1,ESQUEMA_OK,,f3_catalogo.csv: OK,2026-11-30 19:35:42
+3,L2-i1,RELECTURA_MD5_OK,,f3_catalogo.csv: 1 filas; md5 normalizado 61a949451d7354a5080af7319a35df31,2026-11-30 19:35:42
+3,L2-i1,RELECTURA_MD5_OK,,f1_real.csv: 1 filas; md5 normalizado 81d95ae038ddacebbee3ee2de64995a6,2026-11-30 19:35:49
+3,L2-i1,ESQUEMA_OK,,f1_real.csv: OK,2026-11-30 19:35:49
+3,L2-i1,RELECTURA_MD5_OK,,f2_ajustes.jsonl: 1 filas; md5 normalizado 81bfa4c7d245a0977408d79edeac7ded,2026-11-30 19:35:57
+3,L2-i1,ESQUEMA_OK,,f2_ajustes.jsonl: OK,2026-11-30 19:35:57
+3,L2-i1,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,2026-11-30 19:36:33
+3,L2-i1,CONCILIACION_OK,,entrada 1 = INSERTADA 1,2026-11-30 19:36:37
+3,L2-i1,CONCILIACION_OK,,entrada 1 = ACTUALIZADA 1,2026-11-30 19:36:41
+3,L2-i1,CONCILIACION_OK,,entrada 1 = INSERTADA 1,2026-11-30 19:36:44
+3,L2-i1,CANDIDATO,C1_L2,Se preparan objetos candidatos del corte C1_L2,2026-11-30 19:36:48
+3,L2-i1,PASO_OK,C1_L2,curated_dims,2026-11-30 19:36:52
+3,L2-i1,PASO_OK,C1_L2,curated_h1,2026-11-30 19:36:53
+3,L2-i1,PASO_OK,C1_L2,curated_h2,2026-11-30 19:36:56
+3,L2-i1,CONTROLES_OK,C1_L2,11 controles sin bloqueos,2026-11-30 19:37:00
+3,L2-i1,CANDIDATO_LISTO,C1_L2,Candidato C1_L2 validado sobre la base C0; en espera,2026-11-30 19:37:00
+3,L2-i1,BASE_OBSOLETA,C0,"El candidato C1_L2 se preparó sobre C0, pero el corte visible cambió; no se publica",2026-11-30 19:39:49
+3,L2-i1,NO_PUBLICADO,C0,Candidato C1_L2 descartado por base obsoleta; reprocesar sobre el corte vigente,2026-11-30 19:39:49
+4,L2-i2,INICIO,C1_L1,origen=datos/pc4val/L2; corte vigente=C1_L1,2026-11-30 19:40:50
+4,L2-i2,RELECTURA_MD5_OK,,f3_catalogo.csv: 1 filas; md5 normalizado 61a949451d7354a5080af7319a35df31,2026-11-30 19:41:05
+4,L2-i2,ESQUEMA_OK,,f3_catalogo.csv: OK,2026-11-30 19:41:05
+4,L2-i2,ESQUEMA_OK,,f1_real.csv: OK,2026-11-30 19:41:13
+4,L2-i2,RELECTURA_MD5_OK,,f1_real.csv: 1 filas; md5 normalizado 81d95ae038ddacebbee3ee2de64995a6,2026-11-30 19:41:13
+4,L2-i2,ESQUEMA_OK,,f2_ajustes.jsonl: OK,2026-11-30 19:41:24
+4,L2-i2,RELECTURA_MD5_OK,,f2_ajustes.jsonl: 1 filas; md5 normalizado 81bfa4c7d245a0977408d79edeac7ded,2026-11-30 19:41:24
+4,L2-i2,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,2026-11-30 19:41:52
+4,L2-i2,CONCILIACION_OK,,entrada 1 = INSERTADA 1,2026-11-30 19:41:56
+4,L2-i2,CONCILIACION_OK,,entrada 1 = ACTUALIZADA 1,2026-11-30 19:42:00
+4,L2-i2,CONCILIACION_OK,,entrada 1 = INSERTADA 1,2026-11-30 19:42:12
+4,L2-i2,CANDIDATO,C2_L2,Se preparan objetos candidatos del corte C2_L2,2026-11-30 19:42:16
+4,L2-i2,PASO_OK,C2_L2,curated_dims,2026-11-30 19:42:20
+4,L2-i2,PASO_OK,C2_L2,curated_h1,2026-11-30 19:42:22
+4,L2-i2,PASO_OK,C2_L2,curated_h2,2026-11-30 19:42:24
+4,L2-i2,CONTROLES_OK,C2_L2,11 controles sin bloqueos,2026-11-30 19:42:28
+4,L2-i2,INTERRUMPIDO,C1_L1,Interrupción simulada tras hacer visible C2_L2 y antes de confirmar el éxito,2026-11-30 19:42:30
+5,L2-i3,INICIO,C2_L2,origen=datos/pc4val/L2; corte vigente=C2_L2,2026-11-30 19:45:46
+5,L2-i3,RELECTURA_MD5_OK,,f3_catalogo.csv: 1 filas; md5 normalizado 61a949451d7354a5080af7319a35df31,2026-11-30 19:46:04
+5,L2-i3,ESQUEMA_OK,,f3_catalogo.csv: OK,2026-11-30 19:46:04
+5,L2-i3,RELECTURA_MD5_OK,,f1_real.csv: 1 filas; md5 normalizado 81d95ae038ddacebbee3ee2de64995a6,2026-11-30 19:46:14
+5,L2-i3,ESQUEMA_OK,,f1_real.csv: OK,2026-11-30 19:46:14
+5,L2-i3,RELECTURA_MD5_OK,,f2_ajustes.jsonl: 1 filas; md5 normalizado 81bfa4c7d245a0977408d79edeac7ded,2026-11-30 19:46:23
+5,L2-i3,ESQUEMA_OK,,f2_ajustes.jsonl: OK,2026-11-30 19:46:23
+5,L2-i3,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,2026-11-30 19:46:54
+5,L2-i3,CONCILIACION_OK,,entrada 1 = OMITIDA 1,2026-11-30 19:46:59
+5,L2-i3,CONCILIACION_OK,,entrada 1 = OMITIDA 1,2026-11-30 19:47:02
+5,L2-i3,CONCILIACION_OK,,entrada 1 = OMITIDA 1,2026-11-30 19:47:06
+5,L2-i3,CONFIRMACION_RECUPERADA,C2_L2,El corte C2_L2 ya estaba visible; se completa su registro sin nueva publicación,2026-11-30 19:47:12
+6,L1-i2,INICIO,C2_L2,origen=datos/pc4val/L1; corte vigente=C2_L2,2026-11-30 19:51:02
+6,L1-i2,RELECTURA_MD5_OK,,f3_catalogo.csv: 1 filas; md5 normalizado e8d87013ab6acc4fed4b70e06f09aa74,2026-11-30 19:51:16
+6,L1-i2,ESQUEMA_OK,,f3_catalogo.csv: OK,2026-11-30 19:51:16
+6,L1-i2,ESQUEMA_OK,,f1_real.csv: OK,2026-11-30 19:51:25
+6,L1-i2,RELECTURA_MD5_OK,,f1_real.csv: 2 filas; md5 normalizado b6bce27c32e0266341249c68469ca163,2026-11-30 19:51:25
+6,L1-i2,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,2026-11-30 19:51:52
+6,L1-i2,CONCILIACION_OK,,entrada 1 = OMITIDA 1,2026-11-30 19:51:56
+6,L1-i2,CONCILIACION_OK,,entrada 2 = OMITIDA 2,2026-11-30 19:52:01
+6,L1-i2,SIN_CAMBIOS,C2_L2,El estado de negocio no cambió; se conserva el corte C2_L2,2026-11-30 19:52:05
+7,L1-i3,INICIO,C2_L2,origen=datos/pc4val/L1_alterado; corte vigente=C2_L2,2026-11-30 19:52:16
+7,L1-i3,OPERACION_RECHAZADA,C2_L2,El ID de operación pc4val:L1 ya se usó con otra huella; se conserva C2_L2,2026-11-30 19:52:22
+8,L3-i1,INICIO,C2_L2,origen=datos/pc4val/L3; corte vigente=C2_L2,2026-11-30 19:54:14
+8,L3-i1,RELECTURA_MD5_OK,,f3_catalogo.csv: 2 filas; md5 normalizado 532abaf7758c6e0bccf9db9623764486,2026-11-30 19:54:29
+8,L3-i1,ESQUEMA_OK,,f3_catalogo.csv: OK,2026-11-30 19:54:29
+8,L3-i1,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,2026-11-30 19:54:58
+8,L3-i1,CONCILIACION_OK,,entrada 2 = ACTUALIZADA 1 + INSERTADA 1,2026-11-30 19:55:01
+8,L3-i1,CANDIDATO,C3_L3,Se preparan objetos candidatos del corte C3_L3,2026-11-30 19:55:05
+8,L3-i1,PASO_OK,C3_L3,curated_dims,2026-11-30 19:55:08
+8,L3-i1,PASO_OK,C3_L3,curated_h1,2026-11-30 19:55:11
+8,L3-i1,PASO_OK,C3_L3,curated_h2,2026-11-30 19:55:13
+8,L3-i1,NO_PUBLICADO,C2_L2,DOMINIO: Vigencias de OI sin solapamiento (1); UNICIDAD: Una fila por OI y mes en fact_ejecucion (1); CONCILIACION: Monto real trusted = monto real candidato (-120); VIGENCIA: Cada hecho con exactamente una versión de OI aplicable en su fecha de negocio (1). Se conserva C2_L2,2026-11-30 19:55:17

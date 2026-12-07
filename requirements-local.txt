@@ -1,0 +1,3 @@
+# Solo para el contraste local (no es evidencia en la nube)
+duckdb>=1.0
+sqlglot>=25

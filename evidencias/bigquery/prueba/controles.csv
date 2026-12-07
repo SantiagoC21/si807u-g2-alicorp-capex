@@ -1,0 +1,31 @@
+espacio,seq,lote_id,intento_id,corte_id,control,regla,umbral,observado,estado,severidad,accion,ts
+prueba,1,L0,L0-i1,,ESQUEMA,"Contrato f3_catalogo v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-23T19:13:46+00:00
+prueba,1,L0,L0-i1,,ESQUEMA,"Contrato f4_pb v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-23T19:14:00+00:00
+prueba,1,L0,L0-i1,,ESQUEMA,"Contrato f1_real v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-23T19:14:12+00:00
+prueba,1,L0,L0-i1,,ESQUEMA,"Contrato f2_ajustes v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-23T19:14:28+00:00
+prueba,1,L0,L0-i1,C0,UNICIDAD,Una fila por OI y mes en fact_ejecucion,0 duplicados,0,OK,BLOQUEANTE,No publicar; revisar regla de versión,2026-11-23T19:15:17+00:00
+prueba,1,L0,L0-i1,C0,UNICIDAD,Una fila por evento en fact_ajuste,0 duplicados,0,OK,BLOQUEANTE,No publicar,2026-11-23T19:15:17+00:00
+prueba,1,L0,L0-i1,C0,COMPLETITUD,Hechos con versión de OI asignada a su fecha de negocio (SCD),0 filas sin versión,0,OK,BLOQUEANTE,No publicar; revisar vigencias del catálogo,2026-11-23T19:15:17+00:00
+prueba,1,L0,L0-i1,C0,INTEGRIDAD,Ajustes con OI presente en dim_oi del mismo corte,0 huérfanos,0,OK,BLOQUEANTE,No publicar,2026-11-23T19:15:17+00:00
+prueba,1,L0,L0-i1,C0,DOMINIO,Montos reales >= 0 e importes de ajuste > 0,0 filas,0,OK,BLOQUEANTE,No publicar,2026-11-23T19:15:17+00:00
+prueba,1,L0,L0-i1,C0,DOMINIO,Vigencias de OI sin solapamiento,0 solapes,0,OK,BLOQUEANTE,No publicar; corregir catálogo,2026-11-23T19:15:17+00:00
+prueba,1,L0,L0-i1,C0,CONCILIACION,Monto real trusted = monto real candidato,"diferencia 0,00",0,OK,BLOQUEANTE,No publicar,2026-11-23T19:15:17+00:00
+prueba,1,L0,L0-i1,C0,CONCILIACION,Importe de ajustes trusted = importe candidato,"diferencia 0,00",0,OK,BLOQUEANTE,No publicar,2026-11-23T19:15:17+00:00
+prueba,1,L0,L0-i1,C0,CUARENTENA,Filas rechazadas del intento / filas recibidas,<= 30 %,0 de 8560,OK,BLOQUEANTE,"Si se supera, el archivo se considera defectuoso y no se publica",2026-11-23T19:15:17+00:00
+prueba,1,L0,L0-i1,C0,OPORTUNIDAD,Registros del intento con fecha de negocio en período ya publicado,informativo,0,OK,INFORMATIVO,Marcar el período como revisado en el tablero,2026-11-23T19:15:17+00:00
+prueba,2,L1,L1-i1,C0,ESQUEMA,"Contrato f3_catalogo v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-23T19:15:37+00:00
+prueba,2,L1,L1-i1,C0,ESQUEMA,"Contrato f1_real v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,ESQUEMA: falta el campo obligatorio monto,FALLA,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-23T19:15:45+00:00
+prueba,2,L1,L1-i1,C0,ESQUEMA,"Contrato f2_ajustes v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-23T19:15:53+00:00
+prueba,3,L1,L1-i2,C0,ESQUEMA,"Contrato f3_catalogo v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-23T19:16:12+00:00
+prueba,3,L1,L1-i2,C0,ESQUEMA,"Contrato f1_real v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-23T19:16:20+00:00
+prueba,3,L1,L1-i2,C0,ESQUEMA,"Contrato f2_ajustes v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-23T19:16:30+00:00
+prueba,3,L1,L1-i2,C1,UNICIDAD,Una fila por OI y mes en fact_ejecucion,0 duplicados,0,OK,BLOQUEANTE,No publicar; revisar regla de versión,2026-11-23T19:17:15+00:00
+prueba,3,L1,L1-i2,C1,UNICIDAD,Una fila por evento en fact_ajuste,0 duplicados,0,OK,BLOQUEANTE,No publicar,2026-11-23T19:17:15+00:00
+prueba,3,L1,L1-i2,C1,COMPLETITUD,Hechos con versión de OI asignada a su fecha de negocio (SCD),0 filas sin versión,0,OK,BLOQUEANTE,No publicar; revisar vigencias del catálogo,2026-11-23T19:17:15+00:00
+prueba,3,L1,L1-i2,C1,INTEGRIDAD,Ajustes con OI presente en dim_oi del mismo corte,0 huérfanos,0,OK,BLOQUEANTE,No publicar,2026-11-23T19:17:15+00:00
+prueba,3,L1,L1-i2,C1,DOMINIO,Montos reales >= 0 e importes de ajuste > 0,0 filas,0,OK,BLOQUEANTE,No publicar,2026-11-23T19:17:15+00:00
+prueba,3,L1,L1-i2,C1,DOMINIO,Vigencias de OI sin solapamiento,0 solapes,0,OK,BLOQUEANTE,No publicar; corregir catálogo,2026-11-23T19:17:15+00:00
+prueba,3,L1,L1-i2,C1,CONCILIACION,Monto real trusted = monto real candidato,"diferencia 0,00",0,OK,BLOQUEANTE,No publicar,2026-11-23T19:17:15+00:00
+prueba,3,L1,L1-i2,C1,CONCILIACION,Importe de ajustes trusted = importe candidato,"diferencia 0,00",0,OK,BLOQUEANTE,No publicar,2026-11-23T19:17:15+00:00
+prueba,3,L1,L1-i2,C1,CUARENTENA,Filas rechazadas del intento / filas recibidas,<= 30 %,5 de 530,OK,BLOQUEANTE,"Si se supera, el archivo se considera defectuoso y no se publica",2026-11-23T19:17:15+00:00
+prueba,3,L1,L1-i2,C1,OPORTUNIDAD,Registros del intento con fecha de negocio en período ya publicado,informativo,1,OK,INFORMATIVO,Marcar el período como revisado en el tablero,2026-11-23T19:17:15+00:00

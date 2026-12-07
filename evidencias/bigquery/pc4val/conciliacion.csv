@@ -1,0 +1,22 @@
+seq,intento,fuente,resultado,detalle,filas
+1,L0-i1,f3_catalogo,INSERTADA,Clave nueva,239
+1,L0-i1,f4_pb,INSERTADA,Clave nueva,717
+1,L0-i1,f1_real,INSERTADA,Clave nueva,717
+1,L0-i1,f2_ajustes,INSERTADA,Clave nueva,25
+2,L1-i1,f3_catalogo,INSERTADA,Clave nueva,1
+2,L1-i1,f1_real,ACTUALIZADA,Versión mayor reemplaza a la vigente,1
+2,L1-i1,f1_real,INSERTADA,Clave nueva,1
+3,L2-i1,f3_catalogo,INSERTADA,Clave nueva,1
+3,L2-i1,f1_real,ACTUALIZADA,Versión mayor reemplaza a la vigente,1
+3,L2-i1,f2_ajustes,INSERTADA,Clave nueva,1
+4,L2-i2,f3_catalogo,INSERTADA,Clave nueva,1
+4,L2-i2,f1_real,ACTUALIZADA,Versión mayor reemplaza a la vigente,1
+4,L2-i2,f2_ajustes,INSERTADA,Clave nueva,1
+5,L2-i3,f3_catalogo,OMITIDA,Sin cambios: ya registrado en un intento previo,1
+5,L2-i3,f1_real,OMITIDA,Sin cambios: ya registrado en un intento previo,1
+5,L2-i3,f2_ajustes,OMITIDA,Sin cambios: ya registrado en un intento previo,1
+6,L1-i2,f3_catalogo,OMITIDA,Sin cambios: ya registrado en un intento previo,1
+6,L1-i2,f1_real,OMITIDA,Sin cambios: ya registrado en un intento previo,1
+6,L1-i2,f1_real,OMITIDA,Versión menor o igual a la vigente,1
+8,L3-i1,f3_catalogo,ACTUALIZADA,Versión mayor reemplaza a la vigente,1
+8,L3-i1,f3_catalogo,INSERTADA,Clave nueva,1

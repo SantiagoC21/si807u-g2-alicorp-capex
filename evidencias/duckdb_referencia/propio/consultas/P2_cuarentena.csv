@@ -1,0 +1,6 @@
+fuente,clave,motivo_rechazo
+f1_real,OI00142,DOMINIO: período fuera de 2026-01..2026-12
+f1_real,OI00411,DOMINIO: monto negativo
+f1_real,OI09999,INTEGRIDAD: OI inexistente en el catálogo a la fecha
+f2_ajustes,AJ-202604-901,DOMINIO: importe <= 0
+f2_ajustes,AJ-202604-902,INTEGRIDAD: OI inexistente en el catálogo a la fecha del evento

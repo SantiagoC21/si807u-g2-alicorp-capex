@@ -1,0 +1,123 @@
+{
+  "fuente": "f3_catalogo",
+  "version_contrato": "1.0",
+  "espacio_tipo": "propio",
+  "descripcion": "Catálogo maestro de órdenes de inversión con vigencias (base de la SCD tipo 2).",
+  "propietario": "Gerencia de Gestión de Inversiones – maestro de proyectos",
+  "origen": "Libro del caso, hoja Atributos_OI, sin campos sensibles. vigente_desde, fecha_actualizacion_origen y la reclasificación de 3 OI en L1 son simuladas.",
+  "simulado": "parcial",
+  "formato": "csv",
+  "codificacion": "utf-8",
+  "encabezado": true,
+  "separador": ",",
+  "mecanismo_extraccion": "Extracto de la tabla maestra (snapshot inicial en L0 y deltas en lotes siguientes).",
+  "frecuencia": "A demanda; cada cambio trae su fecha de vigencia",
+  "zona_horaria": "America/Lima",
+  "fechas": {
+    "evento": "vigente_desde (inicio de vigencia, incluido)",
+    "actualizacion_origen": "fecha_actualizacion_origen",
+    "ingesta": "ts_ingesta (UTC; la asigna el orquestador al cargar raw)"
+  },
+  "clave_negocio": [
+    "oi",
+    "vigente_desde"
+  ],
+  "regla_version": "Para la misma OI y vigente_desde gana la fecha_actualizacion_origen más reciente. La vigencia termina (excluida) donde empieza la siguiente versión.",
+  "campos": [
+    {
+      "nombre": "oi",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "nombre_proyecto",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "frente",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "clasificacion",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": "Discrecional | Mitigación de riesgo | Obligatorio"
+    },
+    {
+      "nombre": "tipo_objetivo",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "sociedad",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "pais",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "tipo_inversion",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": "PI | API | Carry"
+    },
+    {
+      "nombre": "estado",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "anio_inicio",
+      "tipo": "INT64",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "prioridad",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "area_solicitante",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "moneda",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": "PEN | USD"
+    },
+    {
+      "nombre": "vigente_desde",
+      "tipo": "DATE",
+      "obligatorio": true,
+      "regla": "AAAA-MM-DD"
+    },
+    {
+      "nombre": "fecha_actualizacion_origen",
+      "tipo": "DATE",
+      "obligatorio": true,
+      "regla": "AAAA-MM-DD"
+    }
+  ],
+  "cambios_esquema_admitidos": "Se admite agregar columnas o claves opcionales al final. Quitar, renombrar o reordenar un campo obligatorio rechaza el archivo completo (control de esquema, severidad BLOQUEANTE).",
+  "volumen_esperado": "500 OI",
+  "campos_sensibles": [
+    "Excluidos en la extracción: Sponsor, Usuario Creador, Código FAST, Código SAP, Centro Costo, Comentario Operativo"
+  ]
+}

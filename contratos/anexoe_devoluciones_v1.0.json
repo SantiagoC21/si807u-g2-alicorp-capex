@@ -1,0 +1,54 @@
+{
+  "fuente": "devoluciones",
+  "version_contrato": "1.0",
+  "espacio_tipo": "anexoe",
+  "descripcion": "Eventos de devolución del Anexo E (hecho 2).",
+  "propietario": "Docente (datos ficticios del Anexo E)",
+  "origen": "Guía PC3, Anexo E, tabla de devoluciones",
+  "simulado": "total (ficticio)",
+  "formato": "jsonl",
+  "codificacion": "utf-8",
+  "encabezado": false,
+  "separador": null,
+  "mecanismo_extraccion": "Archivo JSON Lines por lote",
+  "frecuencia": "Por lote",
+  "zona_horaria": "America/Lima",
+  "fechas": {
+    "evento": "fecha_devolucion",
+    "actualizacion_origen": "no informada",
+    "ingesta": "ts_ingesta (UTC; la asigna el orquestador al cargar raw)"
+  },
+  "clave_negocio": [
+    "evento"
+  ],
+  "regla_version": "Un evento se registra una vez (primero recibido).",
+  "campos": [
+    {
+      "nombre": "evento",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "linea",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": "Debe referenciar una línea de venta válida"
+    },
+    {
+      "nombre": "fecha_devolucion",
+      "tipo": "DATE",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "importe",
+      "tipo": "NUMERIC",
+      "obligatorio": true,
+      "regla": "> 0; PEN"
+    }
+  ],
+  "cambios_esquema_admitidos": "Se admite agregar columnas o claves opcionales al final. Quitar, renombrar o reordenar un campo obligatorio rechaza el archivo completo (control de esquema, severidad BLOQUEANTE).",
+  "volumen_esperado": "1 a 3 eventos por lote",
+  "campos_sensibles": []
+}

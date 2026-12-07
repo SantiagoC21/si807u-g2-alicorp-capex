@@ -1,0 +1,30 @@
+flowchart LR
+  subgraph ORIGEN["Fuentes por lote (L0-L3)"]
+    F1["F1 Real mensual<br/>CSV"]
+    F2["F2 Ajustes<br/>JSON Lines (simulada)"]
+    F3["F3 Catálogo OI<br/>extracto de tabla (CSV)"]
+    F4["PB 2026<br/>CSV"]
+  end
+  subgraph GCP["Google Cloud · proyecto del grupo · BigQuery ubicación US (sandbox)"]
+    CS["Cloud Shell<br/>orquestador Python pc3.py<br/>parámetros: espacio, lote, intento"]
+    subgraph ESP["Espacio aislado por prefijo: g2_propio · g2_anexoe · g2_prueba"]
+      RAW[("raw<br/>archivo recibido línea a línea<br/>+ MD5 + intento")]
+      TRU[("trusted<br/>tipado, validado,<br/>versión vigente + cuarentena")]
+      CUR[("curated<br/>dims SCD-2, hechos por corte_id,<br/>puntero corte_publicado")]
+      CTL[("control<br/>bitácora, intentos, controles,<br/>conciliación, jobs, pruebas")]
+      BI[("bi<br/>vistas KPI versionadas<br/>(dataset autorizado)")]
+    end
+  end
+  PBI["Power BI Desktop<br/>conector Google BigQuery<br/>vistas ejecutiva y diagnóstica"]
+  ADM(["Identidad admin/ingesta<br/>cuenta Google del grupo"])
+  LEC(["Identidad BI solo lectura<br/>segunda cuenta Google"])
+  F1 & F2 & F3 & F4 --> CS
+  CS -->|"1 contrato + load job"| RAW
+  RAW -->|"2 CREATE OR REPLACE"| TRU
+  TRU -->|"3 candidato del corte"| CUR
+  CUR -->|"4 controles · 5 puntero"| BI
+  CS -.-> CTL
+  BI -->|"lectura"| PBI
+  ADM -.->|"propietario"| CS
+  LEC -.->|"READER en bi + jobUser"| PBI
+  LEC -. "denegado" .-> RAW

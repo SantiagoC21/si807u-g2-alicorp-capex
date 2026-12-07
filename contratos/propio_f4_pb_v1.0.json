@@ -1,0 +1,68 @@
+{
+  "fuente": "f4_pb",
+  "version_contrato": "1.0",
+  "espacio_tipo": "propio",
+  "descripcion": "Presupuesto base (PB) 2026 mensual por OI; denominador del avance.",
+  "propietario": "Gerencia de Planeamiento Financiero",
+  "origen": "Libro del caso, hoja PB_2026 (13 meses; el 13 es carry).",
+  "simulado": "parcial (version y fecha simuladas)",
+  "formato": "csv",
+  "codificacion": "utf-8",
+  "encabezado": true,
+  "separador": ",",
+  "mecanismo_extraccion": "Archivo CSV cargado una vez en L0.",
+  "frecuencia": "Anual",
+  "zona_horaria": "America/Lima",
+  "fechas": {
+    "evento": "anio + nro_mes",
+    "actualizacion_origen": "fecha_actualizacion_origen",
+    "ingesta": "ts_ingesta (UTC; la asigna el orquestador al cargar raw)"
+  },
+  "clave_negocio": [
+    "oi",
+    "anio",
+    "nro_mes"
+  ],
+  "regla_version": "Gana la mayor version.",
+  "campos": [
+    {
+      "nombre": "oi",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "anio",
+      "tipo": "INT64",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "nro_mes",
+      "tipo": "INT64",
+      "obligatorio": true,
+      "regla": "1 a 13"
+    },
+    {
+      "nombre": "monto_pb",
+      "tipo": "NUMERIC",
+      "obligatorio": true,
+      "regla": ">= 0"
+    },
+    {
+      "nombre": "version",
+      "tipo": "INT64",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "fecha_actualizacion_origen",
+      "tipo": "DATE",
+      "obligatorio": true,
+      "regla": ""
+    }
+  ],
+  "cambios_esquema_admitidos": "Se admite agregar columnas o claves opcionales al final. Quitar, renombrar o reordenar un campo obligatorio rechaza el archivo completo (control de esquema, severidad BLOQUEANTE).",
+  "volumen_esperado": "6 500 filas",
+  "campos_sensibles": []
+}

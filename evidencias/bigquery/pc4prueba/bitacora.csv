@@ -1,0 +1,14 @@
+espacio,seq,lote_id,intento_id,evento,fuente,detalle,corte_id,ts
+pc4prueba,1,L0,L0-i1,INICIO,,origen=datos/pc4prueba/L0; corte vigente=None,,2026-11-30T18:12:16+00:00
+pc4prueba,1,L0,L0-i1,RELECTURA_MD5_OK,f3_catalogo,f3_catalogo.csv: 239 filas; md5 normalizado be7936d0f8ef28ca9fa88e129328cbe6,,2026-11-30T18:12:24+00:00
+pc4prueba,1,L0,L0-i1,ESQUEMA_RECHAZADO,f3_catalogo,f3_catalogo.csv: ESQUEMA: los campos no siguen el orden del contrato,,2026-11-30T18:12:24+00:00
+pc4prueba,1,L0,L0-i1,RELECTURA_MD5_OK,f4_pb,f4_pb.csv: 717 filas; md5 normalizado cbf2e422aaf30c7aae9ed3fb276c4bfb,,2026-11-30T18:12:34+00:00
+pc4prueba,1,L0,L0-i1,ESQUEMA_OK,f4_pb,f4_pb.csv: OK,,2026-11-30T18:12:34+00:00
+pc4prueba,1,L0,L0-i1,RELECTURA_MD5_OK,f1_real,f1_real.csv: 717 filas; md5 normalizado 7ef86b5590a84bf34d2c3e317656c5f1,,2026-11-30T18:12:44+00:00
+pc4prueba,1,L0,L0-i1,ESQUEMA_OK,f1_real,f1_real.csv: OK,,2026-11-30T18:12:44+00:00
+pc4prueba,1,L0,L0-i1,RELECTURA_MD5_OK,f2_ajustes,f2_ajustes.jsonl: 25 filas; md5 normalizado 4b01cd4c690c89a6bfdc8d1264c4a8ab,,2026-11-30T18:12:53+00:00
+pc4prueba,1,L0,L0-i1,ESQUEMA_OK,f2_ajustes,f2_ajustes.jsonl: OK,,2026-11-30T18:12:53+00:00
+pc4prueba,1,L0,L0-i1,RECHAZADO,,f3_catalogo.csv: ESQUEMA: los campos no siguen el orden del contrato. Se conserva el corte vigente None,,2026-11-30T18:12:56+00:00
+pc4prueba,2,L1,L1-i1,INICIO,,origen=datos/pc4prueba/L1; corte vigente=None,,2026-11-30T18:13:05+00:00
+pc4prueba,2,L1,L1-i1,RELECTURA_MD5_OK,f1_real,f1_real.csv: 11 filas; md5 normalizado bf4126272593d543a16781b1b4158e06,,2026-11-30T18:13:11+00:00
+pc4prueba,2,L1,L1-i1,ESQUEMA_OK,f1_real,f1_real.csv: OK,,2026-11-30T18:13:11+00:00

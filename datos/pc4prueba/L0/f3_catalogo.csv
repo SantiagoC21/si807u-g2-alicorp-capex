@@ -1,0 +1,240 @@
+oi,nombre_proyecto,frente,clasificacion,tipo_objetivo,sociedad,pais,tipo_inversion,estado,anio_inicio,prioridad,area_solicitante,moneda,vigente_desde,fecha_actualizacion_origen
+OI00004,Incremento throughput Guayaquil III,Industrial,Discrecional,Crecimiento y capacidad,Vitapro Perú,Perú,API,En ejecución,2026,Media,Transformación,PEN,2026-01-01,2026-01-02
+OI00008,Nueva celda Planta Sur IV,Industrial,Discrecional,Crecimiento y capacidad,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00010,Cambio compresor Callao IV,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Honduras,Honduras,PI,En ejecución,2026,Baja,Comercial,PEN,2026-01-01,2026-01-02
+OI00011,Nueva celda Paita II,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,PI,En ejecución,2025,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00012,Reemplazo equipo Lima IV,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Alta,Transformación,PEN,2026-01-01,2026-01-02
+OI00013,Robotización Callao I,Tecnología,Discrecional,Incremento de productividad,Vitapro Ecuador,Ecuador,Carry,En ejecución,2025,Alta,Supply,PEN,2026-01-01,2026-01-02
+OI00015,Nueva celda Guayaquil II,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,Carry,En ejecución,2025,Baja,Calidad,PEN,2026-01-01,2026-01-02
+OI00016,Incremento throughput Planta Norte III,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Bolivia,Bolivia,Carry,En ejecución,2025,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00017,Mejora OEE Paita III,Tecnología,Discrecional,Incremento de productividad,Inka Crops,Perú,API,En ejecución,2026,Alta,Calidad,PEN,2026-01-01,2026-01-02
+OI00020,Incremento throughput Planta Norte,Finanzas,Discrecional,Crecimiento y capacidad,Vitapro Perú,Perú,PI,Cerrado,2026,Baja,SSMA,PEN,2026-01-01,2026-01-02
+OI00022,Robotización Trujillo IV,Industrial,Discrecional,Incremento de productividad,Vitapro Ecuador,Ecuador,Carry,En ejecución,2025,Baja,Comercial,PEN,2026-01-01,2026-01-02
+OI00023,Robotización Lima IV,Infraestructura,Discrecional,Incremento de productividad,Inka Crops,Perú,API,Cerrado,2026,Alta,Operaciones,PEN,2026-01-01,2026-01-02
+OI00026,Mejora laboratorio Trujillo IV,Infraestructura,Mitigación de riesgo,Calidad,Alicorp Perú,Perú,API,No iniciado,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00028,Renovación activo Callao,Infraestructura,Mitigación de riesgo,Obsolescencia,Vitapro Perú,Perú,Carry,En ejecución,2025,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00032,Incremento throughput Paita II,Tecnología,Discrecional,Crecimiento y capacidad,Industrias del Espino,Perú,PI,En ejecución,2026,Baja,Transformación,PEN,2026-01-01,2026-01-02
+OI00033,Incremento throughput estratégico Piura,Infraestructura,Discrecional,Crecimiento y capacidad,Alicorp Bolivia,Bolivia,Carry,En ejecución,2025,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00034,Modernización tablero Trujillo III,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,API,En ejecución,2025,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00035,Adecuación normativa Lima II,Tecnología,Mitigación de riesgo,SSMA,Vitapro Perú,Perú,Carry,En ejecución,2025,Alta,Supply,PEN,2026-01-01,2026-01-02
+OI00036,Reemplazo equipo Guayaquil IV,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,PI,Cerrado,2025,Media,Transformación,PEN,2026-01-01,2026-01-02
+OI00040,Optimización Guayaquil II,Industrial,Discrecional,Incremento de productividad,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Baja,Supply,PEN,2026-01-01,2026-01-02
+OI00041,Modernización tablero Honduras III,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Honduras,Honduras,Carry,En revisión,2025,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00042,Mitigación ambiental Planta Sur III,Industrial,Obligatorio,SSMA,Inka Crops,Perú,Carry,En ejecución,2025,Baja,Operaciones,PEN,2026-01-01,2026-01-02
+OI00044,Adecuación normativa Piura III,Finanzas,Mitigación de riesgo,SSMA,Inka Crops,Perú,PI,No iniciado,2026,Baja,Operaciones,PEN,2026-01-01,2026-01-02
+OI00048,Expansión planta Planta Norte,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,PI,No iniciado,2026,Baja,Finanzas,PEN,2026-01-01,2026-01-02
+OI00053,Ampliación línea Lima II,Tecnología,Discrecional,Crecimiento y capacidad,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00057,Sistema inspección Honduras,Infraestructura,Mitigación de riesgo,Calidad,Alicorp Perú,Perú,Carry,En ejecución,2025,Baja,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00059,Modernización tablero Paita III,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Honduras,Honduras,PI,En ejecución,2025,Baja,Transformación,PEN,2026-01-01,2026-01-02
+OI00062,Optimización Chancay,Finanzas,Discrecional,Incremento de productividad,Alicorp Honduras,Honduras,PI,En ejecución,2026,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00065,Renovación activo Paita,Infraestructura,Mitigación de riesgo,Obsolescencia,Industrias del Espino,Perú,PI,En ejecución,2026,Baja,Operaciones,PEN,2026-01-01,2026-01-02
+OI00066,Automatización Piura,Comercial,Discrecional,Incremento de productividad,Industrias del Espino,Perú,Carry,En ejecución,2025,Baja,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00068,Mejora laboratorio Piura III,Comercial,Mitigación de riesgo,Calidad,Alicorp Perú,Perú,API,En ejecución,2026,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00071,Mitigación ambiental Guayaquil III,Finanzas,Mitigación de riesgo,SSMA,Industrias del Espino,Perú,API,En ejecución,2026,Alta,Calidad,PEN,2026-01-01,2026-01-02
+OI00072,Eficiencia energética Paita IV,Finanzas,Discrecional,Incremento de productividad,Industrias del Espino,Perú,PI,Cerrado,2025,Baja,Transformación,PEN,2026-01-01,2026-01-02
+OI00074,Ampliación línea Honduras,Finanzas,Discrecional,Crecimiento y capacidad,Inka Crops,Perú,PI,En ejecución,2026,Media,Transformación,PEN,2026-01-01,2026-01-02
+OI00075,Modernización tablero Planta Norte,Industrial,Obligatorio,Obsolescencia,Industrias del Espino,Perú,API,En revisión,2026,Alta,Operaciones,PEN,2026-01-01,2026-01-02
+OI00076,Adecuación normativa Lima I,Comercial,Obligatorio,SSMA,Alicorp Perú,Perú,PI,En ejecución,2026,Baja,Operaciones,PEN,2026-01-01,2026-01-02
+OI00078,Protección incendio Honduras,Comercial,Mitigación de riesgo,SSMA,Alicorp Perú,Perú,PI,No iniciado,2026,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00080,Incremento throughput Planta Norte,Finanzas,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,PI,No iniciado,2026,Alta,SSMA,PEN,2026-01-01,2026-01-02
+OI00084,Protección incendio Lima I,Industrial,Mitigación de riesgo,SSMA,Alicorp Bolivia,Bolivia,Carry,En ejecución,2025,Media,Transformación,PEN,2026-01-01,2026-01-02
+OI00085,Renovación activo Guayaquil,Infraestructura,Mitigación de riesgo,Obsolescencia,Industrias del Espino,Perú,PI,En ejecución,2026,Alta,Supply,PEN,2026-01-01,2026-01-02
+OI00086,Renovación activo Lima I,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Ecuador,Ecuador,API,En ejecución,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00091,Eficiencia energética Chancay,Industrial,Discrecional,Incremento de productividad,Alicorp Perú,Perú,Carry,En ejecución,2025,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00094,Optimización Planta Sur II,Industrial,Discrecional,Incremento de productividad,Alicorp Perú,Perú,PI,En ejecución,2026,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00095,Incremento throughput Lima,Finanzas,Discrecional,Crecimiento y capacidad,Vitapro Perú,Perú,Carry,En ejecución,2025,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00096,Reemplazo equipo Planta Norte I,Comercial,Mitigación de riesgo,Obsolescencia,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Alta,Operaciones,PEN,2026-01-01,2026-01-02
+OI00097,Cambio compresor Guayaquil I,Industrial,Obligatorio,Obsolescencia,Vitapro Perú,Perú,PI,No iniciado,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00099,Expansión planta Lima II,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Honduras,Honduras,Carry,No iniciado,2025,Alta,SSMA,PEN,2026-01-01,2026-01-02
+OI00103,Reemplazo equipo Guayaquil III,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Baja,Calidad,PEN,2026-01-01,2026-01-02
+OI00104,Adecuación normativa Planta Sur II,Industrial,Obligatorio,SSMA,Vitapro Ecuador,Ecuador,Carry,En ejecución,2025,Baja,Operaciones,PEN,2026-01-01,2026-01-02
+OI00106,Incremento throughput Paita I,Infraestructura,Discrecional,Crecimiento y capacidad,Vitapro Perú,Perú,API,En revisión,2026,Media,Comercial,PEN,2026-01-01,2026-01-02
+OI00108,Renovación activo Piura,Infraestructura,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,Carry,En ejecución,2025,Alta,Comercial,PEN,2026-01-01,2026-01-02
+OI00115,Modernización tablero Honduras IV,Infraestructura,Mitigación de riesgo,Obsolescencia,Alicorp Bolivia,Bolivia,PI,En ejecución,2026,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00117,Mejora laboratorio Trujillo III,Industrial,Mitigación de riesgo,Calidad,Alicorp Perú,Perú,PI,En ejecución,2026,Media,Comercial,PEN,2026-01-01,2026-01-02
+OI00120,Nueva capacidad Honduras IV,Infraestructura,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,PI,En ejecución,2026,Media,Transformación,PEN,2026-01-01,2026-01-02
+OI00121,Ampliación línea Trujillo,Tecnología,Discrecional,Crecimiento y capacidad,Alicorp Honduras,Honduras,PI,No iniciado,2026,Baja,Transformación,PEN,2026-01-01,2026-01-02
+OI00123,Protección incendio Paita I,Tecnología,Mitigación de riesgo,SSMA,Inka Crops,Perú,API,No iniciado,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00124,Nueva celda Lima I,Industrial,Discrecional,Crecimiento y capacidad,Inka Crops,Perú,Carry,No iniciado,2025,Baja,Comercial,PEN,2026-01-01,2026-01-02
+OI00125,Cambio compresor Paita IV,Industrial,Mitigación de riesgo,Obsolescencia,Industrias del Espino,Perú,PI,En ejecución,2025,Media,Comercial,PEN,2026-01-01,2026-01-02
+OI00127,Mejora ergonomía Planta Sur I,Tecnología,Mitigación de riesgo,SSMA,Inka Crops,Perú,API,En ejecución,2026,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00134,Renovación activo Piura I,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Perú,Perú,PI,Cerrado,2026,Baja,Finanzas,PEN,2026-01-01,2026-01-02
+OI00136,Reemplazo equipo Piura IV,Finanzas,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,API,En revisión,2026,Baja,Supply,PEN,2026-01-01,2026-01-02
+OI00138,Expansión planta Callao II,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Honduras,Honduras,PI,Cerrado,2026,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00140,Reducción mermas Planta Sur II,Infraestructura,Mitigación de riesgo,Calidad,Alicorp Perú,Perú,API,En ejecución,2026,Baja,Comercial,PEN,2026-01-01,2026-01-02
+OI00141,Renovación activo Guayaquil II,Industrial,Mitigación de riesgo,Obsolescencia,Inka Crops,Perú,API,No iniciado,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00142,Robotización Trujillo I,Industrial,Discrecional,Incremento de productividad,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00143,Cambio compresor Piura II,Tecnología,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,PI,En ejecución,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00147,Mejora ergonomía Planta Sur IV,Infraestructura,Mitigación de riesgo,SSMA,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Baja,Finanzas,PEN,2026-01-01,2026-01-02
+OI00148,Mitigación ambiental Planta Norte II,Infraestructura,Mitigación de riesgo,SSMA,Alicorp Bolivia,Bolivia,PI,Cerrado,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00150,Protección incendio Callao,Infraestructura,Obligatorio,SSMA,Alicorp Perú,Perú,PI,En ejecución,2026,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00154,Nueva celda Planta Sur I,Tecnología,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,API,En ejecución,2026,Alta,SSMA,PEN,2026-01-01,2026-01-02
+OI00155,Upgrade sistema Planta Sur II,Industrial,Mitigación de riesgo,Obsolescencia,Industrias del Espino,Perú,PI,No iniciado,2026,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00156,Optimización Lima I,Tecnología,Discrecional,Incremento de productividad,Alicorp Perú,Perú,API,En ejecución,2026,Alta,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00157,Reemplazo equipo Paita I,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,PI,Cerrado,2026,Baja,Calidad,PEN,2026-01-01,2026-01-02
+OI00158,Ampliación línea Guayaquil I,Tecnología,Discrecional,Crecimiento y capacidad,Alicorp Bolivia,Bolivia,Carry,Cerrado,2025,Baja,Supply,PEN,2026-01-01,2026-01-02
+OI00161,Mejora ergonomía Planta Sur III,Comercial,Mitigación de riesgo,SSMA,Alicorp Perú,Perú,PI,En ejecución,2026,Media,Comercial,PEN,2026-01-01,2026-01-02
+OI00162,Upgrade sistema Planta Norte III,Industrial,Mitigación de riesgo,Obsolescencia,Industrias del Espino,Perú,PI,En ejecución,2026,Alta,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00163,Nueva celda Paita IV,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,PI,No iniciado,2026,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00164,Sistema inspección Chancay III,Industrial,Mitigación de riesgo,Calidad,Industrias del Espino,Perú,API,Cerrado,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00165,Upgrade sistema Piura I,Infraestructura,Mitigación de riesgo,Obsolescencia,Alicorp Honduras,Honduras,PI,En revisión,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00166,Optimización Lima III,Industrial,Discrecional,Incremento de productividad,Alicorp Perú,Perú,PI,En revisión,2026,Media,Comercial,PEN,2026-01-01,2026-01-02
+OI00168,Nueva celda Callao I,Industrial,Discrecional,Crecimiento y capacidad,Vitapro Perú,Perú,PI,En ejecución,2026,Alta,Finanzas,PEN,2026-01-01,2026-01-02
+OI00171,Adecuación normativa Paita II,Comercial,Mitigación de riesgo,SSMA,Vitapro Perú,Perú,API,En ejecución,2026,Baja,Operaciones,PEN,2026-01-01,2026-01-02
+OI00175,Renovación activo Piura IV,Tecnología,Mitigación de riesgo,Obsolescencia,Vitapro Ecuador,Ecuador,PI,No iniciado,2026,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00179,Mejora OEE Lima I,Industrial,Discrecional,Incremento de productividad,Alicorp Perú,Perú,Carry,En ejecución,2025,Baja,Transformación,PEN,2026-01-01,2026-01-02
+OI00181,Upgrade sistema Planta Sur II,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,Carry,No iniciado,2025,Alta,Operaciones,PEN,2026-01-01,2026-01-02
+OI00183,Upgrade sistema Planta Norte I,Industrial,Obligatorio,Obsolescencia,Industrias del Espino,Perú,PI,En ejecución,2026,Baja,SSMA,PEN,2026-01-01,2026-01-02
+OI00185,Incremento throughput Chancay IV,Tecnología,Discrecional,Crecimiento y capacidad,Industrias del Espino,Perú,PI,En ejecución,2026,Alta,Finanzas,PEN,2026-01-01,2026-01-02
+OI00186,Sistema inspección Planta Sur I,Tecnología,Mitigación de riesgo,Calidad,Industrias del Espino,Perú,PI,En ejecución,2026,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00187,Robotización Planta Norte,Industrial,Discrecional,Incremento de productividad,Industrias del Espino,Perú,Carry,No iniciado,2025,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00191,Incremento throughput Planta Sur I,Industrial,Discrecional,Crecimiento y capacidad,Industrias del Espino,Perú,PI,Cerrado,2026,Alta,Supply,PEN,2026-01-01,2026-01-02
+OI00192,Nueva celda Piura IV,Infraestructura,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,Carry,En ejecución,2025,Alta,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00195,Reemplazo equipo Piura,Industrial,Obligatorio,Obsolescencia,Vitapro Ecuador,Ecuador,API,En ejecución,2025,Alta,Supply,PEN,2026-01-01,2026-01-02
+OI00196,Upgrade sistema Trujillo I,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,Carry,En ejecución,2025,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00198,Modernización tablero Honduras IV,Tecnología,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,PI,No iniciado,2026,Baja,Supply,PEN,2026-01-01,2026-01-02
+OI00200,Eficiencia energética Paita IV,Infraestructura,Discrecional,Incremento de productividad,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Baja,Finanzas,PEN,2026-01-01,2026-01-02
+OI00204,Sistema inspección Guayaquil III,Infraestructura,Obligatorio,Calidad,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00209,Cambio compresor Trujillo I,Industrial,Mitigación de riesgo,Obsolescencia,Inka Crops,Perú,PI,En ejecución,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00210,Eficiencia energética Piura IV,Comercial,Discrecional,Incremento de productividad,Industrias del Espino,Perú,API,En ejecución,2026,Media,Transformación,PEN,2026-01-01,2026-01-02
+OI00212,Sistema inspección Trujillo I,Infraestructura,Mitigación de riesgo,Calidad,Industrias del Espino,Perú,Carry,En ejecución,2025,Alta,Operaciones,PEN,2026-01-01,2026-01-02
+OI00213,Cambio compresor Planta Sur,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Perú,Perú,PI,En ejecución,2026,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00216,Upgrade sistema Callao,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Perú,Perú,PI,En ejecución,2026,Alta,Operaciones,PEN,2026-01-01,2026-01-02
+OI00222,Adecuación normativa Planta Sur IV,Industrial,Mitigación de riesgo,SSMA,Industrias del Espino,Perú,PI,En ejecución,2026,Baja,SSMA,PEN,2026-01-01,2026-01-02
+OI00223,Sistema inspección Planta Norte IV,Tecnología,Mitigación de riesgo,Calidad,Vitapro Perú,Perú,Carry,En revisión,2025,Media,Transformación,PEN,2026-01-01,2026-01-02
+OI00224,Control calidad Trujillo IV,Tecnología,Mitigación de riesgo,Calidad,Industrias del Espino,Perú,PI,En revisión,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00226,Modernización tablero Lima IV,Finanzas,Obligatorio,Obsolescencia,Vitapro Ecuador,Ecuador,PI,En revisión,2025,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00228,Reemplazo equipo Paita III,Infraestructura,Mitigación de riesgo,Obsolescencia,Vitapro Perú,Perú,Carry,En ejecución,2025,Baja,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00229,Upgrade sistema Callao IV,Infraestructura,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,API,En revisión,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00230,Robotización Trujillo IV,Industrial,Discrecional,Incremento de productividad,Alicorp Perú,Perú,PI,En ejecución,2026,Baja,Finanzas,PEN,2026-01-01,2026-01-02
+OI00231,Renovación activo Chancay III,Comercial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,PI,En ejecución,2026,Alta,Calidad,PEN,2026-01-01,2026-01-02
+OI00232,Modernización tablero Paita II,Infraestructura,Mitigación de riesgo,Obsolescencia,Vitapro Perú,Perú,PI,En ejecución,2026,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00233,Reemplazo equipo Honduras,Finanzas,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,PI,En ejecución,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00236,Renovación activo Planta Sur,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Perú,Perú,API,No iniciado,2026,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00237,Nueva capacidad Planta Sur III,Industrial,Discrecional,Crecimiento y capacidad,Industrias del Espino,Perú,Carry,En revisión,2025,Baja,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00238,Robotización Paita III,Industrial,Discrecional,Incremento de productividad,Industrias del Espino,Perú,PI,En ejecución,2025,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00239,Upgrade sistema Planta Sur IV,Industrial,Obligatorio,Obsolescencia,Industrias del Espino,Perú,PI,En ejecución,2026,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00240,Nueva capacidad Guayaquil IV,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Bolivia,Bolivia,Carry,No iniciado,2025,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00241,Sistema inspección Piura I,Industrial,Obligatorio,Calidad,Alicorp Perú,Perú,Carry,No iniciado,2025,Media,Transformación,PEN,2026-01-01,2026-01-02
+OI00242,Reducción mermas Trujillo II,Industrial,Mitigación de riesgo,Calidad,Alicorp Honduras,Honduras,API,No iniciado,2025,Media,Transformación,PEN,2026-01-01,2026-01-02
+OI00243,Mejora OEE Planta Norte,Industrial,Discrecional,Incremento de productividad,Industrias del Espino,Perú,API,En ejecución,2026,Alta,Finanzas,PEN,2026-01-01,2026-01-02
+OI00244,Nueva celda Lima III,Infraestructura,Discrecional,Crecimiento y capacidad,Industrias del Espino,Perú,API,En ejecución,2026,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00245,Upgrade sistema Guayaquil,Infraestructura,Mitigación de riesgo,Obsolescencia,Vitapro Ecuador,Ecuador,Carry,En ejecución,2025,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00247,Cambio compresor Callao IV,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,PI,No iniciado,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00250,Cambio compresor Callao IV,Finanzas,Mitigación de riesgo,Obsolescencia,Alicorp Bolivia,Bolivia,API,En ejecución,2026,Baja,Operaciones,PEN,2026-01-01,2026-01-02
+OI00251,Nueva celda Trujillo II,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Honduras,Honduras,PI,En ejecución,2025,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00252,Incremento throughput Honduras IV,Industrial,Discrecional,Crecimiento y capacidad,Vitapro Ecuador,Ecuador,PI,En ejecución,2025,Alta,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00256,Reemplazo equipo Planta Sur II,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Honduras,Honduras,API,Cerrado,2026,Alta,Transformación,PEN,2026-01-01,2026-01-02
+OI00257,Upgrade sistema Callao IV,Comercial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,PI,En ejecución,2025,Alta,Supply,PEN,2026-01-01,2026-01-02
+OI00258,Upgrade sistema Chancay II,Comercial,Mitigación de riesgo,Obsolescencia,Industrias del Espino,Perú,PI,En ejecución,2026,Alta,Comercial,PEN,2026-01-01,2026-01-02
+OI00260,Nueva capacidad Paita III,Industrial,Discrecional,Crecimiento y capacidad,Vitapro Ecuador,Ecuador,API,En ejecución,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00263,Control calidad Piura III,Tecnología,Mitigación de riesgo,Calidad,Alicorp Perú,Perú,API,En ejecución,2026,Media,Transformación,PEN,2026-01-01,2026-01-02
+OI00265,Optimización Planta Norte I,Industrial,Discrecional,Incremento de productividad,Vitapro Perú,Perú,PI,En ejecución,2026,Baja,Calidad,PEN,2026-01-01,2026-01-02
+OI00266,Robotización Callao IV,Tecnología,Discrecional,Incremento de productividad,Vitapro Perú,Perú,Carry,En ejecución,2025,Baja,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00267,Expansión planta Trujillo,Infraestructura,Discrecional,Crecimiento y capacidad,Vitapro Perú,Perú,Carry,En ejecución,2025,Alta,Calidad,PEN,2026-01-01,2026-01-02
+OI00269,Protección incendio Planta Sur II,Industrial,Mitigación de riesgo,SSMA,Industrias del Espino,Perú,API,En ejecución,2025,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00270,Mejora ergonomía Planta Norte III,Tecnología,Mitigación de riesgo,SSMA,Vitapro Perú,Perú,PI,En ejecución,2025,Baja,Supply,PEN,2026-01-01,2026-01-02
+OI00272,Cambio compresor Piura I,Tecnología,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,API,En ejecución,2026,Baja,SSMA,PEN,2026-01-01,2026-01-02
+OI00276,Nueva celda Guayaquil,Industrial,Discrecional,Crecimiento y capacidad,Industrias del Espino,Perú,PI,En ejecución,2026,Baja,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00277,Robotización Chancay II,Comercial,Discrecional,Incremento de productividad,Vitapro Ecuador,Ecuador,Carry,En ejecución,2025,Baja,SSMA,PEN,2026-01-01,2026-01-02
+OI00283,Incremento throughput Piura IV,Tecnología,Discrecional,Crecimiento y capacidad,Vitapro Perú,Perú,Carry,En ejecución,2025,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00285,Control calidad Honduras IV,Tecnología,Mitigación de riesgo,Calidad,Alicorp Perú,Perú,PI,En ejecución,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00286,Nueva celda Lima II,Infraestructura,Discrecional,Crecimiento y capacidad,Vitapro Ecuador,Ecuador,API,En ejecución,2025,Alta,SSMA,PEN,2026-01-01,2026-01-02
+OI00287,Nueva capacidad Lima,Industrial,Discrecional,Crecimiento y capacidad,Vitapro Ecuador,Ecuador,PI,Cerrado,2025,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00289,Trazabilidad Trujillo,Tecnología,Mitigación de riesgo,Calidad,Alicorp Perú,Perú,Carry,En ejecución,2025,Media,Transformación,PEN,2026-01-01,2026-01-02
+OI00290,Control calidad Piura IV,Industrial,Mitigación de riesgo,Calidad,Alicorp Honduras,Honduras,Carry,No iniciado,2025,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00292,Trazabilidad Paita IV,Industrial,Obligatorio,Calidad,Industrias del Espino,Perú,Carry,En ejecución,2025,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00293,Expansión planta Paita III,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Honduras,Honduras,PI,En ejecución,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00295,Mejora OEE Honduras IV,Industrial,Discrecional,Incremento de productividad,Industrias del Espino,Perú,Carry,No iniciado,2025,Alta,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00296,Expansión planta Piura,Industrial,Discrecional,Crecimiento y capacidad,Industrias del Espino,Perú,API,No iniciado,2026,Baja,Calidad,PEN,2026-01-01,2026-01-02
+OI00297,Upgrade sistema Chancay I,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Baja,Operaciones,PEN,2026-01-01,2026-01-02
+OI00298,Incremento throughput Honduras I,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Honduras,Honduras,PI,En ejecución,2026,Baja,Transformación,PEN,2026-01-01,2026-01-02
+OI00299,Renovación activo Planta Sur IV,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,Carry,En revisión,2025,Alta,Comercial,PEN,2026-01-01,2026-01-02
+OI00303,Cambio compresor Paita III,Infraestructura,Mitigación de riesgo,Obsolescencia,Alicorp Honduras,Honduras,PI,En ejecución,2025,Baja,Supply,PEN,2026-01-01,2026-01-02
+OI00304,Robotización Guayaquil II,Industrial,Discrecional,Incremento de productividad,Industrias del Espino,Perú,PI,En revisión,2026,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00305,Reducción mermas Trujillo III,Industrial,Mitigación de riesgo,Calidad,Inka Crops,Perú,PI,En ejecución,2026,Media,Comercial,PEN,2026-01-01,2026-01-02
+OI00306,Upgrade sistema Piura IV,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Ecuador,Ecuador,PI,En ejecución,2025,Baja,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00310,Upgrade sistema Chancay I,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,PI,En ejecución,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00312,Modernización tablero Honduras IV,Tecnología,Obligatorio,Obsolescencia,Vitapro Ecuador,Ecuador,API,No iniciado,2026,Alta,Comercial,PEN,2026-01-01,2026-01-02
+OI00317,Mejora ergonomía Paita I,Tecnología,Mitigación de riesgo,SSMA,Industrias del Espino,Perú,Carry,En ejecución,2025,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00319,Eficiencia energética Planta Norte III,Comercial,Discrecional,Incremento de productividad,Alicorp Bolivia,Bolivia,PI,En ejecución,2026,Alta,Finanzas,PEN,2026-01-01,2026-01-02
+OI00320,Cambio compresor Piura II,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,API,En ejecución,2026,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00321,Incremento throughput Trujillo I,Industrial,Discrecional,Crecimiento y capacidad,Industrias del Espino,Perú,Carry,No iniciado,2025,Alta,SSMA,PEN,2026-01-01,2026-01-02
+OI00324,Renovación activo Guayaquil,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Perú,Perú,PI,Cerrado,2026,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00326,Sistema inspección Piura IV,Industrial,Mitigación de riesgo,Calidad,Industrias del Espino,Perú,Carry,Cerrado,2025,Alta,SSMA,PEN,2026-01-01,2026-01-02
+OI00328,Optimización Lima III,Industrial,Discrecional,Incremento de productividad,Alicorp Perú,Perú,PI,En ejecución,2026,Alta,SSMA,PEN,2026-01-01,2026-01-02
+OI00331,Sistema seguridad Guayaquil IV,Industrial,Obligatorio,SSMA,Alicorp Honduras,Honduras,PI,En ejecución,2025,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00334,Ampliación línea Piura IV,Infraestructura,Discrecional,Crecimiento y capacidad,Vitapro Perú,Perú,Carry,En revisión,2025,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00335,Mejora OEE Paita II,Industrial,Discrecional,Incremento de productividad,Alicorp Bolivia,Bolivia,Carry,En ejecución,2025,Alta,Calidad,PEN,2026-01-01,2026-01-02
+OI00337,Nueva celda Lima IV,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Bolivia,Bolivia,PI,En ejecución,2026,Baja,Supply,PEN,2026-01-01,2026-01-02
+OI00338,Cambio compresor Honduras,Industrial,Mitigación de riesgo,Obsolescencia,Inka Crops,Perú,PI,En ejecución,2026,Baja,SSMA,PEN,2026-01-01,2026-01-02
+OI00339,Robotización Planta Norte I,Industrial,Discrecional,Incremento de productividad,Vitapro Ecuador,Ecuador,PI,En ejecución,2025,Baja,Supply,PEN,2026-01-01,2026-01-02
+OI00343,Mejora OEE Chancay I,Industrial,Discrecional,Incremento de productividad,Inka Crops,Perú,Carry,En revisión,2025,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00344,Renovación activo Chancay II,Finanzas,Mitigación de riesgo,Obsolescencia,Vitapro Perú,Perú,API,Cerrado,2026,Alta,Calidad,PEN,2026-01-01,2026-01-02
+OI00347,Adecuación normativa Chancay II,Industrial,Mitigación de riesgo,SSMA,Inka Crops,Perú,PI,En revisión,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00348,Control calidad Callao I,Infraestructura,Mitigación de riesgo,Calidad,Alicorp Perú,Perú,PI,En ejecución,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00350,Upgrade sistema Paita IV,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,Carry,En ejecución,2025,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00356,Mitigación ambiental Guayaquil I,Industrial,Mitigación de riesgo,SSMA,Alicorp Perú,Perú,API,Cerrado,2026,Media,Comercial,PEN,2026-01-01,2026-01-02
+OI00359,Automatización Chancay,Industrial,Discrecional,Incremento de productividad,Alicorp Perú,Perú,PI,En ejecución,2026,Baja,SSMA,PEN,2026-01-01,2026-01-02
+OI00361,Nueva capacidad Callao III,Industrial,Discrecional,Crecimiento y capacidad,Industrias del Espino,Perú,PI,En ejecución,2026,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00366,Control calidad Chancay IV,Tecnología,Mitigación de riesgo,Calidad,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Alta,Finanzas,PEN,2026-01-01,2026-01-02
+OI00367,Automatización Lima I,Industrial,Discrecional,Incremento de productividad,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Alta,Finanzas,PEN,2026-01-01,2026-01-02
+OI00368,Mejora OEE Planta Sur I,Industrial,Discrecional,Incremento de productividad,Alicorp Honduras,Honduras,Carry,En ejecución,2025,Alta,Comercial,PEN,2026-01-01,2026-01-02
+OI00369,Ampliación línea Piura IV,Finanzas,Discrecional,Crecimiento y capacidad,Alicorp Honduras,Honduras,Carry,En ejecución,2025,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00370,Reducción mermas Guayaquil IV,Comercial,Mitigación de riesgo,Calidad,Alicorp Perú,Perú,PI,Cerrado,2026,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00371,Sistema inspección Honduras I,Industrial,Obligatorio,Calidad,Vitapro Ecuador,Ecuador,PI,No iniciado,2026,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00373,Reducción mermas Piura II,Finanzas,Mitigación de riesgo,Calidad,Alicorp Perú,Perú,API,No iniciado,2025,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00376,Robotización Paita II,Industrial,Discrecional,Incremento de productividad,Alicorp Perú,Perú,API,No iniciado,2026,Alta,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00378,Sistema seguridad Planta Sur II,Industrial,Mitigación de riesgo,SSMA,Industrias del Espino,Perú,Carry,En ejecución,2025,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00379,Control calidad Lima,Infraestructura,Mitigación de riesgo,Calidad,Inka Crops,Perú,PI,No iniciado,2026,Alta,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00381,Nueva celda Trujillo I,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,PI,En ejecución,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00383,Renovación activo Callao I,Industrial,Mitigación de riesgo,Obsolescencia,Industrias del Espino,Perú,PI,En ejecución,2026,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00384,Nueva celda Trujillo IV,Finanzas,Discrecional,Crecimiento y capacidad,Vitapro Ecuador,Ecuador,PI,En revisión,2026,Media,Transformación,PEN,2026-01-01,2026-01-02
+OI00385,Adecuación normativa Planta Norte III,Comercial,Mitigación de riesgo,SSMA,Alicorp Perú,Perú,API,En ejecución,2026,Baja,Finanzas,PEN,2026-01-01,2026-01-02
+OI00387,Sistema inspección Planta Sur I,Industrial,Mitigación de riesgo,Calidad,Industrias del Espino,Perú,Carry,Cerrado,2025,Alta,SSMA,PEN,2026-01-01,2026-01-02
+OI00388,Protección incendio Callao II,Industrial,Mitigación de riesgo,SSMA,Vitapro Perú,Perú,Carry,En ejecución,2025,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00389,Nueva celda Planta Norte II,Industrial,Discrecional,Crecimiento y capacidad,Industrias del Espino,Perú,PI,En ejecución,2026,Alta,SSMA,PEN,2026-01-01,2026-01-02
+OI00390,Reducción mermas Lima III,Industrial,Mitigación de riesgo,Calidad,Vitapro Ecuador,Ecuador,Carry,En ejecución,2025,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00391,Reducción mermas Guayaquil I,Comercial,Obligatorio,Calidad,Vitapro Ecuador,Ecuador,Carry,En ejecución,2025,Alta,SSMA,PEN,2026-01-01,2026-01-02
+OI00393,Nueva celda Callao II,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,PI,Cerrado,2026,Alta,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00399,Upgrade sistema Callao II,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Ecuador,Ecuador,API,No iniciado,2026,Media,Comercial,PEN,2026-01-01,2026-01-02
+OI00401,Nueva capacidad Callao I,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,Carry,En ejecución,2025,Alta,Supply,PEN,2026-01-01,2026-01-02
+OI00406,Modernización tablero Honduras IV,Finanzas,Obligatorio,Obsolescencia,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00412,Incremento throughput Lima I,Finanzas,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,PI,No iniciado,2026,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00415,Protección incendio Honduras III,Industrial,Mitigación de riesgo,SSMA,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Baja,Calidad,PEN,2026-01-01,2026-01-02
+OI00417,Control calidad Paita IV,Infraestructura,Mitigación de riesgo,Calidad,Vitapro Ecuador,Ecuador,PI,Cerrado,2025,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00421,Reemplazo equipo Piura III,Industrial,Obligatorio,Obsolescencia,Vitapro Ecuador,Ecuador,PI,En revisión,2026,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00424,Reducción mermas Chancay,Infraestructura,Obligatorio,Calidad,Vitapro Ecuador,Ecuador,Carry,En ejecución,2025,Alta,SSMA,PEN,2026-01-01,2026-01-02
+OI00427,Ampliación línea Honduras I,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,Carry,En ejecución,2025,Media,Transformación,PEN,2026-01-01,2026-01-02
+OI00430,Cambio compresor Chancay,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Ecuador,Ecuador,API,En ejecución,2026,Baja,Finanzas,PEN,2026-01-01,2026-01-02
+OI00431,Nueva capacidad Piura I,Industrial,Discrecional,Crecimiento y capacidad,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Media,SSMA,PEN,2026-01-01,2026-01-02
+OI00433,Modernización tablero Guayaquil IV,Industrial,Obligatorio,Obsolescencia,Industrias del Espino,Perú,Carry,Cerrado,2025,Alta,Finanzas,PEN,2026-01-01,2026-01-02
+OI00438,Automatización Chancay I,Infraestructura,Discrecional,Incremento de productividad,Alicorp Honduras,Honduras,API,En ejecución,2025,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00441,Cambio compresor Guayaquil I,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Honduras,Honduras,PI,No iniciado,2026,Alta,Calidad,PEN,2026-01-01,2026-01-02
+OI00442,Nueva capacidad Guayaquil I,Industrial,Discrecional,Crecimiento y capacidad,Vitapro Perú,Perú,Carry,En ejecución,2025,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00443,Renovación activo Piura IV,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Perú,Perú,API,En ejecución,2026,Alta,Finanzas,PEN,2026-01-01,2026-01-02
+OI00448,Sistema seguridad Trujillo II,Comercial,Mitigación de riesgo,SSMA,Industrias del Espino,Perú,PI,Cerrado,2026,Alta,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00450,Mejora laboratorio Callao IV,Tecnología,Mitigación de riesgo,Calidad,Alicorp Perú,Perú,PI,En ejecución,2026,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00453,Reemplazo equipo Honduras IV,Tecnología,Mitigación de riesgo,Obsolescencia,Alicorp Bolivia,Bolivia,PI,En ejecución,2026,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00456,Nueva capacidad Planta Norte IV,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Bolivia,Bolivia,PI,En ejecución,2025,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00457,Expansión planta Callao IV,Tecnología,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,PI,En ejecución,2025,Baja,Finanzas,PEN,2026-01-01,2026-01-02
+OI00459,Reemplazo equipo Honduras,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Perú,Perú,Carry,No iniciado,2025,Baja,Comercial,PEN,2026-01-01,2026-01-02
+OI00461,Nueva celda Trujillo IV,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,PI,En ejecución,2026,Alta,Comercial,PEN,2026-01-01,2026-01-02
+OI00464,Expansión planta Planta Sur II,Industrial,Discrecional,Crecimiento y capacidad,Vitapro Perú,Perú,PI,En ejecución,2026,Baja,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00465,Renovación activo Lima III,Infraestructura,Mitigación de riesgo,Obsolescencia,Vitapro Perú,Perú,PI,En ejecución,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00467,Mejora laboratorio Guayaquil,Industrial,Mitigación de riesgo,Calidad,Industrias del Espino,Perú,PI,No iniciado,2025,Media,Operaciones,PEN,2026-01-01,2026-01-02
+OI00468,Incremento throughput Paita IV,Tecnología,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,PI,En ejecución,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00471,Renovación activo Planta Norte II,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00476,Sistema seguridad Piura II,Finanzas,Mitigación de riesgo,SSMA,Vitapro Perú,Perú,Carry,Cerrado,2025,Baja,SSMA,PEN,2026-01-01,2026-01-02
+OI00479,Modernización tablero Honduras,Comercial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,API,En ejecución,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00482,Modernización tablero Piura,Industrial,Mitigación de riesgo,Obsolescencia,Vitapro Perú,Perú,Carry,En ejecución,2025,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00484,Sistema inspección Trujillo II,Tecnología,Mitigación de riesgo,Calidad,Alicorp Perú,Perú,Carry,No iniciado,2025,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00485,Cambio compresor Piura,Tecnología,Mitigación de riesgo,Obsolescencia,Alicorp Honduras,Honduras,API,No iniciado,2026,Media,Calidad,PEN,2026-01-01,2026-01-02
+OI00486,Ampliación línea Guayaquil IV,Infraestructura,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,API,En revisión,2026,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00487,Robotización Honduras III,Infraestructura,Discrecional,Incremento de productividad,Vitapro Ecuador,Ecuador,PI,En ejecución,2026,Media,Mantenimiento,PEN,2026-01-01,2026-01-02
+OI00488,Nueva capacidad Planta Norte IV,Comercial,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,PI,No iniciado,2026,Alta,Calidad,PEN,2026-01-01,2026-01-02
+OI00490,Renovación activo Piura I,Industrial,Mitigación de riesgo,Obsolescencia,Alicorp Perú,Perú,PI,En ejecución,2026,Baja,Calidad,PEN,2026-01-01,2026-01-02
+OI00492,Incremento throughput Trujillo IV,Industrial,Discrecional,Crecimiento y capacidad,Alicorp Bolivia,Bolivia,PI,No iniciado,2026,Alta,Supply,PEN,2026-01-01,2026-01-02
+OI00493,Adecuación normativa Planta Norte IV,Industrial,Obligatorio,SSMA,Alicorp Honduras,Honduras,Carry,En ejecución,2025,Media,Supply,PEN,2026-01-01,2026-01-02
+OI00494,Trazabilidad Planta Norte II,Finanzas,Obligatorio,Calidad,Alicorp Perú,Perú,PI,En revisión,2026,Media,Finanzas,PEN,2026-01-01,2026-01-02
+OI00495,Nueva capacidad Honduras,Infraestructura,Discrecional,Crecimiento y capacidad,Alicorp Perú,Perú,API,En ejecución,2026,Baja,Operaciones,PEN,2026-01-01,2026-01-02

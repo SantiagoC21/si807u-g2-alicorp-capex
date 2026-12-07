@@ -1,0 +1,3 @@
+espacio,seq,lote_id,intento_id,paso,motor,job_id,bytes_procesados,bytes_facturados,duracion_ms,cache,ts
+propio,0,REPRO,REPRO-20261130T012148Z,repro_kpi_mensual,bigquery,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78,1142696,41943040,323,False,2026-11-30T01:21:50+00:00
+propio,0,REPRO,REPRO-20261130T012148Z,repro_pb_cero,bigquery,pc3_propio_REPRO-20261130T012148Z_repro_pb_cero_9c5e33fd-6b3e-4716-93d4-4a31d21c2747,1390004,31457280,168,False,2026-11-30T01:21:51+00:00

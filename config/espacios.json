@@ -1,0 +1,313 @@
+{
+  "_nota": "Un espacio = 5 datasets aislados (<prefijo>_raw, _trusted, _curated, _control, _bi). 'tipo' elige la carpeta sql/. Las fechas de llegada de los lotes son simuladas; la fecha de ingesta real la registra el orquestador.",
+  "ubicacion_bigquery": "US",
+  "espacios": {
+    "anexoe": {
+      "tipo": "anexoe",
+      "prefijo": "g2_anexoe",
+      "carpeta_datos": "datos/anexoe",
+      "fuentes": {
+        "sedes": {
+          "archivo": "sedes.csv",
+          "contrato": "contratos/anexoe_sedes_v1.0.json",
+          "clave": [
+            "sede",
+            "vigente_desde"
+          ],
+          "orden": [
+            "seq",
+            "nro_linea"
+          ]
+        },
+        "ventas": {
+          "archivo": "ventas.csv",
+          "contrato": "contratos/anexoe_ventas_v1.0.json",
+          "clave": [
+            "linea_venta"
+          ],
+          "orden": [
+            "version DESC",
+            "seq",
+            "nro_linea"
+          ]
+        },
+        "devoluciones": {
+          "archivo": "devoluciones.jsonl",
+          "contrato": "contratos/anexoe_devoluciones_v1.0.json",
+          "clave": [
+            "evento"
+          ],
+          "orden": [
+            "seq",
+            "nro_linea"
+          ]
+        }
+      },
+      "lotes": {
+        "L0": {
+          "fecha_llegada": "2026-03-31",
+          "periodo_abierto": "2026-01-01",
+          "descripcion": "Línea base (C0)"
+        },
+        "L1": {
+          "fecha_llegada": "2026-04-02",
+          "periodo_abierto": "2026-03-01",
+          "descripcion": "Incremental: nueva, duplicado, actualización e inválida (C1)"
+        },
+        "L2": {
+          "fecha_llegada": "2026-04-05",
+          "periodo_abierto": "2026-03-01",
+          "descripcion": "Devolución tardía de febrero (C2)"
+        },
+        "L3": {
+          "fecha_llegada": "2026-04-08",
+          "periodo_abierto": "2026-03-01",
+          "descripcion": "Altas en ambos hechos; publicación interrumpida (C3)"
+        }
+      }
+    },
+    "propio": {
+      "tipo": "propio",
+      "prefijo": "g2_propio",
+      "carpeta_datos": "datos/propio",
+      "fuentes": {
+        "f3_catalogo": {
+          "archivo": "f3_catalogo.csv",
+          "contrato": "contratos/propio_f3_catalogo_v1.0.json",
+          "clave": [
+            "oi",
+            "vigente_desde"
+          ],
+          "orden": [
+            "fecha_actualizacion_origen DESC",
+            "seq",
+            "nro_linea"
+          ]
+        },
+        "f4_pb": {
+          "archivo": "f4_pb.csv",
+          "contrato": "contratos/propio_f4_pb_v1.0.json",
+          "clave": [
+            "oi",
+            "anio",
+            "nro_mes"
+          ],
+          "orden": [
+            "version DESC",
+            "seq",
+            "nro_linea"
+          ]
+        },
+        "f1_real": {
+          "archivo": "f1_real.csv",
+          "contrato": "contratos/propio_f1_real_v1.0.json",
+          "clave": [
+            "oi",
+            "anio",
+            "nro_mes"
+          ],
+          "orden": [
+            "version DESC",
+            "seq",
+            "nro_linea"
+          ]
+        },
+        "f2_ajustes": {
+          "archivo": "f2_ajustes.jsonl",
+          "contrato": "contratos/propio_f2_ajustes_v1.0.json",
+          "clave": [
+            "evento_id"
+          ],
+          "orden": [
+            "version DESC",
+            "seq",
+            "nro_linea"
+          ]
+        }
+      },
+      "lotes": {
+        "L0": {
+          "fecha_llegada": "2026-04-05",
+          "periodo_abierto": "2026-01-01",
+          "descripcion": "Línea base ene-mar 2026 + catálogo + PB (C0)"
+        },
+        "L1": {
+          "fecha_llegada": "2026-05-05",
+          "periodo_abierto": "2026-04-01",
+          "descripcion": "Abril + duplicado + actualización de marzo + inválidos + reclasificación de 3 OI (C1)"
+        },
+        "L2": {
+          "fecha_llegada": "2026-05-12",
+          "periodo_abierto": "2026-05-01",
+          "descripcion": "Ajustes tardíos con fecha de febrero (C2)"
+        },
+        "L3": {
+          "fecha_llegada": "2026-06-05",
+          "periodo_abierto": "2026-05-01",
+          "descripcion": "Mayo en ambos hechos; publicación interrumpida (C3)"
+        }
+      }
+    },
+    "prueba": {
+      "tipo": "propio",
+      "prefijo": "g2_prueba",
+      "carpeta_datos": "datos/prueba",
+      "fuentes": "=propio",
+      "lotes": "=propio"
+    },
+    "pc4val": {
+      "tipo": "pc4",
+      "prefijo": "g2_pc4val",
+      "carpeta_datos": "datos/pc4val",
+      "fuentes": {
+        "f3_catalogo": {
+          "archivo": "f3_catalogo.csv",
+          "contrato": "contratos/propio_f3_catalogo_v1.1.json",
+          "clave": [
+            "oi",
+            "vigente_desde"
+          ],
+          "orden": [
+            "fecha_actualizacion_origen DESC",
+            "seq",
+            "nro_linea"
+          ]
+        },
+        "f4_pb": {
+          "archivo": "f4_pb.csv",
+          "contrato": "contratos/propio_f4_pb_v1.0.json",
+          "clave": [
+            "oi",
+            "anio",
+            "nro_mes"
+          ],
+          "orden": [
+            "version DESC",
+            "seq",
+            "nro_linea"
+          ]
+        },
+        "f1_real": {
+          "archivo": "f1_real.csv",
+          "contrato": "contratos/propio_f1_real_v1.0.json",
+          "clave": [
+            "oi",
+            "anio",
+            "nro_mes"
+          ],
+          "orden": [
+            "version DESC",
+            "seq",
+            "nro_linea"
+          ]
+        },
+        "f2_ajustes": {
+          "archivo": "f2_ajustes.jsonl",
+          "contrato": "contratos/propio_f2_ajustes_v1.0.json",
+          "clave": [
+            "evento_id"
+          ],
+          "orden": [
+            "version DESC",
+            "seq",
+            "nro_linea"
+          ]
+        }
+      },
+      "lotes": {
+        "L0": {
+          "fecha_llegada": "2026-04-05",
+          "periodo_abierto": "2026-01-01",
+          "descripcion": "PC4 C0: subconjunto trazable de C3 (PEN, ene-mar 2026)"
+        },
+        "L1": {
+          "fecha_llegada": "2026-04-20",
+          "periodo_abierto": "2026-04-01",
+          "descripcion": "PC4 primer candidato: v2 de OI00115 marzo + alta OI00501 (C1)"
+        },
+        "L2": {
+          "fecha_llegada": "2026-04-21",
+          "periodo_abierto": "2026-04-01",
+          "descripcion": "PC4 segundo candidato: v3 de OI00115 + ajuste OI00165 + rectificacion OI00267 (C2)"
+        },
+        "L3": {
+          "fecha_llegada": "2026-05-05",
+          "periodo_abierto": "2026-05-01",
+          "descripcion": "PC4 lote invalido: vigencias solapadas de OI00237 (bloqueado)"
+        }
+      }
+    },
+    "pc4prueba": {
+      "tipo": "pc4",
+      "prefijo": "g2_pc4prueba",
+      "carpeta_datos": "datos/pc4prueba",
+      "fuentes": {
+        "f3_catalogo": {
+          "archivo": "f3_catalogo.csv",
+          "contrato": "contratos/propio_f3_catalogo_v1.1.json",
+          "clave": [
+            "oi",
+            "vigente_desde"
+          ],
+          "orden": [
+            "fecha_actualizacion_origen DESC",
+            "seq",
+            "nro_linea"
+          ]
+        },
+        "f4_pb": {
+          "archivo": "f4_pb.csv",
+          "contrato": "contratos/propio_f4_pb_v1.0.json",
+          "clave": [
+            "oi",
+            "anio",
+            "nro_mes"
+          ],
+          "orden": [
+            "version DESC",
+            "seq",
+            "nro_linea"
+          ]
+        },
+        "f1_real": {
+          "archivo": "f1_real.csv",
+          "contrato": "contratos/propio_f1_real_v1.0.json",
+          "clave": [
+            "oi",
+            "anio",
+            "nro_mes"
+          ],
+          "orden": [
+            "version DESC",
+            "seq",
+            "nro_linea"
+          ]
+        },
+        "f2_ajustes": {
+          "archivo": "f2_ajustes.jsonl",
+          "contrato": "contratos/propio_f2_ajustes_v1.0.json",
+          "clave": [
+            "evento_id"
+          ],
+          "orden": [
+            "version DESC",
+            "seq",
+            "nro_linea"
+          ]
+        }
+      },
+      "lotes": {
+        "L0": {
+          "fecha_llegada": "2026-04-05",
+          "periodo_abierto": "2026-01-01",
+          "descripcion": "PC4 prueba de conflicto: C0 igual a pc4val"
+        },
+        "L1": {
+          "fecha_llegada": "2026-04-20",
+          "periodo_abierto": "2026-04-01",
+          "descripcion": "PC4 prueba: 8 versiones validas + conflicto en el lote + conflicto con C0"
+        }
+      }
+    }
+  }
+}

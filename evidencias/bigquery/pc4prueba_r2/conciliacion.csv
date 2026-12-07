@@ -1,0 +1,7 @@
+seq,intento,fuente,resultado,detalle,filas
+1,L0-i1,f3_catalogo,INSERTADA,Clave nueva,239
+1,L0-i1,f4_pb,INSERTADA,Clave nueva,717
+1,L0-i1,f1_real,INSERTADA,Clave nueva,717
+1,L0-i1,f2_ajustes,INSERTADA,Clave nueva,25
+2,L1-i1,f1_real,ACTUALIZADA,Versión mayor reemplaza a la vigente,8
+2,L1-i1,f1_real,RECHAZADA,CONFLICTO: misma clave y versión con contenido distinto,3

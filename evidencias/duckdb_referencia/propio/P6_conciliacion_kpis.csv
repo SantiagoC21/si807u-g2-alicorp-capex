@@ -1,0 +1,21 @@
+corte,periodo,moneda,kpi,independiente,sql,tablero_power_bi,tolerancia,coincide_sql
+C3,2026-01,PEN,k2_ejecucion_neta,9692.21,9692.21,(anotar valor del tablero),"0,00 (al centavo)",SI
+C3,2026-01,PEN,k3_avance_acum,0.750055,0.750055,(anotar valor del tablero),"0,0001",SI
+C3,2026-01,USD,k2_ejecucion_neta,14263.97,14263.97,(anotar valor del tablero),"0,00 (al centavo)",SI
+C3,2026-01,USD,k3_avance_acum,0.772864,0.772864,(anotar valor del tablero),"0,0001",SI
+C3,2026-02,PEN,k2_ejecucion_neta,9438.01,9438.01,(anotar valor del tablero),"0,00 (al centavo)",SI
+C3,2026-02,PEN,k3_avance_acum,0.747742,0.747742,(anotar valor del tablero),"0,0001",SI
+C3,2026-02,USD,k2_ejecucion_neta,14935.72,14935.72,(anotar valor del tablero),"0,00 (al centavo)",SI
+C3,2026-02,USD,k3_avance_acum,0.787117,0.787117,(anotar valor del tablero),"0,0001",SI
+C3,2026-03,PEN,k2_ejecucion_neta,10660.68,10660.68,(anotar valor del tablero),"0,00 (al centavo)",SI
+C3,2026-03,PEN,k3_avance_acum,0.787432,0.787432,(anotar valor del tablero),"0,0001",SI
+C3,2026-03,USD,k2_ejecucion_neta,14941.09,14941.09,(anotar valor del tablero),"0,00 (al centavo)",SI
+C3,2026-03,USD,k3_avance_acum,0.803963,0.803963,(anotar valor del tablero),"0,0001",SI
+C3,2026-04,PEN,k2_ejecucion_neta,9791.26,9791.26,(anotar valor del tablero),"0,00 (al centavo)",SI
+C3,2026-04,PEN,k3_avance_acum,0.784147,0.784147,(anotar valor del tablero),"0,0001",SI
+C3,2026-04,USD,k2_ejecucion_neta,14349.69,14349.69,(anotar valor del tablero),"0,00 (al centavo)",SI
+C3,2026-04,USD,k3_avance_acum,0.800406,0.800406,(anotar valor del tablero),"0,0001",SI
+C3,2026-05,PEN,k2_ejecucion_neta,9332.74,9332.74,(anotar valor del tablero),"0,00 (al centavo)",SI
+C3,2026-05,PEN,k3_avance_acum,0.776933,0.776933,(anotar valor del tablero),"0,0001",SI
+C3,2026-05,USD,k2_ejecucion_neta,15292.76,15292.76,(anotar valor del tablero),"0,00 (al centavo)",SI
+C3,2026-05,USD,k3_avance_acum,0.811598,0.811598,(anotar valor del tablero),"0,0001",SI

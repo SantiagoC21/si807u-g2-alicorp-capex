@@ -1,0 +1,15 @@
+consulta,sql,bytes_estimados_dry_run,bytes_procesados,bytes_facturados,duracion_ms,cache,job_id,firma_resultado
+Q1_vista_sobre_hechos,"SELECT periodo, moneda, k2_ejecucion_neta, k3_avance_acum FROM g2_propio_bi.v_kpi_mensual ORDER BY periodo, moneda",1142696,1142696,41943040,202,False,pc3_finops_Q1_vista_sobre_hechos_f801587e-d879-445a-aafe-da0d8ec14b91,404a99cd2cc57751b04333a42f695cc4
+Q2_tabla_agregada,"SELECT periodo, moneda, k2_ejecucion_neta, k3_avance_acum FROM g2_propio_curated.agg_kpi_mensual ORDER BY periodo, moneda",460,460,10485760,146,False,pc3_finops_Q2_tabla_agregada_30b7d6ad-e446-436a-839b-7019b49b47f5,404a99cd2cc57751b04333a42f695cc4
+
+resultados_iguales,True
+
+capa,dataset,bytes_almacenados,filas
+raw,g2_propio_raw,1492008,10671
+trusted,g2_propio_trusted,2705142,20770
+curated,g2_propio_curated,4308216,36718
+control,g2_propio_control,68108,475
+bi,g2_propio_bi,0,0
+
+jobs_registrados,bytes_procesados_total,bytes_facturados_total
+280,47612529,3481272320

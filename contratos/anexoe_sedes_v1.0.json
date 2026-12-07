@@ -1,0 +1,55 @@
+{
+  "fuente": "sedes",
+  "version_contrato": "1.0",
+  "espacio_tipo": "anexoe",
+  "descripcion": "Catálogo de sedes con vigencia de región (SCD tipo 2).",
+  "propietario": "Docente (datos ficticios del Anexo E)",
+  "origen": "Guía PC3, Anexo E, tabla de sedes",
+  "simulado": "total (ficticio)",
+  "formato": "csv",
+  "codificacion": "utf-8",
+  "encabezado": true,
+  "separador": ",",
+  "mecanismo_extraccion": "Archivo CSV en L0",
+  "frecuencia": "Por lote",
+  "zona_horaria": "America/Lima",
+  "fechas": {
+    "evento": "vigente_desde (incluida) / vigente_hasta (excluida)",
+    "actualizacion_origen": "no informada",
+    "ingesta": "ts_ingesta (UTC; la asigna el orquestador al cargar raw)"
+  },
+  "clave_negocio": [
+    "sede",
+    "vigente_desde"
+  ],
+  "regla_version": "Para la misma sede y vigente_desde gana el último recibido.",
+  "campos": [
+    {
+      "nombre": "sede",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "region",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "vigente_desde",
+      "tipo": "DATE",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "vigente_hasta",
+      "tipo": "DATE",
+      "obligatorio": false,
+      "regla": "Vacío = vigencia abierta"
+    }
+  ],
+  "cambios_esquema_admitidos": "Se admite agregar columnas o claves opcionales al final. Quitar, renombrar o reordenar un campo obligatorio rechaza el archivo completo (control de esquema, severidad BLOQUEANTE).",
+  "volumen_esperado": "3 filas",
+  "campos_sensibles": []
+}

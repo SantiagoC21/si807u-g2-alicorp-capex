@@ -1,0 +1,29 @@
+evidencia,job_id,creation_time,state,error,etiqueta_paso
+E1 · extracción de C0 desde C3,45769ca3-810d-45f4-bd95-e596960109db,2026-11-30 08:12:24,DONE,,extraccion_c0
+E1 · extracción de C0 desde C3,1b1bf30d-b23d-45b8-be8f-dd33390b5dd5,2026-11-30 08:12:25,DONE,invalidQuery,extraccion_c0
+E1 · extracción de C0 desde C3,2abc05b3-65ed-4626-912e-d715a3649e0d,2026-11-30 08:18:59,DONE,,extraccion_c0
+E1 · extracción de C0 desde C3,1daa9dea-f5fe-41a2-96a6-9bd90dd84611,2026-11-30 08:19:01,DONE,,extraccion_c0
+E1 · extracción de C0 desde C3,7be2b708-1391-45b2-a795-7905343c4996,2026-11-30 08:19:01,DONE,,extraccion_c0
+E1 · extracción de C0 desde C3,075ea7b0-520b-4695-aa7f-b3b9eb86a870,2026-11-30 08:19:02,DONE,,extraccion_c0
+E1 · extracción de C0 desde C3,3ba35732-973d-4aca-b98d-8b0d42a32db0,2026-11-30 08:29:35,DONE,,extraccion_c0
+E1 · extracción de C0 desde C3,8f05f422-727d-4560-9037-f58484116f71,2026-11-30 08:29:36,DONE,,extraccion_c0
+E1 · extracción de C0 desde C3,104394ae-c161-48a2-b2ed-af062f6f3478,2026-11-30 08:29:37,DONE,,extraccion_c0
+E1 · extracción de C0 desde C3,60b7e549-389b-4ca8-979e-accc2695057b,2026-11-30 08:29:38,DONE,,extraccion_c0
+E1 · extracción de C0 desde C3,cfdf89fc-ff92-423d-b359-76fbebaf307f,2026-11-30 08:31:07,DONE,,extraccion_c0
+E1 · extracción de C0 desde C3,e486bba7-fda0-4029-a140-ddb6f29d6d14,2026-11-30 08:31:08,DONE,,extraccion_c0
+E1 · extracción de C0 desde C3,48a0e227-e77c-4990-84b9-1578acb93e85,2026-11-30 08:31:09,DONE,,extraccion_c0
+E1 · extracción de C0 desde C3,48902fe3-5652-4a1f-80d1-e14e31ba4211,2026-11-30 08:31:10,DONE,,extraccion_c0
+E2 · C0 coincide con los esperados,bqjob_r62d88fa198d36c78_000001a22b994872_1,2026-11-30 08:36:35,DONE,,
+E3 · creación de objetos bitemporales,bqjob_r7460c8248947bb73_000001a22d6789d6_1,2026-11-30 17:01:30,DONE,,
+E3 · creación de objetos bitemporales,script_job_c3020580acd93702d9a3d2056ef19cf6_0,2026-11-30 17:01:30,DONE,,
+E3 · verificación de resolución por fecha de negocio,bqjob_r67719623a23246d8_000001a22d68381e_1,2026-11-30 17:02:14,DONE,,
+E3 · verificación del eje de conocimiento,bqjob_r7471d82844eaa19d_000001a22d67f795_1,2026-11-30 17:01:58,DONE,,
+E4 · controles sobre C0 incl. VIGENCIA,bqjob_r62a4c26aba2e39a5_000001a22d80a475_1,2026-11-30 17:28:55,DONE,,
+E5 · efecto del conflicto por corte,bqjob_r23dc8784d25f44b5_000001a22dca4081_1,2026-11-30 18:49:19,DONE,,
+E5 · filas en conflicto,bqjob_r7abfe1f065196bbe_000001a22dca0e70_1,2026-11-30 18:49:06,DONE,,
+E6 · ajustes por OI y mes,bqjob_r1327e90c7b1ff429_000001a22dcf8798_1,2026-11-30 18:55:05,DONE,,
+E6 · consistencia con la vista de la PC3,bqjob_r5d0e1ce2938bc2db_000001a22dce23eb_1,2026-11-30 18:53:34,DONE,,
+E6 · contraste por OI y mes (sin multiplicación),bqjob_r443d841612962310_000001a22dcdd4c4_1,2026-11-30 18:53:13,DONE,,
+E6 · contraste por segmento (multiplicación),bqjob_r7b7bff5ed4073844_000001a22dcface9_1,2026-11-30 18:55:14,DONE,,
+E6 · creación de tf_kpi_grano,bqjob_r4bb0674e538bf304_000001a22dcbdc40_1,2026-11-30 18:51:04,DONE,,
+E6 · totales y grupos conservados,bqjob_r2cd5cd732a6d33c1_000001a22dcd9149_1,2026-11-30 18:52:56,DONE,,

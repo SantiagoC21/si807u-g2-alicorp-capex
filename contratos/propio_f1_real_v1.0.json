@@ -1,0 +1,68 @@
+{
+  "fuente": "f1_real",
+  "version_contrato": "1.0",
+  "espacio_tipo": "propio",
+  "descripcion": "Cierre mensual de ejecución real CAPEX por orden de inversión (hecho 1).",
+  "propietario": "Gerencia de Gestión de Inversiones – control presupuestal CAPEX",
+  "origen": "Libro del caso, hoja Real_Proy_2026, escenario Real (meses 1 a 5). version y fecha_actualizacion_origen son metadatos simulados.",
+  "simulado": "parcial",
+  "formato": "csv",
+  "codificacion": "utf-8",
+  "encabezado": true,
+  "separador": ",",
+  "mecanismo_extraccion": "Archivo CSV por lote; el orquestador lo carga a BigQuery con un load job (sin streaming).",
+  "frecuencia": "Mensual; cierre el día 5 del mes siguiente",
+  "zona_horaria": "America/Lima",
+  "fechas": {
+    "evento": "anio + nro_mes (mes de negocio)",
+    "actualizacion_origen": "fecha_actualizacion_origen",
+    "ingesta": "ts_ingesta (UTC; la asigna el orquestador al cargar raw)"
+  },
+  "clave_negocio": [
+    "oi",
+    "anio",
+    "nro_mes"
+  ],
+  "regla_version": "Gana la mayor version. Con igual version gana el primer registro recibido. Igual clave y version con distinto contenido: se omite y se registra como conflicto.",
+  "campos": [
+    {
+      "nombre": "oi",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": "Formato OI00000; debe existir en el catálogo a la fecha de negocio"
+    },
+    {
+      "nombre": "anio",
+      "tipo": "INT64",
+      "obligatorio": true,
+      "regla": "2026"
+    },
+    {
+      "nombre": "nro_mes",
+      "tipo": "INT64",
+      "obligatorio": true,
+      "regla": "1 a 12"
+    },
+    {
+      "nombre": "monto",
+      "tipo": "NUMERIC",
+      "obligatorio": true,
+      "regla": ">= 0; moneda original de la OI"
+    },
+    {
+      "nombre": "version",
+      "tipo": "INT64",
+      "obligatorio": true,
+      "regla": ">= 1"
+    },
+    {
+      "nombre": "fecha_actualizacion_origen",
+      "tipo": "DATE",
+      "obligatorio": true,
+      "regla": "AAAA-MM-DD"
+    }
+  ],
+  "cambios_esquema_admitidos": "Se admite agregar columnas o claves opcionales al final. Quitar, renombrar o reordenar un campo obligatorio rechaza el archivo completo (control de esquema, severidad BLOQUEANTE).",
+  "volumen_esperado": "500 filas por mes (una por OI)",
+  "campos_sensibles": []
+}

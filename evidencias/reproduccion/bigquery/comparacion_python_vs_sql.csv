@@ -1,0 +1,57 @@
+espacio,corte,periodo,medida,python_independiente,motor_sql,tolerancia,coincide,job_id
+anexoe,C0,2026-01,k1_bruto,100.00,100.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C0,2026-01,devuelto,0.00,0.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C0,2026-01,k2_neto,100.00,100.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C0,2026-02,k1_bruto,120.00,120.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C0,2026-02,devuelto,15.00,15.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C0,2026-02,k2_neto,105.00,105.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C0,2026-03,k1_bruto,120.00,120.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C0,2026-03,devuelto,8.00,8.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C0,2026-03,k2_neto,112.00,112.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C1,2026-01,k1_bruto,100.00,100.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C1,2026-01,devuelto,0.00,0.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C1,2026-01,k2_neto,100.00,100.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C1,2026-02,k1_bruto,120.00,120.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C1,2026-02,devuelto,15.00,15.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C1,2026-02,k2_neto,105.00,105.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C1,2026-03,k1_bruto,160.00,160.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C1,2026-03,devuelto,8.00,8.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C1,2026-03,k2_neto,152.00,152.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C2,2026-01,k1_bruto,100.00,100.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C2,2026-01,devuelto,0.00,0.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C2,2026-01,k2_neto,100.00,100.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C2,2026-02,k1_bruto,120.00,120.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C2,2026-02,devuelto,19.00,19.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C2,2026-02,k2_neto,101.00,101.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C2,2026-03,k1_bruto,160.00,160.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C2,2026-03,devuelto,8.00,8.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C2,2026-03,k2_neto,152.00,152.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C3,2026-01,k1_bruto,100.00,100.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C3,2026-01,devuelto,0.00,0.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C3,2026-01,k2_neto,100.00,100.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C3,2026-02,k1_bruto,120.00,120.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C3,2026-02,devuelto,19.00,19.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C3,2026-02,k2_neto,101.00,101.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C3,2026-03,k1_bruto,180.00,180.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C3,2026-03,devuelto,13.00,13.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+anexoe,C3,2026-03,k2_neto,167.00,167.00,"0,00 (al centavo)",SI,pc3_anexoe_REPRO-20261130T012148Z_repro_k_historial_70317fdb-755b-48f8-91e1-680af9bc3055
+propio,C3,2026-01 PEN,k2_ejecucion_neta,9692.21,9692.21,"0,00 (al centavo)",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-01 PEN,k3_avance_acum,0.750055,0.750055,"0,0001",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-01 USD,k2_ejecucion_neta,14263.97,14263.97,"0,00 (al centavo)",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-01 USD,k3_avance_acum,0.772864,0.772864,"0,0001",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-02 PEN,k2_ejecucion_neta,9438.01,9438.01,"0,00 (al centavo)",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-02 PEN,k3_avance_acum,0.747742,0.747742,"0,0001",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-02 USD,k2_ejecucion_neta,14935.72,14935.72,"0,00 (al centavo)",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-02 USD,k3_avance_acum,0.787117,0.787117,"0,0001",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-03 PEN,k2_ejecucion_neta,10660.68,10660.68,"0,00 (al centavo)",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-03 PEN,k3_avance_acum,0.787432,0.787432,"0,0001",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-03 USD,k2_ejecucion_neta,14941.09,14941.09,"0,00 (al centavo)",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-03 USD,k3_avance_acum,0.803963,0.803963,"0,0001",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-04 PEN,k2_ejecucion_neta,9791.26,9791.26,"0,00 (al centavo)",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-04 PEN,k3_avance_acum,0.784147,0.784147,"0,0001",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-04 USD,k2_ejecucion_neta,14349.69,14349.69,"0,00 (al centavo)",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-04 USD,k3_avance_acum,0.800406,0.800406,"0,0001",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-05 PEN,k2_ejecucion_neta,9332.74,9332.74,"0,00 (al centavo)",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-05 PEN,k3_avance_acum,0.776933,0.776933,"0,0001",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-05 USD,k2_ejecucion_neta,15292.76,15292.76,"0,00 (al centavo)",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78
+propio,C3,2026-05 USD,k3_avance_acum,0.811598,0.811598,"0,0001",SI,pc3_propio_REPRO-20261130T012148Z_repro_kpi_mensual_7d8cd719-2331-4271-b4cf-5b793f212b78

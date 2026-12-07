@@ -1,0 +1,9 @@
+consulta,estrategia,mediana_ms,max_ms,bytes_procesados,bytes_facturados,firmas_distintas,cache_alguna
+Q1 total por período · C1,directa,207,230,9219400,20971520,1,False
+Q1 total por período · C1,optimizada,168,207,46620,10485760,1,False
+Q1 total por período · C2,directa,175,192,9219400,20971520,1,False
+Q1 total por período · C2,optimizada,148,549,46620,10485760,1,False
+Q2 puente por segmento C1→C2,directa,277,292,17626600,31457280,1,False
+Q2 puente por segmento C1→C2,optimizada,158,174,29619,10485760,1,False
+Q3 detalle de registros · C2 Mitigación marzo,directa,720,1030,21029200,22020096,1,False
+Q3 detalle de registros · C2 Mitigación marzo,optimizada,695,937,21029200,22020096,1,False

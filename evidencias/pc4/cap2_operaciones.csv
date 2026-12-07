@@ -1,0 +1,8 @@
+seq,intento_id,operacion_id,huella,corte_base,corte_candidato,corte_publicado,estado,causa,inicio,fin
+2,L1-i1,pc4val:L1,d8d4e1b5f3ad1dd313e2e3ca8c89bde3,C0,C1_L1,C1_L1,PUBLICADO,,2026-11-30 19:33:40,2026-11-30 19:39:28
+3,L2-i1,pc4val:L2,76d5a007e8f64eed7a5ad690396f4a28,C0,C1_L2,,BASE_OBSOLETA,,2026-11-30 19:35:30,2026-11-30 19:39:49
+4,L2-i2,pc4val:L2,76d5a007e8f64eed7a5ad690396f4a28,C1_L1,C2_L2,,INTERRUMPIDO,Interrupción simulada tras hacer visible C2_L2 y antes de confirmar el éxito,2026-11-30 19:40:57,2026-11-30 19:42:30
+5,L2-i3,pc4val:L2,76d5a007e8f64eed7a5ad690396f4a28,C2_L2,,C2_L2,RECUPERADO,,2026-11-30 19:45:53,2026-11-30 19:47:12
+6,L1-i2,pc4val:L1,d8d4e1b5f3ad1dd313e2e3ca8c89bde3,C2_L2,,,SIN_CAMBIOS,,2026-11-30 19:51:09,2026-11-30 19:52:05
+7,L1-i3,pc4val:L1,5709c1c91fc68806ff4e2a1370400a2a,C2_L2,,,OPERACION_RECHAZADA,ID de operación reutilizado con otra huella,2026-11-30 19:52:21,2026-11-30 19:52:22
+8,L3-i1,pc4val:L3,2ac1b64a779fcf7bae5cea0b13a2fe98,C2_L2,C3_L3,,NO_PUBLICADO,,2026-11-30 19:54:20,2026-11-30 19:55:17

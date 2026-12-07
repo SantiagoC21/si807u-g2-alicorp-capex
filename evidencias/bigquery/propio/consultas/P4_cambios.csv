@@ -1,0 +1,3 @@
+hecho,clave,mes,moneda,importe_corte_anterior,importe_corte_actual,tipo_cambio,corte_anterior,corte_actual
+ajuste,AJ-202602-901,2026-02-01,USD,,5.75,NUEVO,C1,C2
+ajuste,AJ-202602-902,2026-02-01,USD,,17.25,NUEVO,C1,C2

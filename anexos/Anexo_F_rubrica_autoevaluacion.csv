@@ -1,0 +1,21 @@
+﻿criterio,ítem,puntos máx.,evidencia que lo acredita,estado (pendiente / parcial / cumplido)
+1. Negocio y alcance,"Tres decisiones con responsable, KPI y acción",1,Anexo A; informe cap. 1,pendiente
+1. Negocio y alcance,"Objetivos, períodos, frecuencia y límites verificables",1,Informe cap. 1,pendiente
+2. Fuentes y modelo,Tres fuentes y contratos documentados,1,contratos/*.json; Anexo B,pendiente
+2. Fuentes y modelo,Dos hechos con grano y claves explícitos,1,sql/propio/10_ddl.sql; informe cap. 2,pendiente
+2. Fuentes y modelo,"Cuatro dimensiones, dos conformadas, y prueba de granularidad",1,"dim_fecha, dim_oi, dim_moneda, dim_tipo_ajuste; prueba de granularidad en el informe",pendiente
+2. Fuentes y modelo,SCD tipo 2 y asignación temporal comprobada,1,P4: AJ-202602-901 en versión Discrecional; Anexo E: D04 en Norte,pendiente
+3. Cargas y publicación,"Línea base e incremental conciliados (P1, P2)",1,"pruebas.csv P1, P2 (propio y anexoe)",pendiente
+3. Cargas y publicación,Reenvío sin duplicados ni nuevo corte (P3),1,P3 en propio y anexoe,pendiente
+3. Cargas y publicación,Revisión histórica y período de control (P4),1,P4 en propio y anexoe,pendiente
+3. Cargas y publicación,Rechazo de esquema y recuperación (P5),1,"P5a, P5b en espacio prueba",pendiente
+3. Cargas y publicación,Publicación sin mezclar versiones y recuperación (P8),1,"P8a, P8b en propio y anexoe + captura del tablero en C2",pendiente
+4. KPIs y tablero,Seis fichas de KPI y sus cálculos en SQL,1,Anexo A; sql/propio/60_vistas.sql,pendiente
+4. KPIs y tablero,Conciliación de dos KPIs propios (P6),1,P6_conciliacion_kpis.csv + valor del tablero,pendiente
+4. KPIs y tablero,Dos vistas con filtros y corte visible,1,Capturas del tablero,pendiente
+4. KPIs y tablero,Tres hallazgos cuantificados con acciones,1,Informe (con cifras de BigQuery),pendiente
+5. Arquitectura y operación,Dos diseños comparados y diagrama implementado,1,arquitectura/,pendiente
+5. Arquitectura y operación,Permisos permitidos y denegados (P7),1,P7_acceso_rol_bi.csv,pendiente
+5. Arquitectura y operación,Presupuesto y comparación de consultas equivalentes (P7),1,P7_finops.csv; finops/presupuesto.md,pendiente
+6. Reproducibilidad,"Paquete ejecutable con instrucciones, datos y evidencias",1,README.md; este paquete,pendiente
+6. Reproducibilidad,Demostración y entrega de resultados del Anexo E,1,Video ≤ 8 min; ANEXO_E_resultados_por_corte.csv,pendiente

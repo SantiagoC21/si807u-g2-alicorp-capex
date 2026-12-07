@@ -1,0 +1,41 @@
+consulta,estrategia,rep,job_id,latencia_ms,bytes_procesados,bytes_facturados,cache,filas,firma
+Q1 total por período · C1,directa,1,0b134175-8a2b-41b0-ae65-19ebcf0ecb50,190,9219400,20971520,False,3,98fcfd598cda5d26562f4c9334398cfd
+Q1 total por período · C1,optimizada,1,23b32eba-5ec4-48f8-8636-01663fcff9f7,181,46620,10485760,False,3,98fcfd598cda5d26562f4c9334398cfd
+Q1 total por período · C2,directa,1,d40a566b-1ff5-4cfd-81e5-0bf2ac6c04bb,175,9219400,20971520,False,3,5ad57639c6f326ab6f787ac7106245db
+Q1 total por período · C2,optimizada,1,2686bbb3-baa6-4d18-b911-54dbfc658756,157,46620,10485760,False,3,5ad57639c6f326ab6f787ac7106245db
+Q2 puente por segmento C1→C2,directa,1,fea47125-d7e7-42e4-a611-66881b93be20,277,17626600,31457280,False,9,e0457701af5996a93c6cb30c0b9a2dd2
+Q2 puente por segmento C1→C2,optimizada,1,8999049a-9820-47cb-8ba1-181dd7d45896,174,29619,10485760,False,9,e0457701af5996a93c6cb30c0b9a2dd2
+Q3 detalle de registros · C2 Mitigación marzo,directa,1,0b1e7562-25cc-4e09-99af-2029df63ffe9,671,21029200,22020096,False,23800,2acd4d95efecc928e1bafa57333c3801
+Q3 detalle de registros · C2 Mitigación marzo,optimizada,1,34ba267d-a0c0-431f-9f1f-89358be6a418,780,21029200,22020096,False,23800,2acd4d95efecc928e1bafa57333c3801
+Q1 total por período · C1,optimizada,2,d45df28d-58bb-4a09-9256-a817fb33ff1d,207,46620,10485760,False,3,98fcfd598cda5d26562f4c9334398cfd
+Q1 total por período · C1,directa,2,773e29cd-6a9a-44fd-afc1-8a314ffd7f3f,230,9219400,20971520,False,3,98fcfd598cda5d26562f4c9334398cfd
+Q1 total por período · C2,optimizada,2,c56d1bfc-aa6d-4a7a-a88d-e2e1210de92f,142,46620,10485760,False,3,5ad57639c6f326ab6f787ac7106245db
+Q1 total por período · C2,directa,2,57ce6f8e-3fbf-46e4-8447-550582935049,176,9219400,20971520,False,3,5ad57639c6f326ab6f787ac7106245db
+Q2 puente por segmento C1→C2,optimizada,2,8060e6b8-5a91-48ea-b9b4-d7660d8b5fc4,158,29619,10485760,False,9,e0457701af5996a93c6cb30c0b9a2dd2
+Q2 puente por segmento C1→C2,directa,2,074dc1f5-b1eb-4378-b03c-acaaf88841cc,285,17626600,31457280,False,9,e0457701af5996a93c6cb30c0b9a2dd2
+Q3 detalle de registros · C2 Mitigación marzo,optimizada,2,be531db2-b907-48fb-ae64-b1d3290a2dfc,937,21029200,22020096,False,23800,2acd4d95efecc928e1bafa57333c3801
+Q3 detalle de registros · C2 Mitigación marzo,directa,2,4214c8d7-884f-4f6b-b33a-072183087da1,632,21029200,22020096,False,23800,2acd4d95efecc928e1bafa57333c3801
+Q1 total por período · C1,directa,3,99432a72-a5d9-4c94-8343-725db46f514b,193,9219400,20971520,False,3,98fcfd598cda5d26562f4c9334398cfd
+Q1 total por período · C1,optimizada,3,9f614727-edb6-4b45-9515-9f38ddb80696,143,46620,10485760,False,3,98fcfd598cda5d26562f4c9334398cfd
+Q1 total por período · C2,directa,3,52f77ede-3c25-4b54-93d7-ebb4fc86f76c,192,9219400,20971520,False,3,5ad57639c6f326ab6f787ac7106245db
+Q1 total por período · C2,optimizada,3,53d77b28-3381-4227-95c3-024ce95b80d8,549,46620,10485760,False,3,5ad57639c6f326ab6f787ac7106245db
+Q2 puente por segmento C1→C2,directa,3,1236b8dd-259b-41e8-a03c-92805cef50ce,292,17626600,31457280,False,9,e0457701af5996a93c6cb30c0b9a2dd2
+Q2 puente por segmento C1→C2,optimizada,3,26a9d1b1-9281-4bc9-9ee6-14f72d06ac86,151,29619,10485760,False,9,e0457701af5996a93c6cb30c0b9a2dd2
+Q3 detalle de registros · C2 Mitigación marzo,directa,3,576b08c5-dfe5-4f97-ad02-5e1755a74239,1030,21029200,22020096,False,23800,2acd4d95efecc928e1bafa57333c3801
+Q3 detalle de registros · C2 Mitigación marzo,optimizada,3,03de40ff-df07-4bb3-8b41-4c23ac3750c9,695,21029200,22020096,False,23800,2acd4d95efecc928e1bafa57333c3801
+Q1 total por período · C1,optimizada,4,fef76254-2611-4efc-8c2a-79319bd7e5aa,168,46620,10485760,False,3,98fcfd598cda5d26562f4c9334398cfd
+Q1 total por período · C1,directa,4,2192c0fe-dc7e-4659-87f8-09fc8f94d8bc,207,9219400,20971520,False,3,98fcfd598cda5d26562f4c9334398cfd
+Q1 total por período · C2,optimizada,4,3e0a9207-91f5-4583-9619-a5d748f9ef6f,147,46620,10485760,False,3,5ad57639c6f326ab6f787ac7106245db
+Q1 total por período · C2,directa,4,06c04561-da2b-43da-9c76-48bc8ad2a338,172,9219400,20971520,False,3,5ad57639c6f326ab6f787ac7106245db
+Q2 puente por segmento C1→C2,optimizada,4,da82be3b-8eec-4d56-ba1d-e61de5b97f25,163,29619,10485760,False,9,e0457701af5996a93c6cb30c0b9a2dd2
+Q2 puente por segmento C1→C2,directa,4,9cc38f00-8ebc-40d2-83d4-d516ac1fac14,260,17626600,31457280,False,9,e0457701af5996a93c6cb30c0b9a2dd2
+Q3 detalle de registros · C2 Mitigación marzo,optimizada,4,5f223f49-cd5e-4f11-9668-8dc8a49acb83,668,21029200,22020096,False,23800,2acd4d95efecc928e1bafa57333c3801
+Q3 detalle de registros · C2 Mitigación marzo,directa,4,61f4f154-d761-4c9d-beb0-651afdd86d7d,836,21029200,22020096,False,23800,2acd4d95efecc928e1bafa57333c3801
+Q1 total por período · C1,directa,5,a68c2080-f059-446e-81c4-d57e49cae00e,212,9219400,20971520,False,3,98fcfd598cda5d26562f4c9334398cfd
+Q1 total por período · C1,optimizada,5,c644915d-263b-423c-8d1a-6964a57f6ea9,158,46620,10485760,False,3,98fcfd598cda5d26562f4c9334398cfd
+Q1 total por período · C2,directa,5,727d92f1-1c61-4938-8d4c-e33663b809da,165,9219400,20971520,False,3,5ad57639c6f326ab6f787ac7106245db
+Q1 total por período · C2,optimizada,5,6abbec7e-2e66-4919-867c-2c6e1853a678,148,46620,10485760,False,3,5ad57639c6f326ab6f787ac7106245db
+Q2 puente por segmento C1→C2,directa,5,feb6b25d-e166-4281-b653-da5b59af6392,260,17626600,31457280,False,9,e0457701af5996a93c6cb30c0b9a2dd2
+Q2 puente por segmento C1→C2,optimizada,5,400b7207-0b67-45f0-9114-7553d6b56fcd,142,29619,10485760,False,9,e0457701af5996a93c6cb30c0b9a2dd2
+Q3 detalle de registros · C2 Mitigación marzo,directa,5,fd3a88de-4294-4cb1-a5d1-5f1b08b47071,720,21029200,22020096,False,23800,2acd4d95efecc928e1bafa57333c3801
+Q3 detalle de registros · C2 Mitigación marzo,optimizada,5,1ac8feba-940d-4b48-a768-e203aae789fb,646,21029200,22020096,False,23800,2acd4d95efecc928e1bafa57333c3801

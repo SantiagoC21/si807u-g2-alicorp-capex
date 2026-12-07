@@ -1,0 +1,6 @@
+﻿componente,servicio,región,rol / identidad,volumen,costo estimado (USD/mes),medición observada,evidencia
+Orquestador por lotes,Cloud Shell (Python 3 + google-cloud-bigquery),Asignada por Google,Administrador/ingesta,~15 ejecuciones de lote,"0,00 (sin cargo)",Duración de cada job en control.jobs,evidencias/bigquery/*/jobs.csv
+Capas raw/trusted/curated/control/bi,BigQuery (sandbox),US (multirregión),Administrador: propietario,filas y bytes por dataset en P7_finops.csv,"0,00 dentro de 10 GiB gratuitos",bytes_almacenados por dataset,P7_finops.csv
+Consultas y transformaciones,BigQuery on-demand,US,Administrador y rol BI,bytes facturados por job,"0,00 dentro de 1 TiB gratuito",Σ bytes_facturados en control.jobs,P7_finops.csv
+Consumo,Power BI Desktop + conector Google BigQuery,Local,Rol BI: READER en dataset bi + bigquery.jobUser,6 vistas,"0,00 (Desktop sin licencia Pro)",Actualización manual,capturas del tablero
+Seguridad,IAM de Google Cloud + acceso a nivel de dataset,—,Rol BI sin acceso a raw/trusted/curated/control,—,"0,00",1 permitido y 2 denegados,P7_acceso_rol_bi.csv

@@ -1,0 +1,73 @@
+espacio,seq,lote_id,intento_id,corte_id,control,regla,umbral,observado,estado,severidad,accion,ts
+pc4val,1,L0,L0-i1,,ESQUEMA,"Contrato f3_catalogo v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T08:34:09+00:00
+pc4val,1,L0,L0-i1,,ESQUEMA,"Contrato f4_pb v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T08:34:22+00:00
+pc4val,1,L0,L0-i1,,ESQUEMA,"Contrato f1_real v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T08:34:31+00:00
+pc4val,1,L0,L0-i1,,ESQUEMA,"Contrato f2_ajustes v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T08:34:42+00:00
+pc4val,1,L0,L0-i1,C0,UNICIDAD,Una fila por OI y mes en fact_ejecucion,0 duplicados,0,OK,BLOQUEANTE,No publicar; revisar regla de versión,2026-11-30T08:35:31+00:00
+pc4val,1,L0,L0-i1,C0,UNICIDAD,Una fila por evento en fact_ajuste,0 duplicados,0,OK,BLOQUEANTE,No publicar,2026-11-30T08:35:31+00:00
+pc4val,1,L0,L0-i1,C0,COMPLETITUD,Hechos con versión de OI asignada a su fecha de negocio (SCD),0 filas sin versión,0,OK,BLOQUEANTE,No publicar; revisar vigencias del catálogo,2026-11-30T08:35:31+00:00
+pc4val,1,L0,L0-i1,C0,INTEGRIDAD,Ajustes con OI presente en dim_oi del mismo corte,0 huérfanos,0,OK,BLOQUEANTE,No publicar,2026-11-30T08:35:31+00:00
+pc4val,1,L0,L0-i1,C0,DOMINIO,Montos reales >= 0 e importes de ajuste > 0,0 filas,0,OK,BLOQUEANTE,No publicar,2026-11-30T08:35:31+00:00
+pc4val,1,L0,L0-i1,C0,DOMINIO,Vigencias de OI sin solapamiento,0 solapes,0,OK,BLOQUEANTE,No publicar; corregir catálogo,2026-11-30T08:35:31+00:00
+pc4val,1,L0,L0-i1,C0,CONCILIACION,Monto real trusted = monto real candidato,"diferencia 0,00",0,OK,BLOQUEANTE,No publicar,2026-11-30T08:35:31+00:00
+pc4val,1,L0,L0-i1,C0,CONCILIACION,Importe de ajustes trusted = importe candidato,"diferencia 0,00",0,OK,BLOQUEANTE,No publicar,2026-11-30T08:35:31+00:00
+pc4val,1,L0,L0-i1,C0,CUARENTENA,Filas rechazadas del intento / filas recibidas,<= 30 %,0 de 1698,OK,BLOQUEANTE,"Si se supera, el archivo se considera defectuoso y no se publica",2026-11-30T08:35:31+00:00
+pc4val,1,L0,L0-i1,C0,OPORTUNIDAD,Registros del intento con fecha de negocio en período ya publicado,informativo,0,OK,INFORMATIVO,Marcar el período como revisado en el tablero,2026-11-30T08:35:31+00:00
+pc4val,2,L1,L1-i1,C0,ESQUEMA,"Contrato f3_catalogo v1.1: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:33:47+00:00
+pc4val,2,L1,L1-i1,C0,ESQUEMA,"Contrato f1_real v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:33:59+00:00
+pc4val,2,L1,L1-i1,C1_L1,DOMINIO,Montos reales >= 0 e importes de ajuste > 0,0 filas,0,OK,BLOQUEANTE,No publicar,2026-11-30T19:34:52+00:00
+pc4val,2,L1,L1-i1,C1_L1,OPORTUNIDAD,Registros del intento con fecha de negocio en período ya publicado,informativo,2,OK,INFORMATIVO,Marcar el período como revisado en el tablero,2026-11-30T19:34:52+00:00
+pc4val,2,L1,L1-i1,C1_L1,VIGENCIA,Cada hecho con exactamente una versión de OI aplicable en su fecha de negocio,0 hechos,0,OK,BLOQUEANTE,No publicar; corregir vigencias del catálogo,2026-11-30T19:34:52+00:00
+pc4val,2,L1,L1-i1,C1_L1,CONCILIACION,Importe de ajustes trusted = importe candidato,"diferencia 0,00",0,OK,BLOQUEANTE,No publicar,2026-11-30T19:34:52+00:00
+pc4val,2,L1,L1-i1,C1_L1,INTEGRIDAD,Ajustes con OI presente en dim_oi del mismo corte,0 huérfanos,0,OK,BLOQUEANTE,No publicar,2026-11-30T19:34:52+00:00
+pc4val,2,L1,L1-i1,C1_L1,DOMINIO,Vigencias de OI sin solapamiento,0 solapes,0,OK,BLOQUEANTE,No publicar; corregir catálogo,2026-11-30T19:34:52+00:00
+pc4val,2,L1,L1-i1,C1_L1,CUARENTENA,Filas rechazadas del intento / filas recibidas,<= 30 %,0 de 3,OK,BLOQUEANTE,"Si se supera, el archivo se considera defectuoso y no se publica",2026-11-30T19:34:52+00:00
+pc4val,2,L1,L1-i1,C1_L1,UNICIDAD,Una fila por evento en fact_ajuste,0 duplicados,0,OK,BLOQUEANTE,No publicar,2026-11-30T19:34:52+00:00
+pc4val,2,L1,L1-i1,C1_L1,CONCILIACION,Monto real trusted = monto real candidato,"diferencia 0,00",0,OK,BLOQUEANTE,No publicar,2026-11-30T19:34:52+00:00
+pc4val,2,L1,L1-i1,C1_L1,UNICIDAD,Una fila por OI y mes en fact_ejecucion,0 duplicados,0,OK,BLOQUEANTE,No publicar; revisar regla de versión,2026-11-30T19:34:52+00:00
+pc4val,2,L1,L1-i1,C1_L1,COMPLETITUD,Hechos con versión de OI asignada a su fecha de negocio (SCD),0 filas sin versión,0,OK,BLOQUEANTE,No publicar; revisar vigencias del catálogo,2026-11-30T19:34:52+00:00
+pc4val,3,L2,L2-i1,C0,ESQUEMA,"Contrato f3_catalogo v1.1: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:35:42+00:00
+pc4val,3,L2,L2-i1,C0,ESQUEMA,"Contrato f1_real v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:35:49+00:00
+pc4val,3,L2,L2-i1,C0,ESQUEMA,"Contrato f2_ajustes v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:35:57+00:00
+pc4val,3,L2,L2-i1,C1_L2,UNICIDAD,Una fila por evento en fact_ajuste,0 duplicados,0,OK,BLOQUEANTE,No publicar,2026-11-30T19:36:57+00:00
+pc4val,3,L2,L2-i1,C1_L2,COMPLETITUD,Hechos con versión de OI asignada a su fecha de negocio (SCD),0 filas sin versión,0,OK,BLOQUEANTE,No publicar; revisar vigencias del catálogo,2026-11-30T19:36:57+00:00
+pc4val,3,L2,L2-i1,C1_L2,CUARENTENA,Filas rechazadas del intento / filas recibidas,<= 30 %,0 de 3,OK,BLOQUEANTE,"Si se supera, el archivo se considera defectuoso y no se publica",2026-11-30T19:36:57+00:00
+pc4val,3,L2,L2-i1,C1_L2,DOMINIO,Montos reales >= 0 e importes de ajuste > 0,0 filas,0,OK,BLOQUEANTE,No publicar,2026-11-30T19:36:57+00:00
+pc4val,3,L2,L2-i1,C1_L2,VIGENCIA,Cada hecho con exactamente una versión de OI aplicable en su fecha de negocio,0 hechos,0,OK,BLOQUEANTE,No publicar; corregir vigencias del catálogo,2026-11-30T19:36:57+00:00
+pc4val,3,L2,L2-i1,C1_L2,UNICIDAD,Una fila por OI y mes en fact_ejecucion,0 duplicados,0,OK,BLOQUEANTE,No publicar; revisar regla de versión,2026-11-30T19:36:57+00:00
+pc4val,3,L2,L2-i1,C1_L2,OPORTUNIDAD,Registros del intento con fecha de negocio en período ya publicado,informativo,2,OK,INFORMATIVO,Marcar el período como revisado en el tablero,2026-11-30T19:36:57+00:00
+pc4val,3,L2,L2-i1,C1_L2,DOMINIO,Vigencias de OI sin solapamiento,0 solapes,0,OK,BLOQUEANTE,No publicar; corregir catálogo,2026-11-30T19:36:57+00:00
+pc4val,3,L2,L2-i1,C1_L2,CONCILIACION,Monto real trusted = monto real candidato,"diferencia 0,00",0,OK,BLOQUEANTE,No publicar,2026-11-30T19:36:57+00:00
+pc4val,3,L2,L2-i1,C1_L2,CONCILIACION,Importe de ajustes trusted = importe candidato,"diferencia 0,00",0,OK,BLOQUEANTE,No publicar,2026-11-30T19:36:57+00:00
+pc4val,3,L2,L2-i1,C1_L2,INTEGRIDAD,Ajustes con OI presente en dim_oi del mismo corte,0 huérfanos,0,OK,BLOQUEANTE,No publicar,2026-11-30T19:36:57+00:00
+pc4val,4,L2,L2-i2,C1_L1,ESQUEMA,"Contrato f3_catalogo v1.1: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:41:05+00:00
+pc4val,4,L2,L2-i2,C1_L1,ESQUEMA,"Contrato f1_real v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:41:13+00:00
+pc4val,4,L2,L2-i2,C1_L1,ESQUEMA,"Contrato f2_ajustes v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:41:24+00:00
+pc4val,4,L2,L2-i2,C2_L2,DOMINIO,Vigencias de OI sin solapamiento,0 solapes,0,OK,BLOQUEANTE,No publicar; corregir catálogo,2026-11-30T19:42:26+00:00
+pc4val,4,L2,L2-i2,C2_L2,CUARENTENA,Filas rechazadas del intento / filas recibidas,<= 30 %,0 de 3,OK,BLOQUEANTE,"Si se supera, el archivo se considera defectuoso y no se publica",2026-11-30T19:42:26+00:00
+pc4val,4,L2,L2-i2,C2_L2,CONCILIACION,Monto real trusted = monto real candidato,"diferencia 0,00",0,OK,BLOQUEANTE,No publicar,2026-11-30T19:42:26+00:00
+pc4val,4,L2,L2-i2,C2_L2,UNICIDAD,Una fila por evento en fact_ajuste,0 duplicados,0,OK,BLOQUEANTE,No publicar,2026-11-30T19:42:26+00:00
+pc4val,4,L2,L2-i2,C2_L2,DOMINIO,Montos reales >= 0 e importes de ajuste > 0,0 filas,0,OK,BLOQUEANTE,No publicar,2026-11-30T19:42:26+00:00
+pc4val,4,L2,L2-i2,C2_L2,OPORTUNIDAD,Registros del intento con fecha de negocio en período ya publicado,informativo,2,OK,INFORMATIVO,Marcar el período como revisado en el tablero,2026-11-30T19:42:26+00:00
+pc4val,4,L2,L2-i2,C2_L2,UNICIDAD,Una fila por OI y mes en fact_ejecucion,0 duplicados,0,OK,BLOQUEANTE,No publicar; revisar regla de versión,2026-11-30T19:42:26+00:00
+pc4val,4,L2,L2-i2,C2_L2,COMPLETITUD,Hechos con versión de OI asignada a su fecha de negocio (SCD),0 filas sin versión,0,OK,BLOQUEANTE,No publicar; revisar vigencias del catálogo,2026-11-30T19:42:26+00:00
+pc4val,4,L2,L2-i2,C2_L2,CONCILIACION,Importe de ajustes trusted = importe candidato,"diferencia 0,00",0,OK,BLOQUEANTE,No publicar,2026-11-30T19:42:26+00:00
+pc4val,4,L2,L2-i2,C2_L2,VIGENCIA,Cada hecho con exactamente una versión de OI aplicable en su fecha de negocio,0 hechos,0,OK,BLOQUEANTE,No publicar; corregir vigencias del catálogo,2026-11-30T19:42:26+00:00
+pc4val,4,L2,L2-i2,C2_L2,INTEGRIDAD,Ajustes con OI presente en dim_oi del mismo corte,0 huérfanos,0,OK,BLOQUEANTE,No publicar,2026-11-30T19:42:26+00:00
+pc4val,5,L2,L2-i3,C2_L2,ESQUEMA,"Contrato f3_catalogo v1.1: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:46:04+00:00
+pc4val,5,L2,L2-i3,C2_L2,ESQUEMA,"Contrato f1_real v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:46:14+00:00
+pc4val,5,L2,L2-i3,C2_L2,ESQUEMA,"Contrato f2_ajustes v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:46:23+00:00
+pc4val,6,L1,L1-i2,C2_L2,ESQUEMA,"Contrato f3_catalogo v1.1: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:51:16+00:00
+pc4val,6,L1,L1-i2,C2_L2,ESQUEMA,"Contrato f1_real v1.0: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:51:25+00:00
+pc4val,8,L3,L3-i1,C2_L2,ESQUEMA,"Contrato f3_catalogo v1.1: campos obligatorios, orden y formato",100 % de campos obligatorios,OK,OK,BLOQUEANTE,Rechazar el archivo completo y conservar el corte vigente,2026-11-30T19:54:29+00:00
+pc4val,8,L3,L3-i1,C3_L3,DOMINIO,Vigencias de OI sin solapamiento,0 solapes,1,FALLA,BLOQUEANTE,No publicar; corregir catálogo,2026-11-30T19:55:14+00:00
+pc4val,8,L3,L3-i1,C3_L3,CUARENTENA,Filas rechazadas del intento / filas recibidas,<= 30 %,0 de 2,OK,BLOQUEANTE,"Si se supera, el archivo se considera defectuoso y no se publica",2026-11-30T19:55:14+00:00
+pc4val,8,L3,L3-i1,C3_L3,UNICIDAD,Una fila por OI y mes en fact_ejecucion,0 duplicados,1,FALLA,BLOQUEANTE,No publicar; revisar regla de versión,2026-11-30T19:55:14+00:00
+pc4val,8,L3,L3-i1,C3_L3,UNICIDAD,Una fila por evento en fact_ajuste,0 duplicados,0,OK,BLOQUEANTE,No publicar,2026-11-30T19:55:14+00:00
+pc4val,8,L3,L3-i1,C3_L3,OPORTUNIDAD,Registros del intento con fecha de negocio en período ya publicado,informativo,0,OK,INFORMATIVO,Marcar el período como revisado en el tablero,2026-11-30T19:55:14+00:00
+pc4val,8,L3,L3-i1,C3_L3,DOMINIO,Montos reales >= 0 e importes de ajuste > 0,0 filas,0,OK,BLOQUEANTE,No publicar,2026-11-30T19:55:14+00:00
+pc4val,8,L3,L3-i1,C3_L3,COMPLETITUD,Hechos con versión de OI asignada a su fecha de negocio (SCD),0 filas sin versión,0,OK,BLOQUEANTE,No publicar; revisar vigencias del catálogo,2026-11-30T19:55:14+00:00
+pc4val,8,L3,L3-i1,C3_L3,CONCILIACION,Monto real trusted = monto real candidato,"diferencia 0,00",-120,FALLA,BLOQUEANTE,No publicar,2026-11-30T19:55:14+00:00
+pc4val,8,L3,L3-i1,C3_L3,VIGENCIA,Cada hecho con exactamente una versión de OI aplicable en su fecha de negocio,0 hechos,1,FALLA,BLOQUEANTE,No publicar; corregir vigencias del catálogo,2026-11-30T19:55:14+00:00
+pc4val,8,L3,L3-i1,C3_L3,CONCILIACION,Importe de ajustes trusted = importe candidato,"diferencia 0,00",0,OK,BLOQUEANTE,No publicar,2026-11-30T19:55:14+00:00
+pc4val,8,L3,L3-i1,C3_L3,INTEGRIDAD,Ajustes con OI presente en dim_oi del mismo corte,0 huérfanos,0,OK,BLOQUEANTE,No publicar,2026-11-30T19:55:14+00:00

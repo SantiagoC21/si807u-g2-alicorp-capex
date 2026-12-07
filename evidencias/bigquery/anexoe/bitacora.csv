@@ -1,0 +1,72 @@
+espacio,seq,lote_id,intento_id,evento,fuente,detalle,corte_id,ts
+anexoe,1,L0,L0-i1,INICIO,,origen=datos/anexoe/L0; corte vigente=None,,2026-11-23T18:57:33+00:00
+anexoe,1,L0,L0-i1,RELECTURA_MD5_OK,sedes,sedes.csv: 3 filas; md5 normalizado a06a010165cfd8d3b2f4f30a5b93d5dc,,2026-11-23T18:57:39+00:00
+anexoe,1,L0,L0-i1,ESQUEMA_OK,sedes,sedes.csv: OK,,2026-11-23T18:57:39+00:00
+anexoe,1,L0,L0-i1,RELECTURA_MD5_OK,ventas,ventas.csv: 4 filas; md5 normalizado 6ee2aecaf0d78a108b6cde5274448cba,,2026-11-23T18:57:50+00:00
+anexoe,1,L0,L0-i1,ESQUEMA_OK,ventas,ventas.csv: OK,,2026-11-23T18:57:50+00:00
+anexoe,1,L0,L0-i1,RELECTURA_MD5_OK,devoluciones,devoluciones.jsonl: 3 filas; md5 normalizado d08e4b40c3481d4b6cee2b8fb032b102,,2026-11-23T18:57:59+00:00
+anexoe,1,L0,L0-i1,ESQUEMA_OK,devoluciones,devoluciones.jsonl: OK,,2026-11-23T18:57:59+00:00
+anexoe,1,L0,L0-i1,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,,2026-11-23T18:58:15+00:00
+anexoe,1,L0,L0-i1,CONCILIACION_OK,sedes,entrada 3 = INSERTADA 3,,2026-11-23T18:58:18+00:00
+anexoe,1,L0,L0-i1,CONCILIACION_OK,ventas,entrada 4 = INSERTADA 4,,2026-11-23T18:58:22+00:00
+anexoe,1,L0,L0-i1,CONCILIACION_OK,devoluciones,entrada 3 = INSERTADA 3,,2026-11-23T18:58:25+00:00
+anexoe,1,L0,L0-i1,CANDIDATO,,Se preparan objetos candidatos del corte C0,C0,2026-11-23T18:58:28+00:00
+anexoe,1,L0,L0-i1,PASO_OK,,curated_dims,C0,2026-11-23T18:58:34+00:00
+anexoe,1,L0,L0-i1,PASO_OK,,curated_h1,C0,2026-11-23T18:58:36+00:00
+anexoe,1,L0,L0-i1,PASO_OK,,curated_h2,C0,2026-11-23T18:58:38+00:00
+anexoe,1,L0,L0-i1,CONTROLES_OK,,10 controles sin bloqueos,C0,2026-11-23T18:58:42+00:00
+anexoe,1,L0,L0-i1,PUBLICADO,,Corte C0 publicado con lotes L0,C0,2026-11-23T18:58:45+00:00
+anexoe,2,L1,L1-i1,INICIO,,origen=datos/anexoe/L1; corte vigente=C0,C0,2026-11-23T18:58:57+00:00
+anexoe,2,L1,L1-i1,RELECTURA_MD5_OK,ventas,ventas.csv: 4 filas; md5 normalizado 3db77a30b08588489636f128f97b9302,,2026-11-23T18:59:04+00:00
+anexoe,2,L1,L1-i1,ESQUEMA_OK,ventas,ventas.csv: OK,,2026-11-23T18:59:04+00:00
+anexoe,2,L1,L1-i1,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,,2026-11-23T18:59:24+00:00
+anexoe,2,L1,L1-i1,CONCILIACION_OK,ventas,entrada 4 = ACTUALIZADA 1 + INSERTADA 1 + OMITIDA 1 + RECHAZADA 1,,2026-11-23T18:59:27+00:00
+anexoe,2,L1,L1-i1,CANDIDATO,,Se preparan objetos candidatos del corte C1,C1,2026-11-23T18:59:30+00:00
+anexoe,2,L1,L1-i1,PASO_OK,,curated_dims,C1,2026-11-23T18:59:35+00:00
+anexoe,2,L1,L1-i1,PASO_OK,,curated_h1,C1,2026-11-23T18:59:37+00:00
+anexoe,2,L1,L1-i1,PASO_OK,,curated_h2,C1,2026-11-23T18:59:39+00:00
+anexoe,2,L1,L1-i1,CONTROLES_OK,,10 controles sin bloqueos,C1,2026-11-23T18:59:43+00:00
+anexoe,2,L1,L1-i1,PUBLICADO,,"Corte C1 publicado con lotes L0,L1",C1,2026-11-23T18:59:47+00:00
+anexoe,3,L1,L1-i2,INICIO,,origen=datos/anexoe/L1; corte vigente=C1,C1,2026-11-23T18:59:58+00:00
+anexoe,3,L1,L1-i2,RELECTURA_MD5_OK,ventas,ventas.csv: 4 filas; md5 normalizado 3db77a30b08588489636f128f97b9302,,2026-11-23T19:00:03+00:00
+anexoe,3,L1,L1-i2,ESQUEMA_OK,ventas,ventas.csv: OK,,2026-11-23T19:00:03+00:00
+anexoe,3,L1,L1-i2,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,,2026-11-23T19:00:23+00:00
+anexoe,3,L1,L1-i2,CONCILIACION_OK,ventas,entrada 4 = OMITIDA 3 + RECHAZADA 1,,2026-11-23T19:00:27+00:00
+anexoe,3,L1,L1-i2,SIN_CAMBIOS,,El estado de negocio no cambió; se conserva el corte C1,C1,2026-11-23T19:00:29+00:00
+anexoe,4,L2,L2-i1,INICIO,,origen=datos/anexoe/L2; corte vigente=C1,C1,2026-11-23T19:00:42+00:00
+anexoe,4,L2,L2-i1,RELECTURA_MD5_OK,devoluciones,devoluciones.jsonl: 1 filas; md5 normalizado 184306a1f7a5e259ae84d8d700ceafd1,,2026-11-23T19:00:50+00:00
+anexoe,4,L2,L2-i1,ESQUEMA_OK,devoluciones,devoluciones.jsonl: OK,,2026-11-23T19:00:50+00:00
+anexoe,4,L2,L2-i1,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,,2026-11-23T19:01:08+00:00
+anexoe,4,L2,L2-i1,CONCILIACION_OK,devoluciones,entrada 1 = INSERTADA 1,,2026-11-23T19:01:12+00:00
+anexoe,4,L2,L2-i1,CANDIDATO,,Se preparan objetos candidatos del corte C2,C2,2026-11-23T19:01:14+00:00
+anexoe,4,L2,L2-i1,PASO_OK,,curated_dims,C2,2026-11-23T19:01:20+00:00
+anexoe,4,L2,L2-i1,PASO_OK,,curated_h1,C2,2026-11-23T19:01:22+00:00
+anexoe,4,L2,L2-i1,PASO_OK,,curated_h2,C2,2026-11-23T19:01:25+00:00
+anexoe,4,L2,L2-i1,CONTROLES_OK,,10 controles sin bloqueos,C2,2026-11-23T19:01:29+00:00
+anexoe,4,L2,L2-i1,PUBLICADO,,"Corte C2 publicado con lotes L0,L1,L2",C2,2026-11-23T19:01:33+00:00
+anexoe,5,L3,L3-i1,INICIO,,origen=datos/anexoe/L3; corte vigente=C2,C2,2026-11-23T19:01:45+00:00
+anexoe,5,L3,L3-i1,RELECTURA_MD5_OK,ventas,ventas.csv: 1 filas; md5 normalizado 2998fa4ad3fefe598fe1554d047c4ccf,,2026-11-23T19:01:52+00:00
+anexoe,5,L3,L3-i1,ESQUEMA_OK,ventas,ventas.csv: OK,,2026-11-23T19:01:52+00:00
+anexoe,5,L3,L3-i1,RELECTURA_MD5_OK,devoluciones,devoluciones.jsonl: 1 filas; md5 normalizado 493a25af621dc626faf973d48758d7ad,,2026-11-23T19:02:06+00:00
+anexoe,5,L3,L3-i1,ESQUEMA_OK,devoluciones,devoluciones.jsonl: OK,,2026-11-23T19:02:06+00:00
+anexoe,5,L3,L3-i1,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,,2026-11-23T19:02:24+00:00
+anexoe,5,L3,L3-i1,CONCILIACION_OK,ventas,entrada 1 = INSERTADA 1,,2026-11-23T19:02:27+00:00
+anexoe,5,L3,L3-i1,CONCILIACION_OK,devoluciones,entrada 1 = INSERTADA 1,,2026-11-23T19:02:30+00:00
+anexoe,5,L3,L3-i1,CANDIDATO,,Se preparan objetos candidatos del corte C3,C3,2026-11-23T19:02:33+00:00
+anexoe,5,L3,L3-i1,PASO_OK,,curated_dims,C3,2026-11-23T19:02:39+00:00
+anexoe,5,L3,L3-i1,PASO_OK,,curated_h1,C3,2026-11-23T19:02:41+00:00
+anexoe,5,L3,L3-i1,INTERRUMPIDO,,Flujo detenido a propósito tras 'curated_h1' (simulación P8). El puntero sigue en C2; el candidato C3 no es visible.,C2,2026-11-23T19:02:41+00:00
+anexoe,6,L3,L3-i2,INICIO,,origen=datos/anexoe/L3; corte vigente=C2,C2,2026-11-23T19:02:52+00:00
+anexoe,6,L3,L3-i2,RELECTURA_MD5_OK,ventas,ventas.csv: 1 filas; md5 normalizado 2998fa4ad3fefe598fe1554d047c4ccf,,2026-11-23T19:02:58+00:00
+anexoe,6,L3,L3-i2,ESQUEMA_OK,ventas,ventas.csv: OK,,2026-11-23T19:02:58+00:00
+anexoe,6,L3,L3-i2,RELECTURA_MD5_OK,devoluciones,devoluciones.jsonl: 1 filas; md5 normalizado 493a25af621dc626faf973d48758d7ad,,2026-11-23T19:03:08+00:00
+anexoe,6,L3,L3-i2,ESQUEMA_OK,devoluciones,devoluciones.jsonl: OK,,2026-11-23T19:03:08+00:00
+anexoe,6,L3,L3-i2,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,,2026-11-23T19:03:24+00:00
+anexoe,6,L3,L3-i2,CONCILIACION_OK,ventas,entrada 1 = OMITIDA 1,,2026-11-23T19:03:28+00:00
+anexoe,6,L3,L3-i2,CONCILIACION_OK,devoluciones,entrada 1 = OMITIDA 1,,2026-11-23T19:03:31+00:00
+anexoe,6,L3,L3-i2,CANDIDATO,,Se preparan objetos candidatos del corte C3,C3,2026-11-23T19:03:34+00:00
+anexoe,6,L3,L3-i2,PASO_OK,,curated_dims,C3,2026-11-23T19:03:40+00:00
+anexoe,6,L3,L3-i2,PASO_OK,,curated_h1,C3,2026-11-23T19:03:42+00:00
+anexoe,6,L3,L3-i2,PASO_OK,,curated_h2,C3,2026-11-23T19:03:44+00:00
+anexoe,6,L3,L3-i2,CONTROLES_OK,,10 controles sin bloqueos,C3,2026-11-23T19:03:47+00:00
+anexoe,6,L3,L3-i2,PUBLICADO,,"Corte C3 publicado con lotes L0,L1,L2,L3",C3,2026-11-23T19:03:51+00:00

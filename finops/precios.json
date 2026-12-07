@@ -1,0 +1,13 @@
+{
+  "fuente": "https://cloud.google.com/bigquery/pricing",
+  "fecha_consulta": "2026-11-22",
+  "nota": "Confirmar en la página oficial el día de la entrega. Montos en USD.",
+  "consulta_on_demand_usd_por_tib": 6.25,
+  "consulta_gratis_tib_mes": 1,
+  "minimo_facturado_por_consulta_mb": 10,
+  "almacenamiento_activo_usd_por_gib_mes_aprox": 0.023,
+  "almacenamiento_largo_plazo_usd_por_gib_mes_aprox": 0.016,
+  "almacenamiento_gratis_gib_mes": 10,
+  "sandbox": "Sin facturación; límites de 10 GB de almacenamiento y 1 TB de consulta al mes; tablas expiran a los 60 días",
+  "power_bi": "Power BI Desktop no requiere licencia; publicar en Power BI Service requiere licencia Pro (no usada)."
+}

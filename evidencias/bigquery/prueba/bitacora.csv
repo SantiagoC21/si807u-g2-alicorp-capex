@@ -1,0 +1,46 @@
+espacio,seq,lote_id,intento_id,evento,fuente,detalle,corte_id,ts
+prueba,1,L0,L0-i1,INICIO,,origen=datos/prueba/L0; corte vigente=None,,2026-11-23T19:13:38+00:00
+prueba,1,L0,L0-i1,RELECTURA_MD5_OK,f3_catalogo,f3_catalogo.csv: 500 filas; md5 normalizado 00b1c36210a675f2a052de2f25883274,,2026-11-23T19:13:46+00:00
+prueba,1,L0,L0-i1,ESQUEMA_OK,f3_catalogo,f3_catalogo.csv: OK,,2026-11-23T19:13:46+00:00
+prueba,1,L0,L0-i1,RELECTURA_MD5_OK,f4_pb,f4_pb.csv: 6500 filas; md5 normalizado 864c2ac6a27ef10041b952c940c740f7,,2026-11-23T19:14:00+00:00
+prueba,1,L0,L0-i1,ESQUEMA_OK,f4_pb,f4_pb.csv: OK,,2026-11-23T19:14:00+00:00
+prueba,1,L0,L0-i1,RELECTURA_MD5_OK,f1_real,f1_real.csv: 1500 filas; md5 normalizado 00d4de2c837eed7e5d265b1f9e3b8f8e,,2026-11-23T19:14:12+00:00
+prueba,1,L0,L0-i1,ESQUEMA_OK,f1_real,f1_real.csv: OK,,2026-11-23T19:14:12+00:00
+prueba,1,L0,L0-i1,RELECTURA_MD5_OK,f2_ajustes,f2_ajustes.jsonl: 60 filas; md5 normalizado 2da94bf78ef9f1e7b8e139f8b9e047d6,,2026-11-23T19:14:28+00:00
+prueba,1,L0,L0-i1,ESQUEMA_OK,f2_ajustes,f2_ajustes.jsonl: OK,,2026-11-23T19:14:28+00:00
+prueba,1,L0,L0-i1,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,,2026-11-23T19:14:50+00:00
+prueba,1,L0,L0-i1,CONCILIACION_OK,f3_catalogo,entrada 500 = INSERTADA 500,,2026-11-23T19:14:54+00:00
+prueba,1,L0,L0-i1,CONCILIACION_OK,f4_pb,entrada 6500 = INSERTADA 6500,,2026-11-23T19:14:57+00:00
+prueba,1,L0,L0-i1,CONCILIACION_OK,f1_real,entrada 1500 = INSERTADA 1500,,2026-11-23T19:15:01+00:00
+prueba,1,L0,L0-i1,CONCILIACION_OK,f2_ajustes,entrada 60 = INSERTADA 60,,2026-11-23T19:15:05+00:00
+prueba,1,L0,L0-i1,CANDIDATO,,Se preparan objetos candidatos del corte C0,C0,2026-11-23T19:15:08+00:00
+prueba,1,L0,L0-i1,PASO_OK,,curated_dims,C0,2026-11-23T19:15:12+00:00
+prueba,1,L0,L0-i1,PASO_OK,,curated_h1,C0,2026-11-23T19:15:14+00:00
+prueba,1,L0,L0-i1,PASO_OK,,curated_h2,C0,2026-11-23T19:15:16+00:00
+prueba,1,L0,L0-i1,CONTROLES_OK,,10 controles sin bloqueos,C0,2026-11-23T19:15:20+00:00
+prueba,1,L0,L0-i1,PUBLICADO,,Corte C0 publicado con lotes L0,C0,2026-11-23T19:15:23+00:00
+prueba,2,L1,L1-i1,INICIO,,origen=datos/prueba/L1_sin_monto; corte vigente=C0,C0,2026-11-23T19:15:31+00:00
+prueba,2,L1,L1-i1,RELECTURA_MD5_OK,f3_catalogo,f3_catalogo.csv: 3 filas; md5 normalizado df1bb395fd1d9c1bd0500fc0d5ce2967,,2026-11-23T19:15:37+00:00
+prueba,2,L1,L1-i1,ESQUEMA_OK,f3_catalogo,f3_catalogo.csv: OK,,2026-11-23T19:15:37+00:00
+prueba,2,L1,L1-i1,RELECTURA_MD5_OK,f1_real,f1_real.csv: 505 filas; md5 normalizado 72ae73f5b3e2eb16c6d6788338067525,,2026-11-23T19:15:45+00:00
+prueba,2,L1,L1-i1,ESQUEMA_RECHAZADO,f1_real,f1_real.csv: ESQUEMA: falta el campo obligatorio monto,,2026-11-23T19:15:45+00:00
+prueba,2,L1,L1-i1,RELECTURA_MD5_OK,f2_ajustes,f2_ajustes.jsonl: 22 filas; md5 normalizado 4b12290490a2d0b97e947ee58da5c8ac,,2026-11-23T19:15:53+00:00
+prueba,2,L1,L1-i1,ESQUEMA_OK,f2_ajustes,f2_ajustes.jsonl: OK,,2026-11-23T19:15:53+00:00
+prueba,2,L1,L1-i1,RECHAZADO,,f1_real.csv: ESQUEMA: falta el campo obligatorio monto. Se conserva el corte vigente C0,C0,2026-11-23T19:15:56+00:00
+prueba,3,L1,L1-i2,INICIO,,origen=datos/prueba/L1; corte vigente=C0,C0,2026-11-23T19:16:06+00:00
+prueba,3,L1,L1-i2,RELECTURA_MD5_OK,f3_catalogo,f3_catalogo.csv: 3 filas; md5 normalizado df1bb395fd1d9c1bd0500fc0d5ce2967,,2026-11-23T19:16:12+00:00
+prueba,3,L1,L1-i2,ESQUEMA_OK,f3_catalogo,f3_catalogo.csv: OK,,2026-11-23T19:16:12+00:00
+prueba,3,L1,L1-i2,RELECTURA_MD5_OK,f1_real,f1_real.csv: 505 filas; md5 normalizado c76c102e49ee4b1145abe64b326e97b9,,2026-11-23T19:16:20+00:00
+prueba,3,L1,L1-i2,ESQUEMA_OK,f1_real,f1_real.csv: OK,,2026-11-23T19:16:20+00:00
+prueba,3,L1,L1-i2,RELECTURA_MD5_OK,f2_ajustes,f2_ajustes.jsonl: 22 filas; md5 normalizado 4b12290490a2d0b97e947ee58da5c8ac,,2026-11-23T19:16:30+00:00
+prueba,3,L1,L1-i2,ESQUEMA_OK,f2_ajustes,f2_ajustes.jsonl: OK,,2026-11-23T19:16:30+00:00
+prueba,3,L1,L1-i2,TRUSTED_OK,,Capa trusted reconstruida y cuarentena actualizada,,2026-11-23T19:16:52+00:00
+prueba,3,L1,L1-i2,CONCILIACION_OK,f3_catalogo,entrada 3 = INSERTADA 3,,2026-11-23T19:16:57+00:00
+prueba,3,L1,L1-i2,CONCILIACION_OK,f1_real,entrada 505 = ACTUALIZADA 1 + INSERTADA 500 + OMITIDA 1 + RECHAZADA 3,,2026-11-23T19:17:00+00:00
+prueba,3,L1,L1-i2,CONCILIACION_OK,f2_ajustes,entrada 22 = INSERTADA 20 + RECHAZADA 2,,2026-11-23T19:17:03+00:00
+prueba,3,L1,L1-i2,CANDIDATO,,Se preparan objetos candidatos del corte C1,C1,2026-11-23T19:17:06+00:00
+prueba,3,L1,L1-i2,PASO_OK,,curated_dims,C1,2026-11-23T19:17:10+00:00
+prueba,3,L1,L1-i2,PASO_OK,,curated_h1,C1,2026-11-23T19:17:12+00:00
+prueba,3,L1,L1-i2,PASO_OK,,curated_h2,C1,2026-11-23T19:17:14+00:00
+prueba,3,L1,L1-i2,CONTROLES_OK,,10 controles sin bloqueos,C1,2026-11-23T19:17:17+00:00
+prueba,3,L1,L1-i2,PUBLICADO,,"Corte C1 publicado con lotes L0,L1",C1,2026-11-23T19:17:21+00:00

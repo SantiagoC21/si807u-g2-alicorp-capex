@@ -1,0 +1,72 @@
+{
+  "fuente": "ventas",
+  "version_contrato": "1.0",
+  "espacio_tipo": "anexoe",
+  "descripcion": "Líneas de venta del Anexo E (hecho 1 del caso de control).",
+  "propietario": "Docente (datos ficticios del Anexo E)",
+  "origen": "Guía PC3, Anexo E, tabla de ventas",
+  "simulado": "total (ficticio)",
+  "formato": "csv",
+  "codificacion": "utf-8",
+  "encabezado": true,
+  "separador": ",",
+  "mecanismo_extraccion": "Archivo CSV por lote",
+  "frecuencia": "Por lote",
+  "zona_horaria": "America/Lima",
+  "fechas": {
+    "evento": "fecha_venta",
+    "actualizacion_origen": "no informada (se usa version)",
+    "ingesta": "ts_ingesta (UTC; la asigna el orquestador al cargar raw)"
+  },
+  "clave_negocio": [
+    "linea"
+  ],
+  "regla_version": "Máxima versión válida por línea. Duplicado exacto dentro del lote: se omite.",
+  "campos": [
+    {
+      "nombre": "linea",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "fecha_venta",
+      "tipo": "DATE",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "sede",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": "S1 | S2"
+    },
+    {
+      "nombre": "producto",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": ""
+    },
+    {
+      "nombre": "canal",
+      "tipo": "STRING",
+      "obligatorio": true,
+      "regla": "WEB | TIENDA"
+    },
+    {
+      "nombre": "version",
+      "tipo": "INT64",
+      "obligatorio": true,
+      "regla": ">= 1"
+    },
+    {
+      "nombre": "importe",
+      "tipo": "NUMERIC",
+      "obligatorio": true,
+      "regla": "> 0; PEN"
+    }
+  ],
+  "cambios_esquema_admitidos": "Se admite agregar columnas o claves opcionales al final. Quitar, renombrar o reordenar un campo obligatorio rechaza el archivo completo (control de esquema, severidad BLOQUEANTE).",
+  "volumen_esperado": "4 a 5 filas por lote",
+  "campos_sensibles": []
+}

@@ -1,0 +1,13 @@
+﻿corte,mes,bruto_independiente,devuelto_independiente,neto_independiente,bruto_sql_bigquery,devuelto_sql_bigquery,neto_sql_bigquery,coincide_al_centavo,registros que explican la diferencia
+C0,2026-01,100.00,0.00,100.00,,,,,L0: V01
+C0,2026-02,120.00,15.00,105.00,,,,,"L0: V02, D01, D02"
+C0,2026-03,120.00,8.00,112.00,,,,,"L0: V03, V04 v1, D03"
+C1,2026-01,100.00,0.00,100.00,,,,,sin cambio
+C1,2026-02,120.00,15.00,105.00,,,,,sin cambio
+C1,2026-03,160.00,8.00,152.00,,,,,"V04 v1→v2 (+10), V05 (+30); duplicado V05 omitido; V06 en cuarentena"
+C2,2026-01,100.00,0.00,100.00,,,,,período de control: sin cambio
+C2,2026-02,120.00,19.00,101.00,,,,,D04 (+4) tardía; región histórica Norte
+C2,2026-03,160.00,8.00,152.00,,,,,sin cambio
+C3,2026-01,100.00,0.00,100.00,,,,,sin cambio
+C3,2026-02,120.00,19.00,101.00,,,,,sin cambio
+C3,2026-03,180.00,13.00,167.00,,,,,"V07 (+20), D05 (+5); durante la interrupción ambos KPI seguían en C2"
