@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Examen final G2 · Orquestador de inferencia, validación y publicación (F4, F5, F7, F9)."""
 import argparse
+import hashlib
 import datetime as dt
 import getpass
 import sys
@@ -132,6 +133,9 @@ class Pipeline:
         self.huella = self.q(sql, "huella", self.p(version=self.version))[0].huella
 
     def clasificar(self):
+        if self.a.forzar:
+            self.tipo = "REEJECUCION_FORZADA"
+            return None, None
         filas = []
         if self.existe(f"{self.ctl}.corridas"):
             filas = self.q(f"SELECT corrida_id, huella_entrada, estado FROM `{self.ctl}.corridas` "
@@ -227,7 +231,17 @@ class Pipeline:
         self.registrar("pred_historial_pub", [{"corrida_id": corrida, "operacion_id": self.op, "corte_entrada": self.a.corte,
                                                "base": base or "NINGUNA", "tipo": tipo, "ts": self.ts()}])
 
+    def preparar(self):
+        self.tipo = "PREPARACION"
+        self.evento("INICIO", "preparación: vista histórica y conjuntos M1/M2 (sql/final/20_vista_historica.sql)")
+        self.q(open("sql/final/20_vista_historica.sql", encoding="utf-8").read(), "preparacion")
+        h = self.q(f"SELECT STRING_AGG(CONCAT(tabla, '/', particion, ':', huella), ',' ORDER BY tabla, particion) AS h "
+                   f"FROM `{PROYECTO}.{ML}.ds_manifiesto`", "preparacion_manifiesto")[0].h
+        self.evento("PREPARADO", f"huella_manifiesto={hashlib.md5(h.encode()).hexdigest()}")
+
     def ejecutar(self):
+        if self.a.preparar:
+            self.preparar()
         self.calcular_huella()
         res, previa = self.clasificar()
         if res == "SIN_CAMBIOS":
@@ -275,6 +289,8 @@ def main():
     ap.add_argument("--simular", choices=["ninguna", "incompleta", "deriva"], default="ninguna")
     ap.add_argument("--fecha-operacion", type=dt.date.fromisoformat, default=None)
     ap.add_argument("--restaurar", metavar="CORRIDA_ID")
+    ap.add_argument("--preparar", action="store_true", help="Ejecuta la preparación de datos dentro de la misma corrida")
+    ap.add_argument("--forzar", action="store_true", help="Re-ejecución completa aunque la huella ya esté publicada")
     a = ap.parse_args()
     if a.entorno == "prod" and a.simular != "ninguna":
         sys.exit("Las simulaciones de fallo solo se ejecutan con --entorno prueba")

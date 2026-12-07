@@ -1,0 +1,6 @@
+     Id             Model Type          Labels    Creation Time   
+ ----------- ------------------------- -------- ----------------- 
+  m1_bt_v1    BOOSTED_TREE_REGRESSOR             07 Dec 20:09:05  
+  m1_lin_v1   LINEAR_REGRESSION                  07 Dec 20:02:17  
+  m2_bt_v1    BOOSTED_TREE_CLASSIFIER            07 Dec 20:07:09  
+  m2_log_v1   LOGISTIC_REGRESSION                07 Dec 20:02:43  

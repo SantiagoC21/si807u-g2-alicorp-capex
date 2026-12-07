@@ -1,0 +1,18 @@
++--------+---------------------+------------------------+-----------------------------------------------------------------------------------+--------------------------------------+
+|  tipo  |         ts          |         etapa          |                                      detalle                                      |                job_id                |
++--------+---------------------+------------------------+-----------------------------------------------------------------------------------+--------------------------------------+
+| evento | 2026-12-07 23:00:10 | INICIO                 | preparación: vista histórica y conjuntos M1/M2 (sql/final/20_vista_historica.sql) | NULL                                 |
+| job    | 2026-12-07 23:00:53 | preparacion            | DONE · 190840832 bytes                                                            | 47a030f1-87dd-4c0a-a308-332bba9b6ab2 |
+| job    | 2026-12-07 23:00:56 | preparacion_manifiesto | DONE · 10485760 bytes                                                             | 446b9682-f42b-4d1a-9031-e02ee748a4df |
+| evento | 2026-12-07 23:00:59 | PREPARADO              | huella_manifiesto=3f0f4289a11bdf159a0493a9dae0ae5f                                | NULL                                 |
+| job    | 2026-12-07 23:01:02 | huella                 | DONE · 20971520 bytes                                                             | fdeb886d-7c0d-4b5c-accc-6cb24dbe2eb2 |
+| job    | 2026-12-07 23:01:06 | lectura_puntero        | DONE · 0 bytes                                                                    | 82e9cff4-7a91-4862-9fda-f06848d264fa |
+| evento | 2026-12-07 23:01:09 | INICIO                 | tipo=REEJECUCION_FORZADA; base=R20261207205911-80ff2d; simular=ninguna            | NULL                                 |
+| job    | 2026-12-07 23:01:18 | inferencia             | DONE · 41943040 bytes                                                             | 8f1aad23-d3eb-4fe0-852e-28bbdbd3d0fa |
+| evento | 2026-12-07 23:01:21 | CANDIDATA_LISTA        |                                                                                   | NULL                                 |
+| job    | 2026-12-07 23:01:25 | monitoreo              | DONE · 20971520 bytes                                                             | 9e640689-69ff-4e25-af5c-82bc7410b2b0 |
+| job    | 2026-12-07 23:01:33 | validacion             | DONE · 52428800 bytes                                                             | 177503a5-522a-4bb9-acb8-96866fabcd20 |
+| job    | 2026-12-07 23:01:38 | publicacion            | DONE · 0 bytes                                                                    | 8cfc4677-aff0-4672-b3d1-61058d35bee4 |
+| job    | 2026-12-07 23:01:42 | publicacion            | DONE · 10485760 bytes                                                             | 7cd1df60-297d-43b7-8a3e-154ada12aedb |
+| evento | 2026-12-07 23:01:48 | PUBLICADO              | visible: R20261207230010-1abbdb (antes: R20261207205911-80ff2d)                   | NULL                                 |
++--------+---------------------+------------------------+-----------------------------------------------------------------------------------+--------------------------------------+
